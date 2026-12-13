@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T05:59:14+00:00",
+  "fetchedAt": "2026-12-13T21:46:58+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,6 +123,16 @@
   ],
   "items": [
     {
+      "title": "Treating malnutrition, one child at a time in central Haiti",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+      "date": "2026-12-13T12:00:00+00:00",
+      "author": "",
+      "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
       "title": "Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu",
       "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu/",
       "date": "2026-12-12T15:00:33+00:00",
@@ -131,6 +141,16 @@
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics"
+    },
+    {
+      "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168994",
+      "date": "2026-12-12T12:00:00+00:00",
+      "author": "",
+      "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
     },
     {
       "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
@@ -683,16 +703,6 @@
       "category": "storage"
     },
     {
-      "title": "How Ukraine Gained the Advantage",
-      "url": "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage",
-      "date": "2026-12-11T09:00:00+00:00",
-      "author": "Michael Kofman",
-      "summary": "Will Kyiv’s advances push Moscow to negotiate?",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Israel’s New Foreign Policy Should Start in Syria",
       "url": "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria",
       "date": "2026-12-11T09:00:00+00:00",
@@ -708,6 +718,16 @@
       "date": "2026-12-11T09:00:00+00:00",
       "author": "Filippo G. Blancato, Dominik A. Leusder",
       "summary": "Why panic about the continent’s economic decline is unwarranted.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "How Ukraine Gained the Advantage",
+      "url": "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage",
+      "date": "2026-12-11T09:00:00+00:00",
+      "author": "Michael Kofman",
+      "summary": "Will Kyiv’s advances push Moscow to negotiate?",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
@@ -1028,26 +1048,6 @@
       "date": "2026-12-10T12:00:00+00:00",
       "author": "",
       "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
-      "date": "2026-12-10T12:00:00+00:00",
-      "author": "",
-      "summary": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
-      "date": "2026-12-10T12:00:00+00:00",
-      "author": "",
-      "summary": "For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is something she grew up with – and her home village still lives with it.",
       "source": "UN News",
       "kind": "world",
       "category": "development"
