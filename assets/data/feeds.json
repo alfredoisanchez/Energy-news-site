@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T17:19:46+00:00",
+  "fetchedAt": "2026-12-17T00:12:50+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,6 +123,116 @@
   ],
   "items": [
     {
+      "title": "Violence Mars Nigeria’s Upcoming Elections",
+      "url": "https://foreignpolicy.com/2026/12/16/nigeria-pre-election-violence-abubakar-attack-vote/",
+      "date": "2026-12-16T23:30:54+00:00",
+      "author": "Nosmot Gbadamosi",
+      "summary": "From an alleged assassination attempt to rising civilian deaths, insecurity looms over the vote.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "date": "2026-12-16T23:01:00+00:00",
+      "author": "Ayesha Tandon",
+      "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including…",
+      "source": "Carbon Brief",
+      "kind": "analysis",
+      "category": "general"
+    },
+    {
+      "title": "Trump and Modi Announce ‘Interim’ Trade Deal",
+      "url": "https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/",
+      "date": "2026-12-16T21:49:17+00:00",
+      "author": "Michael Kugelman",
+      "summary": "The agreement signed on the sidelines of the G-20 summit may not be final, but it is an accomplishment.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia/",
+      "date": "2026-12-16T21:25:07+00:00",
+      "author": "Markus Garlauskas, Bee Yun Jo, Brian Kerg",
+      "summary": "With China gaming out plans to isolate Japan, and North Korea fighting alongside Russia in Ukraine, South Korea, Japan, and the US must work together more effectively. Despite bilateral tensions, there are practical steps they can take to…",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date",
+      "url": "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
+      "date": "2026-12-16T20:34:13+00:00",
+      "author": "Alexandra Sharp",
+      "summary": "The exchange marks a rare moment of successful U.S. peacemaking.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
+      "url": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
+      "date": "2026-12-16T20:00:00+00:00",
+      "author": "Sarah Shemkus",
+      "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to the city of Springfield’s website last week, Palmer Renewable Energy…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "general"
+    },
+    {
+      "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
+      "url": "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah",
+      "date": "2026-12-16T19:51:00+00:00",
+      "author": "Maria Gallucci",
+      "summary": "Fervo Energy has secured a $4.8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah. On Wednesday, Fervo said that the DOE’s Office of Energy Dominance Financing…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "policy"
+    },
+    {
+      "title": "The G20 lives to fight another day",
+      "url": "https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day/",
+      "date": "2026-12-16T19:01:11+00:00",
+      "author": "Alisha Chhangani and Josh Lipsky",
+      "summary": "Nineteen G20 members endorsed the Doral Declaration, but divisions over trade, energy, and AI governance showed the forum's ongoing limitations.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Strategic Litigation Quarterly Newsletter: A look back at 2026",
+      "url": "https://www.atlanticcouncil.org/content-series/strategic-litigation/strategic-litigation-quarterly-newsletter-a-look-back-at-2026/",
+      "date": "2026-12-16T18:30:13+00:00",
+      "author": "Strategic Litigation Project",
+      "summary": "Read 2026 updates on the work of the Strategic Litigation Project.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Highland Electric Fleets adding edge compute to school bus yards",
+      "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
+      "date": "2026-12-16T18:20:43+00:00",
+      "author": "Brian Martucci",
+      "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "After China-US Summit, Beijing Speaks for Trump on Taiwan",
+      "url": "https://thediplomat.com/2026/12/after-china-us-summit-beijing-speaks-for-trump-on-taiwan/",
+      "date": "2026-12-16T17:51:00+00:00",
+      "author": "Eddy Yen-Ting Lin",
+      "summary": "Washington’s silence on Taiwan has kept U.S. policy ambiguous, but it has also handed Beijing the narrative.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Rising costs, new risks",
       "url": "https://www.pv-magazine.com/2026/12/16/rising-costs-new-risks/",
       "date": "2026-12-16T17:00:00+00:00",
@@ -143,14 +253,34 @@
       "category": "solar"
     },
     {
-      "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
+      "title": "Why the Differences Between China and North Korea Matter",
+      "url": "https://thediplomat.com/2026/12/why-the-differences-between-china-and-north-korea-matter/",
+      "date": "2026-12-16T16:22:00+00:00",
+      "author": "YongJoon Park",
+      "summary": "For Kim Jong Un, the differences between North Korea and China can be helpful or harmful, depending on the context.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
       "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/",
       "date": "2026-12-16T16:21:23+00:00",
       "author": "Badar Khan",
-      "summary": "Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes EVgo CEO Badar Khan.",
+      "summary": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "ev"
+    },
+    {
+      "title": "Georgia PSC orders large load customers to cover additional fuel costs",
+      "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+      "date": "2026-12-16T16:14:20+00:00",
+      "author": "Diana DiGangi",
+      "summary": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "general"
     },
     {
       "title": "Philippines nears halfway mark of 10 GW fast-track power program",
@@ -163,6 +293,16 @@
       "category": "storage"
     },
     {
+      "title": "Could China and Israel Recapture Their Golden Era?",
+      "url": "https://thediplomat.com/2026/12/could-china-and-israel-recapture-their-golden-era/",
+      "date": "2026-12-16T15:42:00+00:00",
+      "author": "Wang Jin and Niu Shaoxuan",
+      "summary": "A new Israeli government could see repaired ties with China, but the prospects for substantial improvement are likely to remain limited.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Robotaxi charging depots proliferate across the US",
       "url": "https://www.utilitydive.com/news/robotaxi-charging-depots-proliferate-across-the-us/877368/",
       "date": "2026-12-16T15:34:00+00:00",
@@ -171,6 +311,16 @@
       "source": "Utility Dive",
       "kind": "news",
       "category": "ev"
+    },
+    {
+      "title": "Philippines’ Department of Foreign Affairs Defends ‘Calibrated Diplomacy’ in Dealing With China",
+      "url": "https://thediplomat.com/2026/12/philippines-department-of-foreign-affairs-defends-calibrated-diplomacy-in-dealing-with-china/",
+      "date": "2026-12-16T15:09:00+00:00",
+      "author": "Mong Palatino",
+      "summary": "The DFA questioned the motive of those demanding a “tougher posture.”",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
     },
     {
       "title": "Aurys develops 3.2 mm hail-resistant solar glass",
@@ -183,6 +333,16 @@
       "category": "solar"
     },
     {
+      "title": "China and the Geopolitics of Undersea War",
+      "url": "https://thediplomat.com/2026/12/china-and-the-geopolitics-of-undersea-war/",
+      "date": "2026-12-16T14:24:00+00:00",
+      "author": "Mercy A. Kuo",
+      "summary": "Insights from Elisabeth Braw.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "What we’ve been reading at The New Humanitarian in 2026, part 2",
       "url": "https://www.thenewhumanitarian.org/feature/2026/12/16/what-weve-been-reading-new-humanitarian-2026-part-2",
       "date": "2026-12-16T14:06:11+00:00",
@@ -191,6 +351,16 @@
       "source": "The New Humanitarian",
       "kind": "world",
       "category": "development"
+    },
+    {
+      "title": "How Geopolitics Spurred Air India’s Rerouting Strategy",
+      "url": "https://thediplomat.com/2026/12/how-geopolitics-spurred-air-indias-rerouting-strategy/",
+      "date": "2026-12-16T13:50:00+00:00",
+      "author": "Sankalp Gurjar",
+      "summary": "Although the Iran-U.S. war has affected airlines globally, the closure of Pakistani airspace is a problem exclusive to Indian carriers.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
     },
     {
       "title": "Japanese company testing solar-integrated materials for slope protection",
@@ -203,6 +373,16 @@
       "category": "solar"
     },
     {
+      "title": "Asia Is No Longer the World’s Worst Jailer of Journalists. Will That Last?",
+      "url": "https://thediplomat.com/2026/12/asia-is-no-longer-the-worlds-worst-jailer-of-journalists-will-that-last/",
+      "date": "2026-12-16T13:36:00+00:00",
+      "author": "Beh Lih Yi",
+      "summary": "The decline is encouraging but it should not be mistaken for an end to media repression.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Thailand raises residential solar rebates by 50%, lowers minimum system size",
       "url": "https://www.pv-magazine.com/2026/12/16/thailand-raises-residential-solar-rebates-by-50-lowers-minimum-system-size/",
       "date": "2026-12-16T13:33:24+00:00",
@@ -213,6 +393,16 @@
       "category": "solar"
     },
     {
+      "title": "The Reluctant Hawk: The Pragmatism Behind Takaichi Sanae’s Conservatism",
+      "url": "https://thediplomat.com/2026/12/the-reluctant-hawk-the-pragmatism-behind-takaichi-sanaes-conservatism/",
+      "date": "2026-12-16T13:22:00+00:00",
+      "author": "Jio Kamata",
+      "summary": "Takaichi is a staunch conservative – but the debate over the defense budget has revealed complexities to her policy positions.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Ukraine, Hungary introduce cross-border electricity auctions",
       "url": "https://www.pv-magazine.com/2026/12/16/ukraine-hungary-introduce-cross-border-electricity-auctions/",
       "date": "2026-12-16T13:18:53+00:00",
@@ -221,6 +411,16 @@
       "source": "pv magazine",
       "kind": "news",
       "category": "storage"
+    },
+    {
+      "title": "Prabowo Centralizes Power in Indonesia",
+      "url": "https://thediplomat.com/2026/12/prabowo-centralizes-power-in-indonesia/",
+      "date": "2026-12-16T13:03:00+00:00",
+      "author": "Paul Marshall",
+      "summary": "The country has been an important example of successful democratic transition in the Muslim world. But that achievement faces growing pressure.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
     },
     {
       "title": "Tesla’s solid-state transformer got everybody’s attention; how does it compare to other SSTs?",
@@ -263,6 +463,46 @@
       "category": "storage"
     },
     {
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "date": "2026-12-16T12:00:00+00:00",
+      "author": "",
+      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "date": "2026-12-16T12:00:00+00:00",
+      "author": "",
+      "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+      "date": "2026-12-16T12:00:00+00:00",
+      "author": "",
+      "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "date": "2026-12-16T12:00:00+00:00",
+      "author": "",
+      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
       "title": "Security Council LIVE: How do we make peace last?",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
       "date": "2026-12-16T12:00:00+00:00",
@@ -301,6 +541,16 @@
       "source": "pv magazine",
       "kind": "news",
       "category": "storage"
+    },
+    {
+      "title": "Agreed, Not Settled: Decoding the India-US Interim Bilateral Trade Agreement",
+      "url": "https://thediplomat.com/2026/12/agreed-not-settled-decoding-the-india-us-interim-bilateral-trade-agreement/",
+      "date": "2026-12-16T10:25:00+00:00",
+      "author": "Rushali Saha",
+      "summary": "While the deal brings in a degree of certainty in the economic relationship, the lack of clarity over the fine print makes any definitive assessment premature.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
     },
     {
       "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
@@ -593,16 +843,6 @@
       "category": "policy"
     },
     {
-      "title": "What Russia’s Classified Information Pact With North Korea Reveals",
-      "url": "https://thediplomat.com/2026/12/what-russias-classified-information-pact-with-north-korea-reveals/",
-      "date": "2026-12-15T15:39:00+00:00",
-      "author": "Jin-Tae Hwang",
-      "summary": "A little-noticed agreement provides a legal foundation for intelligence cooperation that could outlast the war in Ukraine.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "How the permitting law creates opportunity and risk for electric utilities",
       "url": "https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355/",
       "date": "2026-12-15T15:16:50+00:00",
@@ -643,26 +883,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "In a Taiwan War, Would China Strike First in Space?",
-      "url": "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space/",
-      "date": "2026-12-15T14:57:00+00:00",
-      "author": "Yuan-Chou Jing",
-      "summary": "China may increasingly value its counterspace arsenal as a deterrent and develop an approach resembling its nuclear policy of no first use.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "South Korea Wants to Be a Global Soft Power. Politics Is Now Threatening Those Plans.",
-      "url": "https://thediplomat.com/2026/12/south-korea-wants-to-be-a-global-soft-power-politics-is-now-threatening-those-plans/",
-      "date": "2026-12-15T14:29:00+00:00",
-      "author": "JB Bae",
-      "summary": "Several controversial comments have raised questions about racism and stereotypes in the government and ruling party.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "What do Palestinians in the Gaza Strip want for the future?",
       "url": "https://www.thenewhumanitarian.org/feature/2026/12/15/what-do-palestinians-gaza-strip-want-future",
       "date": "2026-12-15T14:02:48+00:00",
@@ -671,26 +891,6 @@
       "source": "The New Humanitarian",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "The KMT’s Next Test: The Legislative By-Elections",
-      "url": "https://thediplomat.com/2026/12/the-kmts-next-test-the-legislative-by-elections/",
-      "date": "2026-12-15T14:01:00+00:00",
-      "author": "Michael Cunningham",
-      "summary": "The KMT could finally score an outright legislative majority, but intensifying internal rivalries are undermining its efforts before the campaigns even begin.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Central Asian Death Toll in Ukraine Continues to Rise",
-      "url": "https://thediplomat.com/2026/12/central-asian-death-toll-in-ukraine-continues-to-rise/",
-      "date": "2026-12-15T13:18:00+00:00",
-      "author": "Kulobiddin Norov",
-      "summary": "Leaked Russian statistics show that deaths among Central Asian citizens fighting for Russia nearly quadrupled in 2025.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire",
@@ -753,26 +953,6 @@
       "category": "development"
     },
     {
-      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-      "date": "2026-12-15T12:00:00+00:00",
-      "author": "",
-      "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Child homicide rates in Latin America and Caribbean triple global average",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-      "date": "2026-12-15T12:00:00+00:00",
-      "author": "",
-      "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "Aypa Power receives County approval for 9.2GWh California BESS project",
       "url": "https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project/",
       "date": "2026-12-15T11:44:33+00:00",
@@ -803,26 +983,6 @@
       "category": "development"
     },
     {
-      "title": "Why Pakistan Didn’t Make It to the G20 Guest List",
-      "url": "https://thediplomat.com/2026/12/why-pakistan-didnt-make-it-to-the-g20-guest-list/",
-      "date": "2026-12-15T10:03:00+00:00",
-      "author": "Umair Jamal",
-      "summary": "Islamabad is viewing Washington's decision not to invite it as an accommodation of Indian concerns rather than the outcome of a pure economic judgment.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "India’s Pivot to Europe: A New Economic Grand Strategy",
-      "url": "https://thediplomat.com/2026/12/indias-pivot-to-europe-a-new-economic-grand-strategy/",
-      "date": "2026-12-15T09:28:00+00:00",
-      "author": "Muqtedar Khan",
-      "summary": "India's pivot to Europe is not simply a geopolitical adjustment necessitated by Trump, but an opportunity to reorient Indian grand strategy towards economic prosperity.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "The investment case meets reality: Managing value in a maturing UK BESS market",
       "url": "https://www.energy-storage.news/the-investment-case-meets-reality-managing-value-in-a-maturing-uk-bess-market/",
       "date": "2026-12-15T09:10:04+00:00",
@@ -831,16 +991,6 @@
       "source": "Energy-Storage.news",
       "kind": "news",
       "category": "storage"
-    },
-    {
-      "title": "A New Chapter in India-Canada Relations Opens",
-      "url": "https://thediplomat.com/2026/12/a-new-chapter-in-india-canada-relations-opens/",
-      "date": "2026-12-15T08:58:00+00:00",
-      "author": "Elizabeth Roche",
-      "summary": "Several pacts signed during Modi’s visit to Canada indicate that the 2023 rupture is history. But Canadian public opinion is skeptical of stronger ties with India.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "Under Prabowo, Indonesia’s Foreign Policy is Failing",
@@ -883,6 +1033,16 @@
       "category": "development"
     },
     {
+      "title": "The End of Lebanon",
+      "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Maha Yahya",
+      "summary": "Iran, Israel, and the assault on sovereignty.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "After Populist Economics",
       "url": "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing",
       "date": "2026-12-15T05:00:00+00:00",
@@ -923,16 +1083,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "The End of Lebanon",
-      "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Maha Yahya",
-      "summary": "Iran, Israel, and the assault on sovereignty.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "“Thinking Through the China Problem”",
       "url": "https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem",
       "date": "2026-12-15T05:00:00+00:00",
@@ -949,16 +1099,6 @@
       "author": "Hal Brands",
       "summary": "What will follow the American order.",
       "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "What China’s Microdrama Crackdown Reveals About Its Digital Statecraft",
-      "url": "https://thediplomat.com/2026/12/what-chinas-microdrama-crackdown-reveals-about-its-digital-statecraft/",
-      "date": "2026-12-15T04:35:00+00:00",
-      "author": "Hugh Harsono",
-      "summary": "A sharp divide has emerged between China's approach to AI-generated short-form video content and that of most Western governments.",
-      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -991,16 +1131,6 @@
       "source": "Energy-Storage.news",
       "kind": "news",
       "category": "storage"
-    },
-    {
-      "title": "US, Vietnam Conclude Trade Agreement on Sidelines of G20 Summit",
-      "url": "https://thediplomat.com/2026/12/us-vietnam-conclude-trade-agreement-on-sidelines-of-g20-summit/",
-      "date": "2026-12-15T04:15:00+00:00",
-      "author": "Sebastian Strangio",
-      "summary": "The signing marks an apparent end to 18 months of sometimes thorny negotiations, although Hanoi's final tariff rate has yet to be determined.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "Empty Chairs Foster Divisions at G-20",
@@ -1133,56 +1263,6 @@
       "category": "policy"
     },
     {
-      "title": "The Winter War Is About Ukraine’s Will",
-      "url": "https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/",
-      "date": "2026-12-14T14:19:01+00:00",
-      "author": "Cameron Abadi and Adam Tooze",
-      "summary": "Russia is targeting Ukrainian infrastructure to force it to give up the fight.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "In targeting European overcapacity, the US sends mixed signals",
-      "url": "https://www.atlanticcouncil.org/blogs/econographics/in-targeting-european-overcapacity-the-us-sends-mixed-signals/",
-      "date": "2026-12-14T13:56:19+00:00",
-      "author": "Bryant Trick",
-      "summary": "The US is right to worry about global overcapacity. But by targeting European allies with new trade restrictions, Washington risks undermining the very cooperation needed to address it.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges",
-      "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
-      "date": "2026-12-14T13:28:42+00:00",
-      "author": "Ethan Howland",
-      "summary": "The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "How Corporate America Is Checking Trump’s Foreign Policy",
-      "url": "https://foreignpolicy.com/2026/12/14/trump-putin-russia-corruption-diesel-deal/",
-      "date": "2026-12-14T13:06:24+00:00",
-      "author": "Beniamino Irdi",
-      "summary": "Some U.S. companies know better than this White House who the country’s adversaries are.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "What PJM’s capacity auction is telling us about the electricity market: COO Stu Bresler",
-      "url": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/",
-      "date": "2026-12-14T13:03:35+00:00",
-      "author": "Stu Bresler",
-      "summary": "PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the possibility that this happens again, writes Bresler.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "general"
-    },
-    {
       "title": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
       "url": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/",
       "date": "2026-12-14T12:00:12+00:00",
@@ -1191,56 +1271,6 @@
       "source": "Energy-Storage.news",
       "kind": "news",
       "category": "storage"
-    },
-    {
-      "title": "Dispatch from Miami: It’s time to remake the global order for the Intelligence Age",
-      "url": "https://www.atlanticcouncil.org/content-series/inflection-points/dispatch-from-miami-its-time-to-remake-the-global-order-for-the-intelligence-age/",
-      "date": "2026-12-14T12:00:00+00:00",
-      "author": "Frederick Kempe",
-      "summary": "G20 leaders meet in Florida amid a breakdown of the international order and the start of a technological revolution.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-      "date": "2026-12-14T12:00:00+00:00",
-      "author": "",
-      "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-      "date": "2026-12-14T12:00:00+00:00",
-      "author": "",
-      "summary": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Trump’s Mineral Deals Face the Heat",
-      "url": "https://foreignpolicy.com/2026/12/14/trump-rare-earth-mineral-oversight-scrutiny-economic-headwinds/",
-      "date": "2026-12-14T11:00:46+00:00",
-      "author": "Christina Lu",
-      "summary": "After a two-year bonanza, questions are piling up.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Algeria, the reluctant middle power",
-      "url": "https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power/",
-      "date": "2026-12-14T11:00:00+00:00",
-      "author": "Hannah Rae Armstrong",
-      "summary": "Algeria's deployment to Niger is a shift in its foreign policy that could boost energy security and regional development, but risks drawing it deeper into the Sahel.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "What the floods left behind: survivors in Nepal search for hope among the ruins – in pictures",
@@ -1503,16 +1533,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "Republicans go after California’s clean ports rules",
-      "url": "https://www.canarymedia.com/articles/sea-transport/republicans-go-after-clean-port-rules",
-      "date": "2026-12-10T17:00:00+00:00",
-      "author": "Jeff St. John",
-      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome to California Wire! Let’s get right into this week’s topic: The Republicans in…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "general"
-    },
-    {
       "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
       "url": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
       "date": "2026-12-10T13:00:27+00:00",
@@ -1551,16 +1571,6 @@
       "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "East Coast states are searching for the way forward on offshore wind",
-      "url": "https://www.canarymedia.com/articles/offshore-wind/east-coast-states-forward-offshore-wind",
-      "date": "2026-12-10T08:30:00+00:00",
-      "author": "Maria Gallucci",
-      "summary": "At the tail end of 2016, America’s first commercial offshore wind farm started spinning near the Rhode Island coast. The five-turbine Block Island project was heralded as a symbol of a cleaner future for the East Coast power grid. That…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "wind"
     },
     {
       "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
@@ -1851,16 +1861,6 @@
       "source": "EIA Today in Energy",
       "kind": "analysis",
       "category": "oilgas"
-    },
-    {
-      "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-      "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-      "date": "2026-11-27T19:00:00+00:00",
-      "author": "Ayesha Tandon",
-      "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by…",
-      "source": "Carbon Brief",
-      "kind": "analysis",
-      "category": "general"
     },
     {
       "title": "Global electricity generation more than doubled from 2000 to 2025",
