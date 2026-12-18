@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T09:43:41+00:00",
+  "fetchedAt": "2026-12-18T17:44:02+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,24 +123,384 @@
   ],
   "items": [
     {
-      "title": "UK startup raises £2.4 million for AI-powered solar forecasting",
-      "url": "https://www.pv-magazine.com/2026/12/18/uk-startup-raises-2-4-million-for-ai-powered-solar-forecasting/",
-      "date": "2026-12-18T09:24:20+00:00",
-      "author": "Patrick Jowett",
-      "summary": "SKAIY founders say its forecasting technology, combining ground-based sky cameras and AI to predict changes in solar generation up to an hour ahead, is currently being installed across more than 500 MW of solar capacity.",
+      "title": "What Is the Future of GOP Foreign Policy?",
+      "url": "https://foreignpolicy.com/2026/12/18/trump-vance-rubio-iran-republican-future/",
+      "date": "2026-12-18T17:28:45+00:00",
+      "author": "Matthew Kroenig",
+      "summary": "The next Republican president will decide.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "UN succession shambles, Yemen’s worsening war, and a massacre in Mozambique: The Cheat Sheet",
+      "url": "https://www.thenewhumanitarian.org/news/2026/12/18/un-succession-yemen-war-massacre-mozambique-cheat-sheet",
+      "date": "2026-12-18T16:44:43+00:00",
+      "author": "",
+      "summary": "A weekly read to keep you in the loop on humanitarian issues.",
+      "source": "The New Humanitarian",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "The 10 biggest US clean energy stories of 2026",
+      "url": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+      "date": "2026-12-18T16:42:00+00:00",
+      "author": "Kathryn Krawczyk",
+      "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most consequential…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "general"
+    },
+    {
+      "title": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
+      "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action/",
+      "date": "2026-12-18T16:40:36+00:00",
+      "author": "Blathnaid O'Dea",
+      "summary": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
+      "date": "2026-12-18T16:12:41+00:00",
+      "author": "Lauren Schenkman",
+      "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "wind"
+    },
+    {
+      "title": "Lipsky and Chhangani quoted in Mid-day on the language that disappeared in the Doral Declaration",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-chhangani-quoted-in-mid-day-on-the-language-that-disappeared-in-the-doral-declaration/",
+      "date": "2026-12-18T15:32:57+00:00",
+      "author": "dghadiali",
+      "summary": "Read the full article here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The US-South Korean civil nuclear alliance",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-us-south-korean-civil-nuclear-alliance/",
+      "date": "2026-12-18T15:32:12+00:00",
+      "author": "Joyce Connery and Sungyeol Choi",
+      "summary": "The United States and South Korea can leverage a new strategic partnership to meet demand for nuclear energy around the world.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Mark joined KQED on the global memory chip storage due to AI",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/mark-joined-kqed-on-the-global-memory-chip-storage-due-to-ai/",
+      "date": "2026-12-18T15:32:06+00:00",
+      "author": "dghadiali",
+      "summary": "Listen the full podcast here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Yin quoted in South Shore Press on further chip legislation leading Beijing to reinstate export controls",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/yin-quoted-in-south-shore-press-on-further-chip-legislation-leading-beijing-to-reinstate-export-controls/",
+      "date": "2026-12-18T15:30:33+00:00",
+      "author": "dghadiali",
+      "summary": "Read the full article here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-joined-bfm-89-9-on-the-proposed-changes-in-the-g20-joint-declaration-on-trade-ai-and-dollar-dominance/",
+      "date": "2026-12-18T15:29:43+00:00",
+      "author": "dghadiali",
+      "summary": "Listen to the full interview here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Chhangani quoted in Valor International on the G20 surviving despite considerable tensions",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-valor-international-on-the-g20-surviving-despite-considerable-tensions/",
+      "date": "2026-12-18T15:28:40+00:00",
+      "author": "dghadiali",
+      "summary": "Read the full article here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Lipsky interviewed by Bill O’Reilly on Trump’s Strategy and the aftermath of the G20 summit",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-by-bill-oreilly-on-trumps-strategy-and-the-aftermath-of-the-g20-summit/",
+      "date": "2026-12-18T15:27:32+00:00",
+      "author": "dghadiali",
+      "summary": "Watch the full interview here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "German Bundesrat approves 2027 renewables law and grid package",
+      "url": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/",
+      "date": "2026-12-18T15:27:16+00:00",
+      "author": "Brian Publicover",
+      "summary": "Germany's Bundesrat has approved the 2027 Renewable Energy Sources Act (EEG) and a separate grid connection package without seeking further mediation, clearing the way for both laws to take effect. Key provisions of the renewables law…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Senator Coons at the Transatlantic Forum cited in Wall Street Journal on the bipartisan consensus needed to rein in tariffs",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/senator-coons-at-the-transatlantic-forum-cited-in-wall-street-journal-on-the-bipartisan-consensus-needed-to-rein-in-tariffs/",
+      "date": "2026-12-18T15:26:27+00:00",
+      "author": "dghadiali",
+      "summary": "Read the full article here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Lipsky quoted in New York Times on the source of China’s global trade imbalance",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-source-of-chinas-global-trade-imbalance/",
+      "date": "2026-12-18T15:24:58+00:00",
+      "author": "dghadiali",
+      "summary": "Read the full article here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Nikoladze cited by ACAMS on Hezbollah’s financial footprint in Venezuela",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-cited-by-acams-on-hezbollahs-financial-footprint-in-venezuela/",
+      "date": "2026-12-18T15:23:02+00:00",
+      "author": "dghadiali",
+      "summary": "Read the full article here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Chhangani cited in Bruegel on the digital renminbi and the understanding that other countries will use it in their markets",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-bruegel-on-the-digital-renminbi-and-the-understanding-that-other-countries-will-use-it-in-their-markets/",
+      "date": "2026-12-18T15:22:08+00:00",
+      "author": "dghadiali",
+      "summary": "Read the full paper here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-voice-of-america-chinese-on-chinas-negotiating-space-in-the-us-china-trade-truce/",
+      "date": "2026-12-18T15:21:03+00:00",
+      "author": "dghadiali",
+      "summary": "Watch the full interview here",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+      "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+      "date": "2026-12-18T15:13:01+00:00",
+      "author": "Brian Martucci",
+      "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies…",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "oilgas"
+    },
+    {
+      "title": "UK government pauses grid connection offers beyond 2030",
+      "url": "https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030/",
+      "date": "2026-12-18T14:08:53+00:00",
+      "author": "Matthew Lynas",
+      "summary": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "policy"
+    },
+    {
+      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "date": "2026-12-18T14:00:00+00:00",
+      "author": "",
+      "summary": "U.S. nuclear power plant operators plan to add about 1,049 megawatts of nuclear capacity additions through planned uprates by 2034, according to reports filed to us in our latest Preliminary Monthly Electric Generator Inventory (EIA-860M)…",
+      "source": "EIA Today in Energy",
+      "kind": "analysis",
+      "category": "nuclear"
+    },
+    {
+      "title": "Sodium-ion battery storage enters China’s data center market",
+      "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
+      "date": "2026-12-18T13:22:54+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Brazil Resists Trump at the G-20",
+      "url": "https://foreignpolicy.com/2026/12/18/g20-summit-trump-lula-brazil-canada-mexico/",
+      "date": "2026-12-18T13:00:42+00:00",
+      "author": "Catherine Osborn",
+      "summary": "The country was the only member that refused to sign the summit declaration.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan",
+      "url": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
+      "date": "2026-12-18T12:51:18+00:00",
+      "author": "Sergio Matalucci",
+      "summary": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy and Thyssenkrupp…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Chinese PV Industry Brief: Shanghai, Hubei allocate 2,134.7 GWh of solar power in 2027 mechanism price auctions",
+      "url": "https://www.pv-magazine.com/2026/12/18/chinese-pv-industry-brief-shanghai-hubei-allocate-2134-7-gwh-of-solar-power-in-2027-mechanism-price-auctions/",
+      "date": "2026-12-18T12:41:52+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Shanghai and Hubei have awarded 2,134.7 GWh of solar electricity under their 2027 renewable energy mechanism price auctions, selecting a combined 86,565 PV projects. The clearing prices were CNY 0.390/kWh ($0.0574/kWh) in Shanghai and CNY…",
       "source": "pv magazine",
       "kind": "news",
       "category": "solar"
     },
     {
-      "title": "Statkraft signs CfD PPA for Cambridgeshire solar farm",
-      "url": "https://www.pv-magazine.com/2026/12/18/statkraft-signs-cfd-ppa-for-cambridgeshire-solar-farm/",
-      "date": "2026-12-18T09:14:29+00:00",
+      "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
+      "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
+      "date": "2026-12-18T12:36:36+00:00",
+      "author": "Cameron Murray",
+      "summary": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Uniper’s first UK solar farm enters commercial operation in Staffordshire",
+      "url": "https://www.pv-magazine.com/2026/12/18/unipers-first-uk-solar-farm-enters-commercial-operation-in-staffordshire/",
+      "date": "2026-12-18T12:33:31+00:00",
       "author": "Matthew Lynas",
-      "summary": "Deal with UK developer is Statkraft’s 18th contracts for difference (CfD) power purchase agreement (PPA) in the United Kingdom. The agreement could be used to mitigate negative pricing impact on CfD-backed project.",
+      "summary": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar.",
       "source": "pv magazine",
       "kind": "news",
       "category": "solar"
+    },
+    {
+      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+      "date": "2026-12-18T12:10:52+00:00",
+      "author": "Orla Dwyer",
+      "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The…",
+      "source": "Carbon Brief",
+      "kind": "analysis",
+      "category": "oilgas"
+    },
+    {
+      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+      "date": "2026-12-18T12:00:00+00:00",
+      "author": "",
+      "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "El Niño: We Have the Tools to Prevent It From Becoming a Crisis",
+      "url": "https://www.ipsnews.net/2026/12/el-nino-we-have-the-tools-to-prevent-it-from-becoming-a-crisis/",
+      "date": "2026-12-18T11:57:42+00:00",
+      "author": "Maximo Torero",
+      "summary": "Latin America and the Caribbean are facing a major climate threat. Unlike in previous crises, however, this time we have a decisive advantage: science allows us to anticipate many of the risks. Waiting until losses occur before taking…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Poland’s solar capacity to overtake coal in 2027",
+      "url": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027/",
+      "date": "2026-12-18T11:03:32+00:00",
+      "author": "Patrick Jowett",
+      "summary": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "All Ukraine Wants for Christmas Is Weapons",
+      "url": "https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/",
+      "date": "2026-12-18T11:00:42+00:00",
+      "author": "Sam Skove",
+      "summary": "But Kyiv is still waiting on U.S. decisions on multiple requests, according to Ukraine’s representative in Washington.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
+      "url": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland/",
+      "date": "2026-12-18T10:36:35+00:00",
+      "author": "Blathnaid O'Dea",
+      "summary": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "general"
+    },
+    {
+      "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
+      "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says/",
+      "date": "2026-12-18T10:03:27+00:00",
+      "author": "Andy Colthorpe",
+      "summary": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Japan funds perovskite control and battery inspection startup studies",
+      "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
+      "date": "2026-12-18T10:01:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "A Conversation With Kalshi Cofounder and CEO Tarek Mansour",
+      "url": "https://cfrontherecord.podbean.com/e/a-conversation-with-kalshi-cofounder-and-ceo-tarek-mansour/",
+      "date": "2026-12-18T10:00:00+00:00",
+      "author": "",
+      "summary": "Title: A Conversation With Kalshi Cofounder and CEO Tarek Mansour In this episode, Kalshi cofounder and CEO Tarek Mansour discusses the rise of prediction markets, their promise as hedging and forecasting tools, and the evolving regulatory…",
+      "source": "Council on Foreign Relations",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Spain and Europe’s Far-Right Tide",
+      "url": "https://www.ipsnews.net/2026/12/spain-and-europes-far-right-tide/",
+      "date": "2026-12-18T09:56:04+00:00",
+      "author": "Ines M Pousadela",
+      "summary": "Spain’s 29 November election has put the far right on course to enter national government for the first time since the Franco dictatorship ended in 1975. The conservative People’s Party (PP) opened talks to form a government with the…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline",
+      "url": "https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline/",
+      "date": "2026-12-18T09:54:17+00:00",
+      "author": "Cameron Murray",
+      "summary": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage"
     },
     {
       "title": "As Military Conflicts Escalate, Arms Sales Hit a New High",
@@ -153,6 +513,26 @@
       "category": "development"
     },
     {
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "date": "2026-12-18T09:00:00+00:00",
+      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "date": "2026-12-18T09:00:00+00:00",
+      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
+      "summary": "How AI can rebuild community and reimagine politics.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage",
       "url": "https://www.energy-storage.news/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage/",
       "date": "2026-12-18T08:46:07+00:00",
@@ -161,16 +541,6 @@
       "source": "Energy-Storage.news",
       "kind": "news",
       "category": "storage"
-    },
-    {
-      "title": "Sichuan leads Asia’s November irradiance gains after missing out in October",
-      "url": "https://www.pv-magazine.com/2026/12/18/sichuan-leads-asias-november-irradiance-gains-after-missing-out-in-october/",
-      "date": "2026-12-18T08:34:43+00:00",
-      "author": "Patrick Jowett",
-      "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that central and northern China recorded irradiance levels well above average last month, with the largest positive anomaly over the Sichuan Basin.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
     },
     {
       "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
@@ -213,66 +583,6 @@
       "category": "storage"
     },
     {
-      "title": "Silver prices expected to consolidate in early 2027 as solar demand weakens",
-      "url": "https://www.pv-magazine.com/2026/12/18/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens/",
-      "date": "2026-12-18T08:14:08+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Silver prices are expected to consolidate in the first half of 2027 before potentially recovering later in the year, as a stronger US dollar, elevated Treasury yields and easing physical market tightness weigh on the precious metal…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
-      "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
-      "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables/",
-      "date": "2026-12-18T08:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "Scaling up offshore PV: French companies SolarinBlue and Offsolar merge operations",
-      "url": "https://www.pv-magazine.com/2026/12/18/scaling-up-offshore-pv-french-companies-solarinblue-and-offsolar-merge-operations/",
-      "date": "2026-12-18T07:58:08+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "French offshore solar developers SolarinBlue and Offsolar are merging their operations to scale up floating PV deployment in France and international markets. The combined entity will operate under the SolarinBlue name, bringing together…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
-      "title": "China solar module export prices steady despite destocking pressures, upstream weakness",
-      "url": "https://www.pv-magazine.com/2026/12/18/china-solar-module-export-prices-steady-despite-destocking-pressures-upstream-weakness/",
-      "date": "2026-12-18T07:51:03+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "In a new weekly update for pv magazine , OPIS, a Dow Jones company, provides a quick look at the main price trends in the global PV industry.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
-      "title": "Statkraft approves 400 MW/1.6 GWh battery in Chile",
-      "url": "https://www.pv-magazine.com/2026/12/18/statkraft-approves-400-mw-1-6-gwh-battery-in-chile/",
-      "date": "2026-12-18T07:30:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Norwegian energy company Statkraft has approved a $300 million investment in a 400 MW/1.6 GWh battery energy storage system (BESS) paired with 116 MW of solar PV in Chile's Antofagasta region, with commercial operations scheduled for 2029.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "French solar groups challenge plans to terminate legacy contracts",
-      "url": "https://www.pv-magazine.com/2026/12/18/french-solar-groups-challenge-plans-to-terminate-legacy-contracts/",
-      "date": "2026-12-18T07:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "French solar industry groups are preparing legal action against plans to end long-standing solar contracts, while a separate industry initiative has identified more than 1,600 affected projects.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
       "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
       "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
       "date": "2026-12-18T07:00:00+00:00",
@@ -283,18 +593,8 @@
       "category": "general"
     },
     {
-      "title": "Japanese-Korean consortium offers industrial heat pump for plastic resin drying",
-      "url": "https://www.pv-magazine.com/2026/12/18/japanese-korean-consortium-offers-industrial-heat-pump-for-plastic-resin-drying/",
-      "date": "2026-12-18T06:45:22+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "A consortium of Japanese companies has developed a heat recovery heat pump capable of producing hot air at temperatures of up to 80 C for plastic resin drying. The system reportedly achieves a coefficient of performance of 4.0. Commercial…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "general"
-    },
-    {
       "title": "China Is Writing the AI Rulebook",
-      "url": "https://foreignpolicy.com/2026/12/18/china-ai-rulebook-us-competition/",
+      "url": "https://foreignpolicy.com/2026/12/18/china-us-ai-race-competition-models-chips/",
       "date": "2026-12-18T05:01:02+00:00",
       "author": "Jack Sato",
       "summary": "Pax Silica’s lack of attention to governance is short-sighted.",
@@ -309,26 +609,6 @@
       "author": "John Haltiwanger and Rishi Iyengar",
       "summary": "“Something will probably happen with Cuba over the not too distant future,” Trump recently said.",
       "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "More than 400 incidents this year alone confirm: Russia is at war with Europe",
-      "url": "https://www.atlanticcouncil.org/dispatches/more-than-400-incidents-this-year-alone-confirm-russia-is-at-war-with-europe/",
-      "date": "2026-12-17T22:50:37+00:00",
-      "author": "John E. Herbst",
-      "summary": "A new tracker shows how the Kremlin increasingly seeks to influence the political and security environment in Europe through hostile actions.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Wartime Ukraine takes another big step toward future EU membership",
-      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/wartime-ukraine-takes-another-big-step-toward-future-eu-membership/",
-      "date": "2026-12-17T22:43:04+00:00",
-      "author": "Peter Dickinson",
-      "summary": "Wartime Ukraine took another big step toward future EU membership this week when European leaders agreed to open the final two of six negotiation clusters governing the country’s accession bid, writes Peter Dickinson.",
-      "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -353,42 +633,22 @@
       "category": "oilgas"
     },
     {
-      "title": "Cuba and Nicaragua are losing friends in their own hemisphere. Colombia is the latest.",
-      "url": "https://www.atlanticcouncil.org/dispatches/cuba-and-nicaragua-are-losing-friends-in-their-own-hemisphere-colombia-is-the-latest/",
-      "date": "2026-12-17T21:54:06+00:00",
-      "author": "María Fernanda Bozmoski, Jason Marczak",
-      "summary": "Bogotá’s recent diplomatic break with Havana and Managua reflects a wider shift in the region.",
-      "source": "Atlantic Council",
+      "title": "How China Could Take Control of the Memory Industry",
+      "url": "https://thediplomat.com/2026/12/how-china-could-take-control-of-the-memory-industry/",
+      "date": "2026-12-17T21:33:00+00:00",
+      "author": "Nero Huang",
+      "summary": "It would amount to a total rewrite of Asia-Pacific economies, which are increasingly reliant on those same chips.",
+      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
     },
     {
-      "title": "Senator Chris Coons on how the new Congress could reshape US foreign policy",
-      "url": "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/senator-chris-coons-on-how-the-new-congress-could-reshape-us-foreign-policy/",
-      "date": "2026-12-17T21:49:02+00:00",
-      "author": "Frederick Kempe",
-      "summary": "As the new Congress prepares to take office, US Senator Chris Coons (D-DE) joins Frederick Kempe to discuss the future of US foreign policy under President Donald Trump.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Ukraine’s innovative defense of critical infrastructure offers important lessons",
-      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-innovative-defense-of-critical-infrastructure-offers-important-lessons/",
-      "date": "2026-12-17T21:24:02+00:00",
-      "author": "Shelby Magid, Olivia Yanchik",
-      "summary": "Ukraine’s experience of defending the country’s civilian infrastructure against Russia’s evolving aerial threat is unrivaled and offers important lessons that will help to define international air defense doctrine for years to come, write…",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The West must (again) reject Putin’s demands for a new European security order",
-      "url": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/",
-      "date": "2026-12-17T21:16:52+00:00",
-      "author": "Ian Brzezinski and Philippe Dickinson",
-      "summary": "Five years after Putin demanded a new security order, the West must again reject Moscow’s renewed ultimatum.",
-      "source": "Atlantic Council",
+      "title": "When Chinese Workers Receive Liquor as Pay",
+      "url": "https://thediplomat.com/2026/12/when-chinese-workers-receive-liquor-as-pay/",
+      "date": "2026-12-17T21:06:00+00:00",
+      "author": "Sara Hsu",
+      "summary": "Wage arrears are a significant problem in China. Some workers are receiving back pay in goods, not cash.",
+      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -403,32 +663,12 @@
       "category": "geopolitics"
     },
     {
-      "title": "The Middle East’s hidden cancer epidemic is a gendered crisis",
-      "url": "https://www.atlanticcouncil.org/blogs/menasource/the-middle-easts-hidden-cancer-epidemic-is-a-gendered-crisis/",
-      "date": "2026-12-17T19:05:44+00:00",
-      "author": "Daniel E. Zoughbie",
-      "summary": "Public health experts must carefully craft cancer prevention programs to help tackle a health challenge that affects different populations in different ways.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Sara Duterte Impeached, Barred From Running in the Philippines’ 2028 Election",
       "url": "https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/",
       "date": "2026-12-17T18:35:00+00:00",
       "author": "Shannon Tiezzi",
       "summary": "The verdict eliminates the early top contender for the 2028 presidential race.",
       "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The next Congress will inherit three big foreign policy funding decisions",
-      "url": "https://www.atlanticcouncil.org/dispatches/the-next-congress-will-inherit-three-big-foreign-policy-funding-decisions/",
-      "date": "2026-12-17T18:22:52+00:00",
-      "author": "Daniel Giamo",
-      "summary": "Congress has managed to keep the government's lights on, but punted three foreign affairs questions off to 2027.",
-      "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -447,20 +687,20 @@
       "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
       "date": "2026-12-17T18:00:00+00:00",
       "author": "Meris Lutz",
-      "summary": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
+      "summary": "Regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy, said Mary Yang, an energy lawyer who previously worked as external counsel for PJM.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "policy"
     },
     {
-      "title": "Sports teams are becoming venture capitalists and reshaping sports diplomacy",
-      "url": "https://www.atlanticcouncil.org/dispatches/sports-teams-are-becoming-venture-capitalists-and-reshaping-sports-diplomacy/",
-      "date": "2026-12-17T17:59:46+00:00",
-      "author": "Scott Frederick and Matt Lindgren",
-      "summary": "Sports teams are tackling venture capital and creating economic relationships that go beyond the game.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
+      "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
+      "url": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
+      "date": "2026-12-17T18:00:00+00:00",
+      "author": "Zachary Smith",
+      "summary": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of Nevada Solar Guide.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "solar"
     },
     {
       "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
@@ -563,6 +803,16 @@
       "category": "geopolitics"
     },
     {
+      "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
+      "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+      "date": "2026-12-17T15:35:00+00:00",
+      "author": "Diana DiGangi",
+      "summary": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "policy"
+    },
+    {
       "title": "Carl Minzner on China’s Demographic Decline – and How Authoritarian Politics Could Make Things Worse",
       "url": "https://thediplomat.com/2026/12/carl-minzner-on-chinas-demographic-decline-and-how-authoritarian-politics-could-make-things-worse/",
       "date": "2026-12-17T15:11:00+00:00",
@@ -593,16 +843,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "Why Turkey and Romania are building a defense partnership of necessity in the Black Sea",
-      "url": "https://www.atlanticcouncil.org/blogs/turkeysource/turkey-and-romania-black-sea-defense-partnership/",
-      "date": "2026-12-17T14:36:47+00:00",
-      "author": "Arnold C. Dupuy",
-      "summary": "Their growing defense partnership could close capability gaps on NATO's eastern flank.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Ukraine’s Resilience Has Its Limits",
       "url": "https://foreignpolicy.com/2026/12/17/ukraine-war-russia-society-resilience-economy-recruitment/",
       "date": "2026-12-17T14:00:56+00:00",
@@ -621,16 +861,6 @@
       "source": "EIA Today in Energy",
       "kind": "analysis",
       "category": "general"
-    },
-    {
-      "title": "Ten questions shaping 2027 in Latin America and the Caribbean",
-      "url": "https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean/",
-      "date": "2026-12-17T14:00:00+00:00",
-      "author": "the Adrienne Arsht Latin America Center",
-      "summary": "From shifting US priorities to political transitions and economic uncertainty, here are the issues to watch in the year ahead.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "The EU Activates ‘Crypto Anti-Circumvention Tool’ for Kyrgyzstan",
@@ -857,7 +1087,7 @@
       "url": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
       "date": "2026-12-17T05:00:07+00:00",
       "author": "Rebecca Ratcliffe",
-      "summary": "About 5,000 Ukrainian servicemen have frozen their sperm in case they don’t return from defending their country. Here, two women tell their stories • Photographs by Antonio Faccilongo Anastasia arrived in the world on 28 July, with blond…",
+      "summary": "About 5,000 Ukrainian servicemen have frozen their sperm in case they don’t return from defending their country. Here, two women tell their stories • Photographs by Antonio Faccilongo Anastasiia arrived in the world on 28 July, with blond…",
       "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
@@ -893,26 +1123,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia/",
-      "date": "2026-12-16T21:25:07+00:00",
-      "author": "Markus Garlauskas, Bee Yun Jo, Brian Kerg",
-      "summary": "With China gaming out plans to isolate Japan, and North Korea fighting alongside Russia in Ukraine, South Korea, Japan, and the US must work together more effectively. Despite bilateral tensions, there are practical steps they can take to…",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date",
-      "url": "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
-      "date": "2026-12-16T20:34:13+00:00",
-      "author": "Alexandra Sharp",
-      "summary": "The exchange marks a rare moment of successful U.S. peacemaking.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
       "url": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
       "date": "2026-12-16T20:00:00+00:00",
@@ -943,34 +1153,14 @@
       "category": "geopolitics"
     },
     {
-      "title": "Tajikistan Needs to Free Manuchehr Kholiqnazarov",
-      "url": "https://thediplomat.com/2026/12/tajikistan-needs-to-free-manuchehr-kholiqnazarov/",
-      "date": "2026-12-16T18:32:00+00:00",
-      "author": "Rachel Gasowski and Oiqand Sohibnazarova",
-      "summary": "“My father’s story is important because the brave, silent choices he made shaped a life that goes well beyond our family and even our country.”",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Highland Electric Fleets adding edge compute to school bus yards",
       "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
       "date": "2026-12-16T18:20:43+00:00",
       "author": "Brian Martucci",
-      "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
+      "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring on-site generation or local grid upgrades, the company says.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "storage"
-    },
-    {
-      "title": "After China-US Summit, Beijing Speaks for Trump on Taiwan",
-      "url": "https://thediplomat.com/2026/12/after-china-us-summit-beijing-speaks-for-trump-on-taiwan/",
-      "date": "2026-12-16T17:51:00+00:00",
-      "author": "Eddy Yen-Ting Lin",
-      "summary": "Washington’s silence on Taiwan has kept U.S. policy ambiguous, but it has also handed Beijing the narrative.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
@@ -1011,26 +1201,6 @@
       "source": "The New Humanitarian",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "Tesla’s solid-state transformer got everybody’s attention; how does it compare to other SSTs?",
-      "url": "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/",
-      "date": "2026-12-16T13:02:05+00:00",
-      "author": "Liam Critchley",
-      "summary": "What exactly is Tesla's recent solid-state transformer (SST) product, and how does it compare to those announced by other companies?",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "ev"
-    },
-    {
-      "title": "US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment",
-      "url": "https://www.energy-storage.news/us-roundup-doe-heco-loan-fpl-inaugurates-800mwh-bess-base-powers-us500-million-walmart-commitment/",
-      "date": "2026-12-16T12:49:24+00:00",
-      "author": "Andy Colthorpe",
-      "summary": "This edition of news in brief spans the US energy storage market from large-scale to residential, but the common theme is perhaps utility participation.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage"
     },
     {
       "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -1133,16 +1303,6 @@
       "category": "development"
     },
     {
-      "title": "Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark",
-      "url": "https://www.energy-storage.news/qair-decade-battman-progress-bess-construction-poland-france-denmark/",
-      "date": "2026-12-16T08:49:44+00:00",
-      "author": "Cameron Murray",
-      "summary": "IPPs Qair, Decade Energy, BattMan Energy and European Energy have progressed projects towards construction with supply deals, investment decisions and financings, spanning three countries and 1.75GWh of combined capacity.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
       "title": "Nuclear Justice Activist, Mountaineer Puts Community at Forefront of Her Advocacy",
       "url": "https://www.ipsnews.net/2026/12/nuclear-justice-activist-mountaineer-puts-community-at-forefront-of-her-advocacy/",
       "date": "2026-12-16T08:47:23+00:00",
@@ -1193,16 +1353,6 @@
       "category": "development"
     },
     {
-      "title": "France’s New Hope Is a Different Extreme Right",
-      "url": "https://foreignpolicy.com/2026/12/16/france-lisnard-election-president-le-pen-far-right/",
-      "date": "2026-12-16T07:44:28+00:00",
-      "author": "Robert Zaretsky",
-      "summary": "The free-market David Lisnard has emerged as the most likely obstacle to Marine Le Pen.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Syrian Children Living in Fear as Lingering Effects of War Continues",
       "url": "https://www.ipsnews.net/2026/12/syrian-children-living-in-fear-as-lingering-effects-of-war-continues/",
       "date": "2026-12-16T07:10:45+00:00",
@@ -1213,16 +1363,6 @@
       "category": "development"
     },
     {
-      "title": "Trump, Xi Prepare for High-Stakes Trade Talks",
-      "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
-      "date": "2026-12-15T21:33:58+00:00",
-      "author": "Alexandra Sharp",
-      "summary": "Pressure to toughen U.S. export controls could hurt efforts to extend their tariff truce.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Realists at Odds: The Greatest Family Feud in International Affairs",
       "url": "https://warontherocks.com/realists-at-odds-the-greatest-family-feud-in-international-affairs/",
       "date": "2026-12-15T21:05:50+00:00",
@@ -1231,16 +1371,6 @@
       "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
-      "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
-      "date": "2026-12-15T19:19:27+00:00",
-      "author": "Brian Martucci",
-      "summary": "Average prices for utility-scale energy storage systems fell 9% year over year in the quarter. It’s unclear whether the pattern will hold for much longer, however.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "storage"
     },
     {
       "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
@@ -1263,16 +1393,6 @@
       "category": "development"
     },
     {
-      "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
-      "url": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508/",
-      "date": "2026-12-15T17:32:10+00:00",
-      "author": "Luis A. Reyes Jr.",
-      "summary": "Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes Kit Carson Electric Cooperative CEO Luis A. Reyes Jr. A technically accurate presentation can still fall short.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
       "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
       "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
       "date": "2026-12-15T17:10:28+00:00",
@@ -1283,42 +1403,12 @@
       "category": "policy"
     },
     {
-      "title": "DOE makes $47M available for HVAC, other building innovations",
-      "url": "https://www.utilitydive.com/news/doe-makes-47m-available-for-hvac-other-building-innovations/877346/",
-      "date": "2026-12-15T15:50:23+00:00",
-      "author": "Joe Burns",
-      "summary": "The U.S. Department of Energy will make awards up to $2 million each for the development of next-generation building controls, heating and cooling systems and construction material.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "policy"
-    },
-    {
-      "title": "How the permitting law creates opportunity and risk for electric utilities",
-      "url": "https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355/",
-      "date": "2026-12-15T15:16:50+00:00",
-      "author": "Diana DiGangi",
-      "summary": "Reforms could speed project construction, but utilities must ensure they are “not running so fast that they don't have clear traceability of the benefit and value of particular projects,” one expert said. “It's a new way of operating.”",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "policy"
-    },
-    {
       "title": "What do Palestinians in the Gaza Strip want for the future?",
       "url": "https://www.thenewhumanitarian.org/feature/2026/12/15/what-do-palestinians-gaza-strip-want-future",
       "date": "2026-12-15T14:02:48+00:00",
       "author": "Eric Reidy",
       "summary": "A collection of our recent reporting on who gets to decide what comes next in the Gaza Strip, and what’s at stake.",
       "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "date": "2026-12-15T12:00:00+00:00",
-      "author": "",
-      "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
-      "source": "UN News",
       "kind": "world",
       "category": "development"
     },
@@ -1373,21 +1463,21 @@
       "category": "development"
     },
     {
-      "title": "The Age of Great-Power Dysfunction",
-      "url": "https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Hal Brands",
-      "summary": "What will follow the American order.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "The End of Lebanon",
       "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
       "date": "2026-12-15T05:00:00+00:00",
       "author": "Maha Yahya",
       "summary": "Iran, Israel, and the assault on sovereignty.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The Age of Great-Power Dysfunction",
+      "url": "https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Hal Brands",
+      "summary": "What will follow the American order.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
@@ -1503,16 +1593,6 @@
       "category": "development"
     },
     {
-      "title": "Can Nigeria Break the Cycle of Women’s Exclusion From Its Parliament?",
-      "url": "https://www.ipsnews.net/2026/12/can-nigeria-break-the-cycle-of-womens-exclusion-from-its-parliament/",
-      "date": "2026-12-14T09:01:08+00:00",
-      "author": "Promise Eze",
-      "summary": "Although women make up nearly half of Nigeria’s 230 million population, they remain under-represented in politics and senior government positions, particularly in the country’s federal and state legislatures (parliaments). Women hold just…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
       "url": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
       "date": "2026-12-14T09:00:20+00:00",
@@ -1533,16 +1613,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "Trump’s Hollow Sphere of Influence",
-      "url": "https://www.foreignaffairs.com/americas/trumps-hollow-sphere-influence",
-      "date": "2026-12-14T09:00:00+00:00",
-      "author": "Christopher Sabatini",
-      "summary": "Why his Latin American allies won’t cohere into a bloc.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed",
       "url": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
       "date": "2026-12-14T08:30:12+00:00",
@@ -1551,16 +1621,6 @@
       "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "Pennsylvania Dems unveil a 100-day plan for clean, affordable energy",
-      "url": "https://www.canarymedia.com/articles/clean-energy/pennsylvania-dems-unveil-a-100-day-plan-for-clean-affordable-energy",
-      "date": "2026-12-14T08:30:00+00:00",
-      "author": "Kyle Bagenstose, Inside Climate News",
-      "summary": "This article originally appeared on Inside Climate News , a nonprofit, non-partisan news organization that covers climate, energy, and the environment. Sign up for its newsletters . On a Tuesday morning in early December, students at South…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "general"
     },
     {
       "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
@@ -1583,16 +1643,6 @@
       "category": "development"
     },
     {
-      "title": "Why Does the World Need International Law? 6 Essential Reads on South African Nobel Winner Navi Pillay",
-      "url": "https://www.ipsnews.net/2026/12/why-does-the-world-need-international-law-6-essential-reads-on-south-african-nobel-winner-navi-pillay/",
-      "date": "2026-12-11T12:48:29+00:00",
-      "author": "Charl Blignaut and Jabulani Sikhakhane",
-      "summary": "South African judge Navi Pillay received the 2026 Nobel Peace Prize in Oslo on 10 December. She is the fifth South African to win the prize, and the first South African woman. Receiving the prize, she said: Today we face open disregard for…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
       "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
       "date": "2026-12-11T12:36:10+00:00",
@@ -1609,16 +1659,6 @@
       "author": "",
       "summary": "In this episode, Senator Elizabeth Warren lays out a new strategy to confront ongoing challenges with AI and U.S.-China competition ahead of the congressional transition. Host: Rush Doshi , C.V. Starr Senior Fellow for Asia Studies and…",
       "source": "Council on Foreign Relations",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Israel’s New Foreign Policy Should Start in Syria",
-      "url": "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria",
-      "date": "2026-12-11T09:00:00+00:00",
-      "author": "Dareen Khalifa , Noah Bonsey",
-      "summary": "How Eisenkot can make a deal with Damascus.",
-      "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -1733,16 +1773,6 @@
       "category": "development"
     },
     {
-      "title": "Five expert takes on the UN’s 2027 humanitarian response plans",
-      "url": "https://www.thenewhumanitarian.org/analysis/2026/12/08/five-expert-takes-uns-2027-humanitarian-response-plans",
-      "date": "2026-12-08T14:28:11+00:00",
-      "author": "Olivia Singer, Mike Pearson, Suleiman Abdullahi, Sophie Tholstrup, Damian Lilly",
-      "summary": "Key questions for the year ahead: Who gets left out of aid priorities, are exits responsible, and do frontline communities have a say?",
-      "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "date": "2026-12-08T14:00:00+00:00",
@@ -1801,16 +1831,6 @@
       "source": "EIA Today in Energy",
       "kind": "analysis",
       "category": "oilgas"
-    },
-    {
-      "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-      "date": "2026-12-04T15:13:18+00:00",
-      "author": "Simon Evans",
-      "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr…",
-      "source": "Carbon Brief",
-      "kind": "analysis",
-      "category": "ev"
     },
     {
       "title": "A Conversation With President Nikos Christodoulides of Cyprus",
@@ -1928,16 +1948,6 @@
       "date": "2026-11-19T14:00:00+00:00",
       "author": "",
       "summary": "Collective oil shipments through key chokepoints around the Middle East increased by 19% in the third quarter of 2026 (3Q26), according to our recently published Global Energy Security Data.",
-      "source": "EIA Today in Energy",
-      "kind": "analysis",
-      "category": "oilgas"
-    },
-    {
-      "title": "U.S. natural gas inventories end injection season above normal levels",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
-      "date": "2026-11-18T14:00:00+00:00",
-      "author": "",
-      "summary": "Working natural gas in storage in the Lower 48 states ended the natural gas injection season at 3,810 billion cubic feet (Bcf), exceeding the five-year average by almost 2%, according to estimates based on data from our Weekly Natural Gas…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
       "category": "oilgas"
@@ -2088,16 +2098,6 @@
       "date": "2026-10-06T09:00:00+00:00",
       "author": "",
       "summary": "In this episode, Prime Minister Jonas Gahr Støre of Norway and President Alexander Stubb of Finland discuss the current state of the war in Ukraine, Arctic and European security, shifting geopolitics, and strategic investments in foreign…",
-      "source": "Council on Foreign Relations",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "A Conversation With President Abdirahman Mohamed Abdullahi of Somaliland",
-      "url": "https://cfrontherecord.podbean.com/e/a-conversation-with-president-abdirahman-mohamed-abdullahi-of-somaliland/",
-      "date": "2026-10-02T09:00:00+00:00",
-      "author": "",
-      "summary": "In this episode, President Abdirahman Mohamed Abdullahi discusses Somaliland’s bid for international recognition and the regional security landscape. Host: Ebenezer Obadare , Douglas Dillon Senior Fellow for Africa Studies, Council on…",
       "source": "Council on Foreign Relations",
       "kind": "world",
       "category": "geopolitics"
