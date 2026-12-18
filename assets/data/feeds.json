@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T19:46:26+00:00",
+  "fetchedAt": "2026-12-18T00:41:01+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,6 +123,106 @@
   ],
   "items": [
     {
+      "title": "Will Trump Take Military Action in Cuba?",
+      "url": "https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/",
+      "date": "2026-12-17T23:11:06+00:00",
+      "author": "John Haltiwanger and Rishi Iyengar",
+      "summary": "“Something will probably happen with Cuba over the not too distant future,” Trump recently said.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "More than 400 incidents this year alone confirm: Russia is at war with Europe",
+      "url": "https://www.atlanticcouncil.org/dispatches/more-than-400-incidents-this-year-alone-confirm-russia-is-at-war-with-europe/",
+      "date": "2026-12-17T22:50:37+00:00",
+      "author": "John E. Herbst",
+      "summary": "A new tracker shows how the Kremlin increasingly seeks to influence the political and security environment in Europe through hostile actions.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Wartime Ukraine takes another big step toward future EU membership",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/wartime-ukraine-takes-another-big-step-toward-future-eu-membership/",
+      "date": "2026-12-17T22:43:04+00:00",
+      "author": "Peter Dickinson",
+      "summary": "Wartime Ukraine took another big step toward future EU membership this week when European leaders agreed to open the final two of six negotiation clusters governing the country’s accession bid, writes Peter Dickinson.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Lutnick’s Blame Game",
+      "url": "https://foreignpolicy.com/2026/12/17/lutnick-senate-testimony-nvidia-chips-china-megaspeed-bessent-greer/",
+      "date": "2026-12-17T22:37:57+00:00",
+      "author": "Alexandra Sharp",
+      "summary": "The U.S. commerce secretary defends his agency’s decision to delay blacklisting Megaspeed.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Nation’s first carbon-capture gas plant sparks backlash in Illinois",
+      "url": "https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash",
+      "date": "2026-12-17T22:00:00+00:00",
+      "author": "Kari Lydersen",
+      "summary": "Construction started last week on the nation’s first natural gas power plant that aims to capture and sequester its carbon dioxide emissions. It’s in the central Illinois city of Decatur, on the site of a massive Archer Daniels Midland…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "oilgas"
+    },
+    {
+      "title": "Cuba and Nicaragua are losing friends in their own hemisphere. Colombia is the latest.",
+      "url": "https://www.atlanticcouncil.org/dispatches/cuba-and-nicaragua-are-losing-friends-in-their-own-hemisphere-colombia-is-the-latest/",
+      "date": "2026-12-17T21:54:06+00:00",
+      "author": "María Fernanda Bozmoski, Jason Marczak",
+      "summary": "Bogotá’s recent diplomatic break with Havana and Managua reflects a wider shift in the region.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Senator Chris Coons on how the new Congress could reshape US foreign policy",
+      "url": "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/senator-chris-coons-on-how-the-new-congress-could-reshape-us-foreign-policy/",
+      "date": "2026-12-17T21:49:02+00:00",
+      "author": "Frederick Kempe",
+      "summary": "As the new Congress prepares to take office, US Senator Chris Coons (D-DE) joins Frederick Kempe to discuss the future of US foreign policy under President Donald Trump.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Ukraine’s innovative defense of critical infrastructure offers important lessons",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-innovative-defense-of-critical-infrastructure-offers-important-lessons/",
+      "date": "2026-12-17T21:24:02+00:00",
+      "author": "Shelby Magid, Olivia Yanchik",
+      "summary": "Ukraine’s experience of defending the country’s civilian infrastructure against Russia’s evolving aerial threat is unrivaled and offers important lessons that will help to define international air defense doctrine for years to come, write…",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The West must (again) reject Putin’s demands for a new European security order",
+      "url": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/",
+      "date": "2026-12-17T21:16:52+00:00",
+      "author": "Ian Brzezinski and Philippe Dickinson",
+      "summary": "Five years after Putin demanded a new security order, the West must again reject Moscow’s renewed ultimatum.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Outcomes from the G20 Summit",
+      "url": "https://warontherocks.com/outcomes-from-the-g20-summit/",
+      "date": "2026-12-17T21:05:42+00:00",
+      "author": "Josh Lipsky",
+      "summary": "The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properties and promote U.S…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "The Middle East’s hidden cancer epidemic is a gendered crisis",
       "url": "https://www.atlanticcouncil.org/blogs/menasource/the-middle-easts-hidden-cancer-epidemic-is-a-gendered-crisis/",
       "date": "2026-12-17T19:05:44+00:00",
@@ -147,10 +247,20 @@
       "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
       "date": "2026-12-17T18:00:00+00:00",
       "author": "Meris Lutz",
-      "summary": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
+      "summary": "Regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy, said Mary Yang, an energy lawyer who previously worked as external counsel for PJM.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "policy"
+    },
+    {
+      "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
+      "url": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
+      "date": "2026-12-17T18:00:00+00:00",
+      "author": "Zachary Smith",
+      "summary": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of Nevada Solar Guide.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "solar"
     },
     {
       "title": "Sports teams are becoming venture capitalists and reshaping sports diplomacy",
@@ -223,6 +333,16 @@
       "category": "storage"
     },
     {
+      "title": "The long, slow boil of California’s rooftop solar market",
+      "url": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+      "date": "2026-12-17T16:00:00+00:00",
+      "author": "Jeff St. John",
+      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome back to California Wire! I’m sure you’re familiar with the metaphor of the boiling…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "solar"
+    },
+    {
       "title": "South Korea and Europe: A Partnership at a Crossroads",
       "url": "https://thediplomat.com/2026/12/south-korea-and-europe-a-partnership-at-a-crossroads/",
       "date": "2026-12-17T15:51:00+00:00",
@@ -251,6 +371,16 @@
       "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
+    },
+    {
+      "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
+      "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+      "date": "2026-12-17T15:35:00+00:00",
+      "author": "Diana DiGangi",
+      "summary": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "policy"
     },
     {
       "title": "Canada funds AI charging, grid codes and community solar projects",
@@ -443,11 +573,31 @@
       "category": "development"
     },
     {
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+      "date": "2026-12-17T12:00:00+00:00",
+      "author": "",
+      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "date": "2026-12-17T12:00:00+00:00",
+      "author": "",
+      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
       "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
       "date": "2026-12-17T12:00:00+00:00",
       "author": "",
-      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974. Members will then…",
+      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated…",
       "source": "UN News",
       "kind": "world",
       "category": "development"
@@ -713,16 +863,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "The G20 lives to fight another day",
-      "url": "https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day/",
-      "date": "2026-12-16T19:01:11+00:00",
-      "author": "Alisha Chhangani and Josh Lipsky",
-      "summary": "Nineteen G20 members endorsed the Doral Declaration, but divisions over trade, energy, and AI governance showed the forum's ongoing limitations.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Tajikistan Needs to Free Manuchehr Kholiqnazarov",
       "url": "https://thediplomat.com/2026/12/tajikistan-needs-to-free-manuchehr-kholiqnazarov/",
       "date": "2026-12-16T18:32:00+00:00",
@@ -733,21 +873,11 @@
       "category": "geopolitics"
     },
     {
-      "title": "Strategic Litigation Quarterly Newsletter: A look back at 2026",
-      "url": "https://www.atlanticcouncil.org/content-series/strategic-litigation/strategic-litigation-quarterly-newsletter-a-look-back-at-2026/",
-      "date": "2026-12-16T18:30:13+00:00",
-      "author": "Strategic Litigation Project",
-      "summary": "Read 2026 updates on the work of the Strategic Litigation Project.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Highland Electric Fleets adding edge compute to school bus yards",
       "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
       "date": "2026-12-16T18:20:43+00:00",
       "author": "Brian Martucci",
-      "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
+      "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring on-site generation or local grid upgrades, the company says.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "storage"
@@ -1043,16 +1173,6 @@
       "category": "development"
     },
     {
-      "title": "Putin just confirmed at G20 that he has no interest whatsoever in peace",
-      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/",
-      "date": "2026-12-15T21:39:20+00:00",
-      "author": "Peter Dickinson",
-      "summary": "Russian President Vladimir Putin used his video link with G20 leaders to justify the invasion of Ukraine while offering up absurd excuses for his refusal to engage in genuine negotiations, writes Peter Dickinson.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Trump, Xi Prepare for High-Stakes Trade Talks",
       "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
       "date": "2026-12-15T21:33:58+00:00",
@@ -1083,16 +1203,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "The Tough Prospects for World Peace in 2027",
-      "url": "https://foreignpolicy.com/2026/12/15/world-peace-war-conflict-2027-realism/",
-      "date": "2026-12-15T20:51:10+00:00",
-      "author": "Stephen M. Walt",
-      "summary": "Conditions aren’t promising, but progress is still possible.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
       "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
       "date": "2026-12-15T19:19:27+00:00",
@@ -1109,16 +1219,6 @@
       "author": "Noel Williams",
       "summary": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,” where he argued that U.S. military planners have not tested whether they could actually move, sustain, and reinforce large…",
       "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The Pipeline Threatening Bosnia",
-      "url": "https://foreignpolicy.com/2026/12/15/bosnia-pipeline-dodik-putin-trump-property/",
-      "date": "2026-12-15T18:08:05+00:00",
-      "author": "Sid Srivatsan",
-      "summary": "Once intended to curb Russian influence, the Southern Interconnection is now, with Trump’s help, sowing further division in the Balkans.",
-      "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -1153,56 +1253,6 @@
       "category": "policy"
     },
     {
-      "title": "Can Lebanon’s government disarm Hezbollah? Street clashes show it won’t be easy.",
-      "url": "https://www.atlanticcouncil.org/blogs/menasource/can-lebanons-government-disarm-hezbollah-street-clashes-show-it-wont-be-easy/",
-      "date": "2026-12-15T16:26:11+00:00",
-      "author": "Nicholas Blanford",
-      "summary": "For two weeks, Hezbollah supporters have been taking to the streets and challenging the Lebanese government, raising the prospect of a sectarian clash.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "DOE makes $47M available for HVAC, other building innovations",
-      "url": "https://www.utilitydive.com/news/doe-makes-47m-available-for-hvac-other-building-innovations/877346/",
-      "date": "2026-12-15T15:50:23+00:00",
-      "author": "Joe Burns",
-      "summary": "The U.S. Department of Energy will make awards up to $2 million each for the development of next-generation building controls, heating and cooling systems and construction material.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "policy"
-    },
-    {
-      "title": "How the permitting law creates opportunity and risk for electric utilities",
-      "url": "https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355/",
-      "date": "2026-12-15T15:16:50+00:00",
-      "author": "Diana DiGangi",
-      "summary": "Reforms could speed project construction, but utilities must ensure they are “not running so fast that they don't have clear traceability of the benefit and value of particular projects,” one expert said. “It's a new way of operating.”",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "policy"
-    },
-    {
-      "title": "Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.",
-      "url": "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago/",
-      "date": "2026-12-15T15:16:37+00:00",
-      "author": "Thomas S. Warrick",
-      "summary": "The new Israeli prime minister should press the US president to make several specific changes in how the twenty-point plan for Gaza is implemented.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Western leaders must overcome their fear of Russian defeat in Ukraine",
-      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/",
-      "date": "2026-12-15T15:11:47+00:00",
-      "author": "Alexander Motyl",
-      "summary": "Ever since the onset of Moscow’s full-scale invasion, Kyiv’s partners have spoken of supporting Ukraine “for as long as it takes,” but have stopped short of identifying Russian defeat as their strategic objective, writes Alexander Motyl.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "What do Palestinians in the Gaza Strip want for the future?",
       "url": "https://www.thenewhumanitarian.org/feature/2026/12/15/what-do-palestinians-gaza-strip-want-future",
       "date": "2026-12-15T14:02:48+00:00",
@@ -1218,26 +1268,6 @@
       "date": "2026-12-15T12:00:00+00:00",
       "author": "",
       "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Cuba facing its ‘most difficult year’ in decades",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-      "date": "2026-12-15T12:00:00+00:00",
-      "author": "",
-      "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-      "date": "2026-12-15T12:00:00+00:00",
-      "author": "",
-      "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young…",
       "source": "UN News",
       "kind": "world",
       "category": "development"
@@ -1293,6 +1323,16 @@
       "category": "development"
     },
     {
+      "title": "The Age of Great-Power Dysfunction",
+      "url": "https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Hal Brands",
+      "summary": "What will follow the American order.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "The End of Lebanon",
       "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
       "date": "2026-12-15T05:00:00+00:00",
@@ -1338,16 +1378,6 @@
       "date": "2026-12-15T05:00:00+00:00",
       "author": "Kimberly Clausing",
       "summary": "The case for a new consensus.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The Age of Great-Power Dysfunction",
-      "url": "https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Hal Brands",
-      "summary": "What will follow the American order.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
@@ -1583,26 +1613,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "Virtual power plants may finally take off under new permitting law",
-      "url": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
-      "date": "2026-12-11T08:30:00+00:00",
-      "author": "Jeff St. John",
-      "summary": "Most of the excitement — and anger — over the new energy permitting law has focused on how it will change the rules for major infrastructure like transmission lines, solar and wind farms, and gas plants and pipelines. But tucked into the…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "storage"
-    },
-    {
-      "title": "EVs are winning in Europe, thanks to high gas prices",
-      "url": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise",
-      "date": "2026-12-11T08:30:00+00:00",
-      "author": "Ysabelle Kempe",
-      "summary": "See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe. Battery-electric cars outsold purely gasoline-fueled cars in the European Union…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "ev"
-    },
-    {
       "title": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen",
       "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
       "date": "2026-12-11T05:00:48+00:00",
@@ -1611,16 +1621,6 @@
       "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "A Conversation with President Edgars Rinkēvičs of Latvia",
-      "url": "https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia/",
-      "date": "2026-12-10T19:10:53+00:00",
-      "author": "Ryan Evans",
-      "summary": "Just before Thanksgiving, Ryan sat down in New York with Latvian President Edgars Rinkēvičs, whose country was holding its one-month presidency of the United Nations Security Council. Rinkēvičs discusses Latvia’s bets on drones and…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
