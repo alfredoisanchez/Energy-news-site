@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T12:20:44+00:00",
+  "fetchedAt": "2026-12-19T19:08:45+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,6 +123,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
+      "url": "https://www.theguardian.com/global-development/2026/dec/19/crisis-humanitarian-gender-violence-services-cuts-unfpa-girls-women",
+      "date": "2026-12-19T13:00:38+00:00",
+      "author": "Ashley Judd",
+      "summary": "The actor Ashley Judd has spent a decade as an ambassador with the UNFPA, and has seen the devastating effect of cuts to gender-based violence services in crisis zones War, displacement and natural disasters do not create misogyny. They…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "date": "2026-12-19T12:00:00+00:00",
+      "author": "",
+      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
     {
       "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
       "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/",
@@ -632,6 +652,26 @@
       "source": "Carbon Brief",
       "kind": "analysis",
       "category": "oilgas"
+    },
+    {
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "date": "2026-12-18T12:00:00+00:00",
+      "author": "",
+      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "date": "2026-12-18T12:00:00+00:00",
+      "author": "",
+      "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
     },
     {
       "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
@@ -1274,36 +1314,6 @@
       "category": "development"
     },
     {
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "date": "2026-12-16T12:00:00+00:00",
-      "author": "",
-      "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-      "date": "2026-12-16T12:00:00+00:00",
-      "author": "",
-      "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-      "date": "2026-12-16T12:00:00+00:00",
-      "author": "",
-      "summary": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
       "url": "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/",
       "date": "2026-12-16T09:00:06+00:00",
@@ -1750,16 +1760,6 @@
       "author": "Kenneth Zindondo",
       "summary": "The community outreach networks linking at-risk communities to testing and prevention have collapsed.",
       "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-      "date": "2026-12-09T11:00:37+00:00",
-      "author": "Tracy McVeigh",
-      "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders…",
-      "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
     },
