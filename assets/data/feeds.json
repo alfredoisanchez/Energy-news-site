@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T05:21:20+00:00",
+  "fetchedAt": "2026-12-19T12:20:44+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,6 +123,66 @@
     }
   ],
   "items": [
+    {
+      "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+      "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/",
+      "date": "2026-12-19T09:30:00+00:00",
+      "author": "Ryan Kennedy",
+      "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "New metric assesses pole-mounted solar performance based on footprint",
+      "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/",
+      "date": "2026-12-19T09:28:00+00:00",
+      "author": "Lior Kahana",
+      "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
+      "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself/",
+      "date": "2026-12-19T09:10:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+      "url": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/",
+      "date": "2026-12-19T08:00:00+00:00",
+      "author": "Blathnaid O'Dea",
+      "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+      "url": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs/",
+      "date": "2026-12-19T07:00:00+00:00",
+      "author": "Ryan Kennedy",
+      "summary": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+      "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/",
+      "date": "2026-12-19T06:30:00+00:00",
+      "author": "Uma Gupta",
+      "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
     {
       "title": "Storage takes center stage in Italy",
       "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
@@ -544,16 +604,6 @@
       "category": "nuclear"
     },
     {
-      "title": "Sodium-ion battery storage enters China’s data center market",
-      "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
-      "date": "2026-12-18T13:22:54+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
       "title": "Brazil Resists Trump at the G-20",
       "url": "https://foreignpolicy.com/2026/12/18/g20-summit-trump-lula-brazil-canada-mexico/",
       "date": "2026-12-18T13:00:42+00:00",
@@ -564,26 +614,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan",
-      "url": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
-      "date": "2026-12-18T12:51:18+00:00",
-      "author": "Sergio Matalucci",
-      "summary": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy and Thyssenkrupp…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "Chinese PV Industry Brief: Shanghai, Hubei allocate 2,134.7 GWh of solar power in 2027 mechanism price auctions",
-      "url": "https://www.pv-magazine.com/2026/12/18/chinese-pv-industry-brief-shanghai-hubei-allocate-2134-7-gwh-of-solar-power-in-2027-mechanism-price-auctions/",
-      "date": "2026-12-18T12:41:52+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Shanghai and Hubei have awarded 2,134.7 GWh of solar electricity under their 2027 renewable energy mechanism price auctions, selecting a combined 86,565 PV projects. The clearing prices were CNY 0.390/kWh ($0.0574/kWh) in Shanghai and CNY…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
       "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
       "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
       "date": "2026-12-18T12:36:36+00:00",
@@ -592,16 +622,6 @@
       "source": "Energy-Storage.news",
       "kind": "news",
       "category": "storage"
-    },
-    {
-      "title": "Uniper’s first UK solar farm enters commercial operation in Staffordshire",
-      "url": "https://www.pv-magazine.com/2026/12/18/unipers-first-uk-solar-farm-enters-commercial-operation-in-staffordshire/",
-      "date": "2026-12-18T12:33:31+00:00",
-      "author": "Matthew Lynas",
-      "summary": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
     },
     {
       "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
@@ -664,16 +684,6 @@
       "category": "development"
     },
     {
-      "title": "Poland’s solar capacity to overtake coal in 2027",
-      "url": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027/",
-      "date": "2026-12-18T11:03:32+00:00",
-      "author": "Patrick Jowett",
-      "summary": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
       "title": "All Ukraine Wants for Christmas Is Weapons",
       "url": "https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/",
       "date": "2026-12-18T11:00:42+00:00",
@@ -682,16 +692,6 @@
       "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
-      "url": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland/",
-      "date": "2026-12-18T10:36:35+00:00",
-      "author": "Blathnaid O'Dea",
-      "summary": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "general"
     },
     {
       "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
@@ -744,21 +744,21 @@
       "category": "development"
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
-      "date": "2026-12-18T09:00:00+00:00",
-      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "The Case for Technocommunitarianism",
       "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
       "summary": "How AI can rebuild community and reimagine politics.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "date": "2026-12-18T09:00:00+00:00",
+      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
@@ -1494,6 +1494,16 @@
       "category": "development"
     },
     {
+      "title": "The Age of Great-Power Dysfunction",
+      "url": "https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Hal Brands",
+      "summary": "What will follow the American order.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "The End of Lebanon",
       "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
       "date": "2026-12-15T05:00:00+00:00",
@@ -1504,11 +1514,21 @@
       "category": "geopolitics"
     },
     {
-      "title": "The Age of Great-Power Dysfunction",
-      "url": "https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands",
+      "title": "After Populist Economics",
+      "url": "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing",
       "date": "2026-12-15T05:00:00+00:00",
-      "author": "Hal Brands",
-      "summary": "What will follow the American order.",
+      "author": "Kimberly Clausing",
+      "summary": "The case for a new consensus.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "China’s New World Order",
+      "url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Kevin Rudd",
+      "summary": "Policymakers around the world have spent the past decade wondering what a future Pax Sinica might look like, should the Pax Americana that has defined the postwar world order continue to fragment. More recently, this thinking has taken on…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
@@ -1529,26 +1549,6 @@
       "date": "2026-12-15T05:00:00+00:00",
       "author": "Brad Setser",
       "summary": "America, China, and the new interdependence.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "China’s New World Order",
-      "url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Kevin Rudd",
-      "summary": "Policymakers around the world have spent the past decade wondering what a future Pax Sinica might look like, should the Pax Americana that has defined the postwar world order continue to fragment. More recently, this thinking has taken on…",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "After Populist Economics",
-      "url": "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Kimberly Clausing",
-      "summary": "The case for a new consensus.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
