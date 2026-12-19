@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T22:04:40+00:00",
+  "fetchedAt": "2026-12-19T05:21:20+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -124,6 +124,26 @@
   ],
   "items": [
     {
+      "title": "Storage takes center stage in Italy",
+      "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
+      "date": "2026-12-19T05:00:00+00:00",
+      "author": "wpengine",
+      "summary": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Who owns the identity layer? Europe’s wallet deadline and the digital sovereignty test.",
+      "url": "https://www.atlanticcouncil.org/dispatches/who-owns-the-identity-layer-europes-wallet-deadline-and-the-digital-sovereignty-test/",
+      "date": "2026-12-18T22:47:09+00:00",
+      "author": "Coley Felt, Olivia Torres",
+      "summary": "The upcoming EUDI wallet deadline is the first real test of whether Europe will extend its sovereignty agenda to identity.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Slovakia’s national interests could bring it closer to Ukraine",
       "url": "https://www.atlanticcouncil.org/dispatches/slovakias-national-interests-could-bring-it-closer-to-ukraine/",
       "date": "2026-12-18T21:59:38+00:00",
@@ -224,6 +244,36 @@
       "category": "geopolitics"
     },
     {
+      "title": "Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics",
+      "url": "https://thediplomat.com/2026/12/uzbekistans-nuclear-gamble-money-water-and-geopolitics/",
+      "date": "2026-12-18T18:57:00+00:00",
+      "author": "Kamila Fayzieva",
+      "summary": "Uzbekistan’s first nuclear power plant, costing $9.5 billion, is intended to strengthen the country’s energy security. But what financial, technological, and environmental price will it have to pay for that independence?",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Canada Follows Japan in Reforming Intelligence Service",
+      "url": "https://thediplomat.com/2026/12/canada-follows-japan-in-reforming-intelligence-service/",
+      "date": "2026-12-18T18:47:00+00:00",
+      "author": "Robert Farley",
+      "summary": "It is not accidental that Japan and Canada are embarking on reform of their intelligence apparati at roughly the same time, for many of the same reasons.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The Rise of the Pro-Aiko Movement and the Future of Japan’s Monarchy",
+      "url": "https://thediplomat.com/2026/12/the-rise-of-the-pro-aiko-movement-and-the-future-of-japans-monarchy/",
+      "date": "2026-12-18T18:29:00+00:00",
+      "author": "Peter Chai",
+      "summary": "The emperor’s only child, Princess Aiko, is currently blocked from inheriting the throne.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
       "url": "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/",
       "date": "2026-12-18T18:19:00+00:00",
@@ -314,6 +364,26 @@
       "category": "wind"
     },
     {
+      "title": "The Significance of China-Vietnam Counterterrorism Exercises",
+      "url": "https://thediplomat.com/2026/12/the-significance-of-china-vietnam-counterterrorism-exercises/",
+      "date": "2026-12-18T16:05:00+00:00",
+      "author": "Ian Seow Cheng Wei",
+      "summary": "The exercise is less about addressing an immediate security threat and more about serving broader political objectives.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Is Indonesia’s Unique Culture of Forgiveness a Legal Loophole for the Elite?",
+      "url": "https://thediplomat.com/2026/12/is-indonesias-unique-culture-of-forgiveness-a-legal-loophole-for-the-elite/",
+      "date": "2026-12-18T15:43:00+00:00",
+      "author": "Dave Smith",
+      "summary": "\"When lower-level people find themselves in court and cite pancasila, forgiveness is rarely granted.\"",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Lipsky and Chhangani quoted in Mid-day on the language that disappeared in the Doral Declaration",
       "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-chhangani-quoted-in-mid-day-on-the-language-that-disappeared-in-the-doral-declaration/",
       "date": "2026-12-18T15:32:57+00:00",
@@ -394,16 +464,6 @@
       "category": "storage"
     },
     {
-      "title": "Senator Coons at the Transatlantic Forum cited in Wall Street Journal on the bipartisan consensus needed to rein in tariffs",
-      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/senator-coons-at-the-transatlantic-forum-cited-in-wall-street-journal-on-the-bipartisan-consensus-needed-to-rein-in-tariffs/",
-      "date": "2026-12-18T15:26:27+00:00",
-      "author": "dghadiali",
-      "summary": "Read the full article here",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "What a China-US Strategic Stalemate Means for the World",
       "url": "https://thediplomat.com/2026/12/what-a-china-us-strategic-stalemate-means-for-the-world/",
       "date": "2026-12-18T15:22:00+00:00",
@@ -434,6 +494,16 @@
       "category": "oilgas"
     },
     {
+      "title": "How Bangladesh’s Student Movement Won the Street But Lost the State",
+      "url": "https://thediplomat.com/2026/12/how-bangladeshs-student-movement-won-the-street-but-lost-the-state/",
+      "date": "2026-12-18T14:56:00+00:00",
+      "author": "Shahnewaj Patwari and David Diaz-Jogeix",
+      "summary": "How did a movement that was so broad and so legitimate fail to deliver the structural change it demanded?",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "North Korea’s Looming Undersea Threat",
       "url": "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/",
       "date": "2026-12-18T14:37:00+00:00",
@@ -449,16 +519,6 @@
       "date": "2026-12-18T14:18:00+00:00",
       "author": "Ruobing Fang",
       "summary": "What is nominally a historical debate has major implications for China’s ethnic and “national humiliation” narratives.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan",
-      "url": "https://thediplomat.com/2026/12/china-iran-pakistan-and-russia-talk-afghanistan-without-afghanistan/",
-      "date": "2026-12-18T14:14:00+00:00",
-      "author": "Muhammad Murad",
-      "summary": "The Taliban reportedly decided not to participate.",
       "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
@@ -484,36 +544,6 @@
       "category": "nuclear"
     },
     {
-      "title": "China Isn’t Killing the Humanities",
-      "url": "https://thediplomat.com/2026/12/china-isnt-killing-the-humanities/",
-      "date": "2026-12-18T13:42:00+00:00",
-      "author": "Daniel Fu",
-      "summary": "Instead of displacing the humanities, China’s AI embrace is giving rise to new thinking as to how they are taught.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The US and Vietnam Have a New Trade Deal. Who Decides What Counts as ‘Made in Vietnam’?",
-      "url": "https://thediplomat.com/2026/12/the-us-and-vietnam-have-a-new-trade-deal-who-decides-what-counts-as-made-in-vietnam/",
-      "date": "2026-12-18T13:31:00+00:00",
-      "author": "Cory Searcy",
-      "summary": "Stopping transshipment requires rules on which goods count as Vietnamese under the deal. These rules will matter greatly to firms that genuinely produce goods in Vietnam.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Japan Overhauls Its Security and Defense Strategy for a Changing World Order",
-      "url": "https://thediplomat.com/2026/12/japan-overhauls-its-security-and-defense-strategy-for-a-changing-world-order/",
-      "date": "2026-12-18T13:23:00+00:00",
-      "author": "Takahashi Kosuke",
-      "summary": "Tokyo seeks to assume greater responsibility for its own defense, deepen cooperation with like-minded countries, and transform its defense industrial base.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Sodium-ion battery storage enters China’s data center market",
       "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
       "date": "2026-12-18T13:22:54+00:00",
@@ -530,16 +560,6 @@
       "author": "Catherine Osborn",
       "summary": "The country was the only member that refused to sign the summit declaration.",
       "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "When China Decides Which of Nepal’s Borders Are Open",
-      "url": "https://thediplomat.com/2026/12/when-china-decides-which-of-nepals-borders-are-open/",
-      "date": "2026-12-18T12:52:00+00:00",
-      "author": "Akansh Khandelwal",
-      "summary": "China has closed all but one trading route on the border with Nepal, and Kathmandu has few options for alleviating the pressure.",
-      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -684,16 +704,6 @@
       "category": "storage"
     },
     {
-      "title": "Japan funds perovskite control and battery inspection startup studies",
-      "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
-      "date": "2026-12-18T10:01:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
       "title": "A Conversation With Kalshi Cofounder and CEO Tarek Mansour",
       "url": "https://cfrontherecord.podbean.com/e/a-conversation-with-kalshi-cofounder-and-ceo-tarek-mansour/",
       "date": "2026-12-18T10:00:00+00:00",
@@ -722,16 +732,6 @@
       "source": "Energy-Storage.news",
       "kind": "news",
       "category": "storage"
-    },
-    {
-      "title": "The Mindat Frontline: Where the Myanmar Military Struggles to Breach Defenses of the Chin Resistance",
-      "url": "https://thediplomat.com/2026/12/the-mindat-frontline-where-the-myanmar-military-struggles-to-breach-defenses-of-the-chin-resistance/",
-      "date": "2026-12-18T09:23:00+00:00",
-      "author": "Rajeev Bhattacharyya",
-      "summary": "The frontline is an elongated and circuitous semi-circle draped around the natural curves of the mountain range, serving as both a safeguard and a trap for both sides.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "As Military Conflicts Escalate, Arms Sales Hit a New High",
