@@ -411,3 +411,51 @@ p { margin: 0 0 1em; }
 .lib-empty { text-align: left; padding: 32px 0; }
 .lib-empty .btn, .lib-empty .btn-ghost { margin-right: 8px; }
 .save-demo { display: inline-block; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); font-weight: 600; font-size: .85rem; }
+
+/* ---------- daily briefing ---------- */
+.brief { max-width: 860px; padding-top: 40px; padding-bottom: 24px; }
+.brief-head h1 { margin-bottom: 8px; }
+.brief-sub { color: var(--muted); font-size: 1.05rem; margin-bottom: 16px; }
+.brief-progress { display: flex; align-items: center; gap: 12px; font: 600 .85rem var(--sans); color: var(--muted); }
+.brief-progress .bar { flex: 0 1 220px; height: 8px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.brief-progress .bar span { display: block; height: 100%; width: 0; background: var(--accent); border-radius: inherit; transition: width .3s; }
+.brief-list { list-style: none; margin: 28px 0 0; padding: 0; counter-reset: none; }
+.brief-item { display: flex; gap: 20px; padding: 24px 0; border-top: 1px solid var(--border); }
+.brief-num { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center;
+  font: 700 1.1rem var(--serif); color: #fff; background: var(--c); }
+.brief-body { flex: 1; min-width: 0; }
+.brief-body h2 { font-size: clamp(1.2rem, 2.2vw, 1.5rem); margin: 4px 0 8px; }
+.brief-body > p { color: var(--muted); margin-bottom: 10px; }
+.brief-src { font-size: .88rem; color: var(--muted); }
+.brief-src a { color: var(--accent); font-weight: 600; }
+.brief-related, .brief-listen { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; padding: 12px 14px;
+  border-radius: 12px; background: var(--surface); border: 1px solid var(--border); font-size: .92rem; }
+.brief-related > span, .brief-listen > span { font: 700 .7rem var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.brief-related a, .brief-listen a { font-weight: 600; line-height: 1.4; }
+.brief-related small, .brief-listen small { color: var(--muted); font-weight: 500; margin-left: 4px; }
+.brief-related a.is-read { color: var(--muted); }
+.brief-item.is-read .brief-num { opacity: .45; }
+.brief-item.is-read h2 a { color: var(--muted); }
+.brief-themes { margin-top: 12px; padding: 28px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); }
+.brief-themes h2 { font-size: 1.3rem; }
+.brief-themes a { color: var(--accent); font-weight: 600; }
+.brief-note { font-size: .82rem; color: var(--muted); margin-bottom: 16px; }
+.brief-next { display: flex; gap: 10px; flex-wrap: wrap; }
+.brief-next a.btn, .brief-next a.btn-ghost { color: inherit; }
+.brief-next a.btn { color: var(--accent-ink); }
+@media (max-width: 620px) { .brief-item { gap: 14px; } .brief-num { width: 32px; height: 32px; font-size: .95rem; border-radius: 10px; } }
+.lib-coll { display: flex; align-items: center; gap: 10px; font-size: .85rem; color: var(--muted); }
+.lib-coll span { font: 700 .7rem var(--sans); text-transform: uppercase; letter-spacing: .08em; }
+.lib-coll-input { flex: 0 1 260px; min-width: 0; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font: .9rem var(--sans); }
+.chip-coll small { color: inherit; opacity: .7; margin-left: 2px; }
+.chip-coll[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--bg); }
+#library-collections[hidden] { display: none; }
+
+/* ---------- app ---------- */
+.install-btn { margin-top: 16px; }
+.install-btn[hidden] { display: none; }
+.install-btn svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+body.is-offline::before { content: "You're offline: showing the stories saved on this device."; display: block; text-align: center;
+  padding: 8px 16px; font: 600 .85rem var(--sans); background: #3a2f10; color: #f5d48a; }
+@media (display-mode: standalone) { .site-header { padding-top: env(safe-area-inset-top); } }

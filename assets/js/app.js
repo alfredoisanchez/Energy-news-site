@@ -220,6 +220,7 @@
   function renderChrome() {
     const nav = [
       ["index.html", "Home", "home"],
+      ["briefing.html", "Briefing", "briefing"],
       ["news.html", "News", "news"],
       ["articles.html", "Analysis", "articles"],
       ["world.html", "World", "world"],
@@ -487,13 +488,143 @@
     input.focus();
   }
 
+  /* ---------- daily briefing (no AI): rank, cluster and connect today's stories ---------- */
+  const STOP = new Set(("that this with from have will their into about after over more than what when where which while says said " +
+    "could would should first last year years week new news amid also just been were they them your been being here there how why " +
+    "energy power".split(" ")));
+  const words = (t) => new Set((t || "").toLowerCase().replace(/[^a-z0-9$ ]+/g, " ").split(" ").filter((w) => w.length > 3 && !STOP.has(w)));
+  const overlap = (a, b) => { let n = 0; a.forEach((w) => { if (b.has(w)) n++; }); return n; };
+  // Topics this briefing leans into (the founder's focus areas).
+  const FOCUS = { markets: 2, storage: 2, datacenters: 1.5, transmission: 1.5, policy: 1, renewables: 1, nuclear: 1, minerals: 1 };
+
+  function buildBriefing(feed) {
+    const energy = feed.items.filter((i) => !isWorld(i));
+    let hours = 36, pool = [];
+    while (hours <= 168) {
+      pool = energy.filter((i) => Date.now() - toDate(i.date) < hours * 3600000);
+      if (pool.length >= 12) break;
+      hours *= 2;
+    }
+    if (pool.length < 5) pool = energy.slice(0, 40);
+    // Group stories that several publications wrote about the same development.
+    const sigs = new Map(pool.map((i) => [i, words(`${i.title} ${i.summary || ""}`)]));
+    const clusters = [];
+    pool.forEach((i) => {
+      const t = words(i.title);
+      const home = clusters.find((c) => c.items.some((j) => j.source !== i.source &&
+        (overlap(t, words(j.title)) >= 3 || overlap(sigs.get(i), sigs.get(j)) >= 6)));
+      home ? home.items.push(i) : clusters.push({ items: [i] });
+    });
+    clusters.forEach((c) => {
+      const lead = c.items.find((i) => i.kind === "analysis") || c.items[0];
+      const ageH = (Date.now() - toDate(lead.date)) / 3600000;
+      const sources = new Set(c.items.map((i) => i.source)).size;
+      c.lead = lead;
+      c.score = sources * 3 + (FOCUS[lead.category] || 0) + (lead.tags || []).filter((t) => t !== "Latin America").length * 1.5
+        + (lead.kind === "analysis" ? 1 : 0) + (lead.summary ? 0.5 : 0) - Math.min(ageH, 72) / 24 - (lead.category === "general" ? 1.5 : 0)
+        // Newsletter roundups ("🌎 Weekly digest #321") are not single developments.
+        - (/^[^\p{L}\p{N}"'‘“$]/u.test(lead.title) || /#\d+\b|\bweekly\b|\broundup\b|\bdigest\b/i.test(lead.title) ? 3 : 0);
+    });
+    clusters.sort((a, b) => b.score - a.score);
+    const picks = [], perTopic = {};
+    for (const c of clusters) {
+      const k = c.lead.category;
+      if ((perTopic[k] || 0) >= 2) continue;
+      perTopic[k] = (perTopic[k] || 0) + 1;
+      picks.push(c);
+      if (picks.length === 5) break;
+    }
+    // Related stories and a podcast episode for each pick.
+    const used = new Set(picks.flatMap((c) => c.items));
+    const eps = allEpisodes().filter(({ ep }) => Date.now() - toDate(ep.date) < 45 * 86400000);
+    picks.forEach((c) => {
+      const sig = sigs.get(c.lead);
+      c.related = energy.filter((i) => !used.has(i) && (i.topics.includes(c.lead.category) || (c.lead.tags || []).some((t) => i.tags.includes(t))))
+        .map((i) => ({ i, n: overlap(sig, words(`${i.title} ${i.summary || ""}`)) })).filter((x) => x.n >= 3)
+        .sort((a, b) => b.n - a.n).slice(0, 2).map((x) => x.i);
+      c.related.forEach((i) => used.add(i));
+      const best = eps.map(({ s, ep }) => ({ s, ep, n: overlap(sig, words(`${ep.title} ${ep.blurb || ""}`))
+        + ((ep.tags || []).some((t) => (c.lead.tags || []).includes(t)) ? 2 : 0) + ((ep.topics || []).includes(c.lead.category) ? 1 : 0) }))
+        .filter((x) => x.n >= 3).sort((a, b) => b.n - a.n)[0];
+      c.episode = best || null;
+    });
+    // Themes across everything in the window.
+    const topicCount = {}, tagCount = {};
+    pool.forEach((i) => {
+      i.topics.forEach((t) => { if (t !== "general") topicCount[t] = (topicCount[t] || 0) + 1; });
+      i.tags.forEach((t) => { tagCount[t] = (tagCount[t] || 0) + 1; });
+    });
+    const top = (o, n) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, n);
+    return { picks, hours, total: pool.length, sources: new Set(pool.map((i) => i.source)).size,
+      themes: top(topicCount, 4), tags: top(tagCount, 4) };
+  }
+
+  function renderBriefing(feed) {
+    const box = $("#briefing");
+    if (!feed.items.length) { box.innerHTML = emptyMsg(feed); return; }
+    const b = buildBriefing(feed);
+    const minutes = Math.max(6, b.picks.length * 2);
+    const today = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });
+    box.innerHTML = `
+      <header class="brief-head">
+        <div class="meta">${esc(today)}</div>
+        <h1>Today in energy</h1>
+        <p class="brief-sub">${b.picks.length} developments that matter, picked from ${b.total} stories across ${b.sources} sources
+          in the last ${b.hours <= 36 ? "day and a half" : b.hours <= 72 ? "3 days" : "week"}. About ${minutes} minutes.</p>
+        <div class="brief-progress" aria-live="polite"><span class="bar"><span></span></span><span class="label"></span></div>
+      </header>
+      <ol class="brief-list">${b.picks.map((c, n) => {
+        const i = c.lead, others = [...new Set(c.items.filter((x) => x !== i).map((x) => x.source))];
+        return `<li class="brief-item" data-story="${esc(i.url)}" style="--c:${cat(i.category).color}">
+          <div class="brief-num" aria-hidden="true">${n + 1}</div>
+          <div class="brief-body">
+            <div class="meta">${tag(i.category)}${mtags(i)}<span>${ago(i.date)}</span>${saveBtn(storyEntry(i))}</div>
+            <h2><a href="${esc(i.url)}">${esc(i.title)} ↗</a></h2>
+            ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
+            <div class="brief-src"><strong>${esc(i.source)}</strong>${others.length ? ` · also covered by ${others.map((o) => {
+              const x = c.items.find((y) => y.source === o);
+              return `<a href="${esc(x.url)}">${esc(o)}</a>`;
+            }).join(", ")}` : ""}</div>
+            ${c.related.length ? `<div class="brief-related"><span>Related</span>${c.related.map((r) =>
+              `<a href="${esc(r.url)}" data-story="${esc(r.url)}">${esc(r.title)} <small>${esc(r.source)}</small></a>`).join("")}</div>` : ""}
+            ${c.episode ? `<div class="brief-listen"><span>Listen</span><a href="${esc(c.episode.ep.url || spotifySearch(c.episode.s, c.episode.ep))}">
+              ${esc(c.episode.ep.title)} <small>${esc(c.episode.s.name)}${c.episode.ep.minutes ? ` · ${mins(c.episode.ep.minutes)}` : ""}</small></a></div>` : ""}
+          </div>
+        </li>`;
+      }).join("")}</ol>
+      <section class="brief-themes">
+        <h2>Today's themes</h2>
+        <p>${b.themes.length ? `Most of today's coverage was about ${b.themes.map(([k, n], j) =>
+          `<a href="news.html?cat=${k}&amp;when=week">${esc(cat(k).label.toLowerCase())}</a> (${n})${j < b.themes.length - 2 ? ", " : j === b.themes.length - 2 ? " and " : ""}`).join("")}.` : ""}
+          ${b.tags.length ? ` Markets and regions in the news: ${b.tags.map(([t, n]) => `<a href="news.html?tag=${encodeURIComponent(t)}">${esc(t)}</a> (${n})`).join(", ")}.` : ""}</p>
+        <p class="brief-note">Picked automatically by how many publications covered a development, how recent it is and how central its topic is. No AI involved.</p>
+        <div class="brief-next"><a class="btn" href="news.html?when=day">All of today's news</a><a class="btn-ghost" href="podcasts.html#browse">Browse podcast episodes</a></div>
+      </section>`;
+    const update = () => {
+      const read = readSet(), done = b.picks.filter((c) => read.has(c.lead.url)).length;
+      box.querySelector(".brief-progress .bar span").style.width = `${(done / Math.max(b.picks.length, 1)) * 100}%`;
+      box.querySelector(".brief-progress .label").textContent = done === b.picks.length ? "All caught up ✓" : `${done} of ${b.picks.length} read`;
+    };
+    update();
+    box.addEventListener("click", () => setTimeout(update, 0));
+    window.addEventListener("pageshow", update);
+  }
+
   function renderLibrary() {
     const out = $("#library-list"), filters = $("#library-filters"), count = $("#library-count");
-    let show = "all";
+    let show = "all", coll = "all";
+    const collRow = $("#library-collections");
     const draw = () => {
       const lib = libraryItems();
+      const names = [...new Set(lib.map((e) => (e.collection || "").trim()).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+      if (coll !== "all" && !names.includes(coll)) coll = "all";
+      collRow.hidden = !names.length;
+      collRow.innerHTML = `<span class="chips-label">Collections</span>` + ["all", ...names].map((n) =>
+        `<button class="chip chip-coll" data-coll="${esc(n)}" aria-pressed="${n === coll}">${n === "all" ? "Everything" : esc(n)} <small>${
+          n === "all" ? lib.length : lib.filter((e) => (e.collection || "").trim() === n).length}</small></button>`).join("");
+      $("#collection-names").innerHTML = names.map((n) => `<option value="${esc(n)}">`).join("");
       filters.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.show === show)));
-      const list = lib.filter((e) => show === "all" || e.type === show);
+      const list = lib.filter((e) => (show === "all" || e.type === show) && (coll === "all" || (e.collection || "").trim() === coll));
       count.textContent = `${lib.length} saved`;
       out.innerHTML = list.length ? list.map((e) => `<li class="lib-item" data-key="${esc(e.key)}" style="--c:${cat(e.category).color}">
           <div class="lib-main">
@@ -501,6 +632,8 @@
               <span>${esc(e.source)}</span>${e.date ? `<span>${fmtDate(e.date)}</span>` : ""}${e.minutes ? `<span>${mins(e.minutes)}</span>` : ""}</div>
             <h3><a href="${esc(e.url)}">${esc(e.title)} ↗</a></h3>
             <textarea class="lib-note" rows="2" placeholder="Add a note…" aria-label="Note for ${esc(e.title)}">${esc(e.note || "")}</textarea>
+            <label class="lib-coll"><span>Collection</span><input class="lib-coll-input" list="collection-names" value="${esc(e.collection || "")}"
+              placeholder="e.g. BESS economics" aria-label="Collection for ${esc(e.title)}"></label>
             <small class="lib-saved">Saved ${fmtDate(e.savedAt)}</small>
           </div>
           <button class="btn-ghost btn-sm lib-remove" type="button">Remove</button>
@@ -513,6 +646,14 @@
       const b = e.target.closest(".chip");
       if (b) { show = b.dataset.show; draw(); }
     });
+    collRow.addEventListener("click", (e) => {
+      const b = e.target.closest(".chip-coll");
+      if (b) { coll = b.dataset.coll; draw(); }
+    });
+    out.addEventListener("change", (e) => {
+      const inp = e.target.closest(".lib-coll-input");
+      if (inp) { setField(inp.closest(".lib-item").dataset.key, "collection", inp.value.trim()); draw(); }
+    });
     out.addEventListener("click", (e) => {
       const b = e.target.closest(".lib-remove");
       if (b) { toggleSaved({ key: b.closest(".lib-item").dataset.key }, false); draw(); }
@@ -522,7 +663,7 @@
       const ta = e.target.closest(".lib-note");
       if (!ta) return;
       clearTimeout(t);
-      t = setTimeout(() => setNote(ta.closest(".lib-item").dataset.key, ta.value), 300);
+      t = setTimeout(() => setField(ta.closest(".lib-item").dataset.key, "note", ta.value), 300);
     });
     $("#library-export").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(libraryItems(), null, 2)], { type: "application/json" });
@@ -590,11 +731,11 @@
     if (on) list.unshift({ ...entry, savedAt: new Date().toISOString(), note: "" });
     writeLibrary(list);
   }
-  function setNote(key, note) {
+  function setField(key, field, value) {
     try {
       const list = libraryItems();
       const e = list.find((x) => x.key === key);
-      if (e) { e.note = note; localStorage.setItem(LIB_KEY, JSON.stringify(list)); }
+      if (e) { e[field] = value; localStorage.setItem(LIB_KEY, JSON.stringify(list)); }
     } catch (err) {}
   }
   function applySaved() {
@@ -684,12 +825,41 @@
     if (ids.includes(location.hash.slice(1))) window.scrollTo(0, 0);
   }
 
+  /* ---------- installable app (service worker + install button) ---------- */
+  function setupApp() {
+    if ("serviceWorker" in navigator && location.protocol !== "file:") {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    }
+    let deferred = null;
+    const btn = document.createElement("button");
+    btn.className = "btn btn-sm install-btn";
+    btn.type = "button";
+    btn.hidden = true;
+    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Install the Gridbase app';
+    $(".footer-inner > div")?.append(btn);
+    window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferred = e; btn.hidden = false; });
+    btn.addEventListener("click", async () => {
+      if (!deferred) return;
+      deferred.prompt();
+      await deferred.userChoice;
+      deferred = null;
+      btn.hidden = true;
+    });
+    window.addEventListener("appinstalled", () => { btn.hidden = true; });
+    const offline = () => document.body.classList.toggle("is-offline", !navigator.onLine);
+    window.addEventListener("online", offline);
+    window.addEventListener("offline", offline);
+    offline();
+  }
+
   /* ---------- boot ---------- */
   renderChrome();
+  setupApp();
   setupTabs();
   wireEmbeds();
   if (page === "podcasts") loadPodcasts().then(renderPodcasts);
   if (page === "library") renderLibrary();
+  if (page === "briefing") Promise.all([loadFeed(), loadPodcasts()]).then(([feed]) => renderBriefing(feed));
   if (page === "search") Promise.all([loadFeed(), loadPodcasts()]).then(([feed]) => renderSearch(feed));
   applySaved();
   if (["home", "news", "articles", "world", "about"].includes(page)) {

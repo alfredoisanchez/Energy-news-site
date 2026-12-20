@@ -2,7 +2,7 @@ name: Update news feeds
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # every 3 hours
+    - cron: "17 * * * *"   # hourly (GitHub often delays or skips scheduled runs)
   workflow_dispatch:
 
 permissions:

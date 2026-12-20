@@ -13,6 +13,7 @@ No build step: host it on GitHub Pages / Netlify as-is.
 | `world.html` | Geopolitics & international development (think tanks and outlets listed under "World" in `SOURCES`) |
 | `articles.html` | Analysis only (Carbon Brief, EIA Today in Energy, CTVC by Sightline Climate, Canary Media) |
 | `podcasts.html` | Latest episodes from the energy podcasts in `assets/data/podcasts.json`, playable through Spotify's embedded player |
+| `briefing.html` | Today in energy: the 5 biggest developments (ranked by how many publications covered them, recency and topic; no AI), with "also covered by", related stories, a matching podcast episode, today's themes and read progress |
 | `search.html` | One search box across every story and podcast episode (every word must match, e.g. "ERCOT battery") |
 | `library.html` | Your saved stories and episodes, with notes and Export; saved only in the visitor's browser |
 | `about.html` | What the site is, plus live status of every source and the podcast list |
@@ -25,7 +26,7 @@ Also: light/dark mode, responsive layout, accessible markup.
 pv magazine, Energy-Storage.news, Carbon Brief, EIA Today in Energy, CTVC by Sightline Climate, Canary Media) and writes `assets/data/feeds.json`. Only the headline, date,
 author and a short summary are stored; each links to the full story. Stories are tagged with a topic by keyword.
 
-`.github/workflows/news-feeds.yml` runs it every 3 hours (or on demand: Actions tab → *Update news feeds* →
+`.github/workflows/news-feeds.yml` runs it every hour (GitHub may delay or skip scheduled runs) (or on demand: Actions tab → *Update news feeds* →
 *Run workflow*), commits the result and republishes the site. If a feed fails, its previous headlines are kept,
 and the About page shows which feeds are currently unavailable.
 
@@ -43,6 +44,12 @@ is summarized once. Needs an `ANTHROPIC_API_KEY` repository secret (Settings →
 without it, episodes show no summary.
 
 **Site name, description, topics** — `SITE` and `CATEGORIES` in `assets/js/data.js`.
+
+## App
+
+Gridbase can be installed to a phone or computer's home screen (`manifest.webmanifest`, icons in `assets/icons/`).
+`sw.js` caches pages and data so it opens offline with the last stories loaded; pages and data always try the
+network first. Bump `VERSION` in `sw.js` when changing which files it pre-caches.
 
 ## Topics, markets and regions
 
