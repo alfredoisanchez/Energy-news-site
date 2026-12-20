@@ -294,7 +294,21 @@
   const matches = (text, q) => q.split(/\s+/).filter(Boolean).every((w) => text.includes(w));
 
   /* ---------- pages ---------- */
+  function renderTeaser(feed) {
+    const t = $("#brief-teaser");
+    if (!t || !feed.items.length) return;
+    const b = buildBriefing(feed);
+    if (!b.picks.length) return;
+    const read = readSet(), done = b.picks.filter((c) => read.has(c.lead.url)).length;
+    t.innerHTML = `<span class="bt-icon" aria-hidden="true">☀</span>
+      <span class="bt-text"><strong>Today in energy</strong>
+        <span>${b.picks.length} developments · about ${Math.max(6, b.picks.length * 2)} min · ${done === b.picks.length ? "all caught up ✓" : done ? `${done} of ${b.picks.length} read` : `starting with “${esc(b.picks[0].lead.title)}”`}</span></span>
+      <span class="bt-go">${done && done < b.picks.length ? "Continue" : done ? "Review" : "Start"} →</span>`;
+    t.hidden = false;
+  }
+
   function renderHome(feed) {
+    renderTeaser(feed);
     const world = feed.items.filter(isWorld);
     const items = feed.items.filter((i) => !isWorld(i));
     const analysis = items.filter((i) => i.kind === "analysis");

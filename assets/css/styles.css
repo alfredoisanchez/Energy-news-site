@@ -459,3 +459,17 @@ p { margin: 0 0 1em; }
 body.is-offline::before { content: "You're offline: showing the stories saved on this device."; display: block; text-align: center;
   padding: 8px 16px; font: 600 .85rem var(--sans); background: #3a2f10; color: #f5d48a; }
 @media (display-mode: standalone) { .site-header { padding-top: env(safe-area-inset-top); } }
+
+/* home: briefing teaser */
+.brief-teaser-wrap { padding-top: 24px; }
+.brief-teaser { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); }
+.brief-teaser[hidden] { display: none; }
+.brief-teaser:hover { border-color: var(--accent); color: var(--text); }
+.bt-icon { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 1.3rem;
+  background: color-mix(in srgb, #f5a524 22%, transparent); color: #c27c00; }
+.bt-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.bt-text strong { font: 700 1.1rem var(--serif); }
+.bt-text span { color: var(--muted); font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bt-go { flex: none; font-weight: 700; color: var(--accent); }
+.brief-teaser-wrap + .podcast-top, .brief-teaser-wrap ~ .tabbar { margin-top: 16px; }
