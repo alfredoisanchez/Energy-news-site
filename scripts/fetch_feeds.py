@@ -18,6 +18,7 @@ import zlib
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -41,7 +42,7 @@ SOURCES = [
     {"name": "pv magazine", "site": "https://www.pv-magazine.com/", "feed": "https://www.pv-magazine.com/feed/", "kind": "news"},
     {"name": "Energy-Storage.news", "site": "https://www.energy-storage.news/", "feed": "https://www.energy-storage.news/feed/", "kind": "news"},
     {"name": "Carbon Brief", "site": "https://www.carbonbrief.org/", "feed": "https://www.carbonbrief.org/feed/", "kind": "analysis"},
-    {"name": "EIA Today in Energy", "site": "https://www.eia.gov/todayinenergy/", "feed": "https://www.eia.gov/rss/todayinenergy.xml", "kind": "analysis"},
+    {"name": "EIA Today in Energy", "site": "https://www.eia.gov/todayinenergy/", "feed": ["https://www.eia.gov/rss/todayinenergy.xml", "https://www.eia.gov/todayinenergy/rss.php"], "kind": "analysis"},
     {"name": "CTVC by Sightline Climate", "site": "https://www.ctvc.co/", "feed": "https://www.ctvc.co/rss/", "kind": "analysis"},
     {"name": "Canary Media", "site": "https://www.canarymedia.com/", "feed": "https://www.canarymedia.com/rss.rss", "kind": "analysis"},
     # Grid operators, markets and infrastructure
@@ -206,21 +207,35 @@ def parse(xml_bytes, source):
 def fetch(source):
     urls = source["feed"] if isinstance(source["feed"], list) else [source["feed"]]
     errors = []
+    # Some sites (EIA among them) refuse unfamiliar user agents, so a 403 is
+    # retried with a plain browser identity before moving to the next URL.
+    agents = [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/130.0 Safari/537.36 GridbaseFeedReader/1.0",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) "
+        "Version/18.0 Safari/605.1.15",
+    ]
     for url in urls:
-        req = urllib.request.Request(url, headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
-                          "Chrome/130.0 Safari/537.36 GridbaseFeedReader/1.0",
-            "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5",
-            "Accept-Language": "en",
-        })
-        try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                items = parse(tidy(r.read(), r.headers.get("Content-Encoding", "")), source)
-            if items:
-                return source, items, None
-            errors.append(f"{url}: no items")
-        except Exception as exc:  # network errors, HTTP errors, bad XML
-            errors.append(f"{url}: {type(exc).__name__}: {exc}"[:150])
+        for agent in agents:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": agent,
+                "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5",
+                "Accept-Language": "en-US,en;q=0.9",
+            })
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    items = parse(tidy(r.read(), r.headers.get("Content-Encoding", "")), source)
+                if items:
+                    return source, items, None
+                errors.append(f"{url}: no items")
+                break
+            except urllib.error.HTTPError as exc:
+                errors.append(f"{url}: HTTPError {exc.code}"[:150])
+                if exc.code != 403:
+                    break
+            except Exception as exc:  # network errors, bad XML
+                errors.append(f"{url}: {type(exc).__name__}: {exc}"[:150])
+                break
     return source, [], " | ".join(errors)[:400] or "no feed URL"
 
 
