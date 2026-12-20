@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Library — Gridbase</title>
+  <meta name="description" content="The day's energy news and analysis from leading publications, plus the best energy podcasts.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f8a5f'/><text x='50' y='70' font-size='60' text-anchor='middle'>⚡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=202612202116">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body data-page="library">
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+
+  <section class="wrap page-head">
+    <h1>Your library</h1>
+  </section>
+  <section class="wrap">
+    <div class="toolbar">
+      <div class="toolbar-row">
+        <div class="chips" id="library-filters" role="group" aria-label="Show">
+          <button class="chip" data-show="all">All</button><button class="chip" data-show="story">Stories</button><button class="chip" data-show="episode">Podcast episodes</button>
+        </div>
+        <span class="count" id="library-count"></span>
+        <button class="btn-ghost btn-sm" id="library-export" type="button" title="Download your library as a file">Export</button>
+      </div>
+      <p class="lib-privacy">Saved in this browser only. Use Export to keep a copy.</p>
+    </div>
+    <ul class="lib-list" id="library-list"></ul>
+  </section>
+</main>
+<script src="assets/js/data.js?v=202612202116"></script>
+<script src="assets/js/app.js?v=202612202116"></script>
+</body>
+</html>

@@ -131,7 +131,11 @@
       "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
@@ -141,7 +145,11 @@
       "summary": "The actor Ashley Judd has spent a decade as an ambassador with the UNFPA, and has seen the devastating effect of cuts to gender-based violence services in crisis zones War, displacement and natural disasters do not create misogyny. They…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
@@ -151,7 +159,11 @@
       "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the…",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
@@ -161,7 +173,13 @@
       "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative…",
       "source": "pv magazine",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables",
+        "datacenters"
+      ],
+      "tags": []
     },
     {
       "title": "New metric assesses pole-mounted solar performance based on footprint",
@@ -171,7 +189,11 @@
       "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV…",
       "source": "pv magazine",
       "kind": "news",
-      "category": "solar"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
@@ -181,7 +203,12 @@
       "summary": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and…",
       "source": "pv magazine",
       "kind": "news",
-      "category": "solar"
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
@@ -191,7 +218,11 @@
       "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026.",
       "source": "pv magazine",
       "kind": "news",
-      "category": "solar"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
@@ -201,7 +232,11 @@
       "summary": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels.",
       "source": "pv magazine",
       "kind": "news",
-      "category": "solar"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
@@ -211,7 +246,11 @@
       "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027.",
       "source": "pv magazine",
       "kind": "news",
-      "category": "solar"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Storage takes center stage in Italy",
@@ -221,7 +260,12 @@
       "summary": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the…",
       "source": "pv magazine",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "markets"
+      ],
+      "tags": []
     },
     {
       "title": "Who owns the identity layer? Europe’s wallet deadline and the digital sovereignty test.",
@@ -231,7 +275,11 @@
       "summary": "The upcoming EUDI wallet deadline is the first real test of whether Europe will extend its sovereignty agenda to identity.",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Slovakia’s national interests could bring it closer to Ukraine",
@@ -241,7 +289,11 @@
       "summary": "Despite Bratislava’s overtures to Moscow, Slovakia’s interests in prosperity for its eastern regions and energy security make a compelling case for closer ties with Kyiv.",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 Rage against the machines? The Bay Area robot road tour",
@@ -251,7 +303,11 @@
       "summary": "We went to the home of AI to see physical AI take on fire, trash, weeds, and bees",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "general"
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
     },
     {
       "title": "Is Japan Still a Pacifist Nation?",
@@ -261,7 +317,11 @@
       "summary": "Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Why Congress should approve the IMF quota increase",
@@ -271,7 +331,11 @@
       "summary": "The proposed increase in the IMF’s quotas has come under scrutiny. But it is an investment in US financial security and influence.",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "2026 Closes with Summits, Ceasefires, and Risks",
@@ -281,7 +345,11 @@
       "summary": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "The Harrowing Story of a Young Man and His Father in Egypt’s Penitentiary System",
@@ -291,7 +359,11 @@
       "summary": "Abdelrahman ElGendy wrote a prison memoir and received a National Book Award.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "What Happens If the U.N. Doesn’t Pick a Secretary-General?",
@@ -301,7 +373,11 @@
       "summary": "When the clock strikes midnight on Dec. 31, the institution could enter uncharted territory.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "US-Brazil trade has more potential than tariffs suggest",
@@ -311,7 +387,13 @@
       "summary": "Despite recent trade tensions and longstanding commercial barriers, opportunities to strengthen bilateral economic ties remain strong.",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "What in the World?",
@@ -321,7 +403,11 @@
       "summary": "Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "How Sonia Gandhi Chose India",
@@ -331,7 +417,11 @@
       "summary": "In her new memoir, the Italian-born Congress party leader interrogates the politics of belonging.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics",
@@ -341,7 +431,11 @@
       "summary": "Uzbekistan’s first nuclear power plant, costing $9.5 billion, is intended to strengthen the country’s energy security. But what financial, technological, and environmental price will it have to pay for that independence?",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Canada Follows Japan in Reforming Intelligence Service",
@@ -351,7 +445,11 @@
       "summary": "It is not accidental that Japan and Canada are embarking on reform of their intelligence apparati at roughly the same time, for many of the same reasons.",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "The Rise of the Pro-Aiko Movement and the Future of Japan’s Monarchy",
@@ -361,7 +459,11 @@
       "summary": "The emperor’s only child, Princess Aiko, is currently blocked from inheriting the throne.",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
@@ -371,7 +473,11 @@
       "summary": "The early warning and missile defense networks of the U.S. and its allies are vulnerable to concerted mass missile attack in the Pacific.",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "The Asia Geopolitics of 2026",
@@ -381,7 +487,11 @@
       "summary": "From a war in the Middle East to the many Trump-Xi meetings, what were the geopolitical highlights of 2026?",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Bolivia’s prosperity proved fragile",
@@ -391,7 +501,13 @@
       "summary": "Following two decades of rule by the socialist MAS party, the Bolivian economy has entered a deep crisis. Boom-time gains in income, health, and schooling look fragile as resource rents disappear and institutions remain captured by…",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "What Is the Future of GOP Foreign Policy?",
@@ -401,7 +517,11 @@
       "summary": "The next Republican president will decide.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
@@ -411,7 +531,12 @@
       "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to President Donald Trump's desk also includes an important…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy",
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "UN succession shambles, Yemen’s worsening war, and a massacre in Mozambique: The Cheat Sheet",
@@ -421,7 +546,11 @@
       "summary": "A weekly read to keep you in the loop on humanitarian issues.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "The 10 biggest US clean energy stories of 2026",
@@ -431,7 +560,11 @@
       "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most consequential…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "general"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
@@ -441,7 +574,11 @@
       "summary": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed.",
       "source": "pv magazine",
       "kind": "news",
-      "category": "storage"
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": []
     },
     {
       "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
@@ -451,7 +588,12 @@
       "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "wind"
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "The Significance of China-Vietnam Counterterrorism Exercises",
@@ -461,7 +603,11 @@
       "summary": "The exercise is less about addressing an immediate security threat and more about serving broader political objectives.",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Is Indonesia’s Unique Culture of Forgiveness a Legal Loophole for the Elite?",
@@ -471,7 +617,11 @@
       "summary": "\"When lower-level people find themselves in court and cite pancasila, forgiveness is rarely granted.\"",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Lipsky and Chhangani quoted in Mid-day on the language that disappeared in the Doral Declaration",
@@ -481,7 +631,11 @@
       "summary": "Read the full article here",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "The US-South Korean civil nuclear alliance",
@@ -491,7 +645,11 @@
       "summary": "The United States and South Korea can leverage a new strategic partnership to meet demand for nuclear energy around the world.",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Mark joined KQED on the global memory chip storage due to AI",
@@ -501,7 +659,11 @@
       "summary": "Listen the full podcast here",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Yin quoted in South Shore Press on further chip legislation leading Beijing to reinstate export controls",
@@ -511,7 +673,11 @@
       "summary": "Read the full article here",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance",
@@ -521,7 +687,11 @@
       "summary": "Listen to the full interview here",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Chhangani quoted in Valor International on the G20 surviving despite considerable tensions",
@@ -531,7 +701,11 @@
       "summary": "Read the full article here",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Lipsky interviewed by Bill O’Reilly on Trump’s Strategy and the aftermath of the G20 summit",
@@ -541,7 +715,11 @@
       "summary": "Watch the full interview here",
       "source": "Atlantic Council",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "German Bundesrat approves 2027 renewables law and grid package",
@@ -551,7 +729,12 @@
       "summary": "Germany's Bundesrat has approved the 2027 Renewable Energy Sources Act (EEG) and a separate grid connection package without seeking further mediation, clearing the way for both laws to take effect. Key provisions of the renewables law…",
       "source": "pv magazine",
       "kind": "news",
-      "category": "storage"
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "What a China-US Strategic Stalemate Means for the World",
@@ -561,7 +744,11 @@
       "summary": "China-U.S. competition is entering a new phase in which neither side can unilaterally determine the course of their rivalry.",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "What Does Prabowo’s G20 Attendance Reveal About His Position Between the Great Powers?",
@@ -571,7 +758,11 @@
       "summary": "In principle, the Prabowo administration seeks to accommodate both the U.S. and China.",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
@@ -581,7 +772,11 @@
       "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies…",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "How Bangladesh’s Student Movement Won the Street But Lost the State",
@@ -591,7 +786,11 @@
       "summary": "How did a movement that was so broad and so legitimate fail to deliver the structural change it demanded?",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "North Korea’s Looming Undersea Threat",
@@ -601,7 +800,11 @@
       "summary": "North Korea will soon finish its first nuclear-armed SSBN.",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Why China Banned the ‘1644 View of History’",
@@ -611,7 +814,11 @@
       "summary": "What is nominally a historical debate has major implications for China’s ethnic and “national humiliation” narratives.",
       "source": "The Diplomat",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "UK government pauses grid connection offers beyond 2030",
@@ -621,7 +828,11 @@
       "summary": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above…",
       "source": "pv magazine",
       "kind": "news",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
@@ -631,7 +842,11 @@
       "summary": "U.S. nuclear power plant operators plan to add about 1,049 megawatts of nuclear capacity additions through planned uprates by 2034, according to reports filed to us in our latest Preliminary Monthly Electric Generator Inventory (EIA-860M)…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "nuclear"
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
     },
     {
       "title": "Brazil Resists Trump at the G-20",
@@ -641,7 +856,13 @@
       "summary": "The country was the only member that refused to sign the summit declaration.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
@@ -651,7 +872,11 @@
       "summary": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
     },
     {
       "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
@@ -661,7 +886,11 @@
       "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
@@ -671,7 +900,11 @@
       "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
@@ -681,7 +914,11 @@
       "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began…",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
@@ -691,7 +928,11 @@
       "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches…",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
@@ -701,7 +942,11 @@
       "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its…",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
@@ -711,7 +956,11 @@
       "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Anti-migrant sentiment growing worldwide: IOM chief",
@@ -721,7 +970,11 @@
       "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "El Niño: We Have the Tools to Prevent It From Becoming a Crisis",
@@ -731,7 +984,13 @@
       "summary": "Latin America and the Caribbean are facing a major climate threat. Unlike in previous crises, however, this time we have a decisive advantage: science allows us to anticipate many of the risks. Waiting until losses occur before taking…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "All Ukraine Wants for Christmas Is Weapons",
@@ -741,7 +1000,11 @@
       "summary": "But Kyiv is still waiting on U.S. decisions on multiple requests, according to Ukraine’s representative in Washington.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
@@ -751,7 +1014,11 @@
       "summary": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
     },
     {
       "title": "A Conversation With Kalshi Cofounder and CEO Tarek Mansour",
@@ -761,7 +1028,11 @@
       "summary": "Title: A Conversation With Kalshi Cofounder and CEO Tarek Mansour In this episode, Kalshi cofounder and CEO Tarek Mansour discusses the rise of prediction markets, their promise as hedging and forecasting tools, and the evolving regulatory…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Spain and Europe’s Far-Right Tide",
@@ -771,7 +1042,11 @@
       "summary": "Spain’s 29 November election has put the far right on course to enter national government for the first time since the Franco dictatorship ended in 1975. The conservative People’s Party (PP) opened talks to form a government with the…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline",
@@ -781,7 +1056,11 @@
       "summary": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
     },
     {
       "title": "As Military Conflicts Escalate, Arms Sales Hit a New High",
@@ -791,7 +1070,11 @@
       "summary": "As major military conflicts continued unabated through 2025—including Ukraine and Gaza, plus a rash of civil wars in Asia and Africa– revenues from the sale of arms and military services by the world’s 100 largest arms-producing companies…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "The Case for Technocommunitarianism",
@@ -801,7 +1084,11 @@
       "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "為科技社群主義一辯",
@@ -811,7 +1098,11 @@
       "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage",
@@ -821,7 +1112,12 @@
       "summary": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
@@ -831,7 +1127,12 @@
       "summary": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "North Korea’s Emerging Drone-Enabled Way of War",
@@ -841,7 +1142,11 @@
       "summary": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched its four special…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
@@ -851,7 +1156,12 @@
       "summary": "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials. Ostensibly, these tariffs represent a trade-off…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy",
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Data centers are fueling a boom in off-grid gas plants. Here’s where.",
@@ -861,7 +1171,12 @@
       "summary": "See more from Canary Media’s ​“Chart of the Week” column . Patience is a virtue — one that data center developers in the U.S. don’t seem to have. In their hurry to satiate the AI boom’s computing needs, many companies are looking to skip…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "storage"
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
@@ -871,7 +1186,9 @@
       "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "China Is Writing the AI Rulebook",
@@ -881,7 +1198,11 @@
       "summary": "Pax Silica’s lack of attention to governance is short-sighted.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Will Trump Take Military Action in Cuba?",
@@ -891,7 +1212,11 @@
       "summary": "“Something will probably happen with Cuba over the not too distant future,” Trump recently said.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Lutnick’s Blame Game",
@@ -901,7 +1226,11 @@
       "summary": "The U.S. commerce secretary defends his agency’s decision to delay blacklisting Megaspeed.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Nation’s first carbon-capture gas plant sparks backlash in Illinois",
@@ -911,7 +1240,11 @@
       "summary": "Construction started last week on the nation’s first natural gas power plant that aims to capture and sequester its carbon dioxide emissions. It’s in the central Illinois city of Decatur, on the site of a massive Archer Daniels Midland…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "Outcomes from the G20 Summit",
@@ -921,7 +1254,11 @@
       "summary": "The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properties and promote U.S…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "States file FERC complaint over PJM governance, citing permitting reform law",
@@ -931,7 +1268,14 @@
       "summary": "Regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy, said Mary Yang, an energy lawyer who previously worked as external counsel for PJM.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy",
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
     },
     {
       "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
@@ -941,7 +1285,13 @@
       "summary": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of Nevada Solar Guide.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "solar"
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage",
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
@@ -951,7 +1301,11 @@
       "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "The U.N. Could Soon Be Leaderless",
@@ -961,7 +1315,11 @@
       "summary": "A former U.N. General Assembly president breaks down the risks of the deadlock.",
       "source": "Foreign Policy",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Inklings | The growing data risks behind UNHCR and WFP cyber-attacks",
@@ -971,7 +1329,11 @@
       "summary": "UNHCR cyber-attack, WFP wants to verify data it asked Gazans to share, and Luke Lindberg plumps for (US-made) Plumpy’Nut.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Climate Finance Must Protect Reproductive Rights in Bangladesh",
@@ -981,7 +1343,11 @@
       "summary": "At COP31, Bangladeshi Prime Minister Tarique Rahman called out global climate finance for failing developing countries and urged world leaders to provide climate adaptation grants rather than saddling them with more loans and a greater…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "This could be the most consequential part of BAAJA",
@@ -991,7 +1357,12 @@
       "summary": "The permitting reform law’s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "storage"
+      "category": "policy",
+      "topics": [
+        "policy",
+        "transmission"
+      ],
+      "tags": []
     },
     {
       "title": "The long, slow boil of California’s rooftop solar market",
@@ -1001,7 +1372,11 @@
       "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome back to California Wire! I’m sure you’re familiar with the metaphor of the boiling…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "solar"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France",
@@ -1011,7 +1386,11 @@
       "summary": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
     },
     {
       "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
@@ -1021,7 +1400,12 @@
       "summary": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy",
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "Global seaborne diesel exports recovered in October",
@@ -1031,7 +1415,9 @@
       "summary": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity",
@@ -1041,7 +1427,14 @@
       "summary": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031",
@@ -1051,7 +1444,11 @@
       "summary": "The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
     },
     {
       "title": "Developer Arevon raises US$566 million for in-construction California BESS project",
@@ -1061,7 +1458,12 @@
       "summary": "Renewables, energy storage and hybrid project developer Arevon has closed financing worth US$566 million for a 1GWh California battery storage project.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
@@ -1071,7 +1473,11 @@
       "summary": "My analysis of the president’s words reveals a shocking picture of racist sexism that has set back women’s public standing President Trump loves geniuses. In recent weeks, as the Nvidia scandal exploded, Trump protectively hailed its CEO…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
@@ -1081,7 +1487,11 @@
       "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months…",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
@@ -1091,7 +1501,11 @@
       "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence…",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
@@ -1101,7 +1515,11 @@
       "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated…",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
@@ -1111,7 +1529,11 @@
       "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
       "source": "UN News",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Cronyism and co-option: The challenges facing Nigeria’s lithium mining industry",
@@ -1121,7 +1543,11 @@
       "summary": "Can Nigeria put the right regulations in place so communities can benefit from its lithium boom.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "‘A shock absorber’: XL Batteries makes the case for its long-duration organic flow batteries in data centre applications",
@@ -1131,7 +1557,12 @@
       "summary": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "datacenters"
+      ],
+      "tags": []
     },
     {
       "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
@@ -1141,7 +1572,11 @@
       "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "‘Big Polluters Have the Responsibility of Paying for the Damage That Is Caused’",
@@ -1151,7 +1586,11 @@
       "summary": "At a time when Pacific Island nations are demanding greater climate finance and urgent action to keep the 1.5°C warming target within reach, Samoan climate activist Brianna Fruean says the world must move beyond promises and deliver…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products",
@@ -1161,7 +1600,12 @@
       "summary": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Africa’s Urban Future Hinges on Better Jobs in Bigger Cities",
@@ -1171,7 +1615,11 @@
       "summary": "On a humid afternoon in Dar es Salaam’s Kariakoo market, porters ride three-wheeled carts known as guta, piled high with goods, while motorcyclists weave between shoppers and roadside stalls. Behind a wooden table stacked with tomatoes…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
@@ -1181,7 +1629,11 @@
       "summary": "In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency’s classified internal communication network. The disruptions raised fears of a…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "An Even Bigger War in the Horn of Africa",
@@ -1191,7 +1643,11 @@
       "summary": "The conflicts in Sudan and Ethiopia are merging.",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
@@ -1201,7 +1657,11 @@
       "summary": "Uncertainty about the second Trump administration’s commitment to European security has triggered an intense debate about how a Europeanized NATO should fight with limited or no American support. If Europeans can retain access to or…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Could wind and solar reinvigorate this rural Indiana county?",
@@ -1211,7 +1671,11 @@
       "summary": "NEWTON COUNTY, Ind. — Mike Blanding could easily have left Newton County behind. His family’s roots in this part of northwest Indiana trace back to the 1860s. He still farms the land, but has also built a lucrative career as a private…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "solar"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Western Australia picks Preferred Proponent for 500MWh state-supported flow battery",
@@ -1221,7 +1685,12 @@
       "summary": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage"
+      "category": "storage",
+      "topics": [
+        "storage",
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
@@ -1231,7 +1700,11 @@
       "summary": "About 5,000 Ukrainian servicemen have frozen their sperm in case they don’t return from defending their country. Here, two women tell their stories • Photographs by Antonio Faccilongo Anastasiia arrived in the world on 28 July, with blond…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
@@ -1241,7 +1714,9 @@
       "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
@@ -1251,7 +1726,11 @@
       "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to the city of Springfield’s website last week, Palmer Renewable Energy…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "general"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
@@ -1261,7 +1740,12 @@
       "summary": "Fervo Energy has secured a $4.8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah. On Wednesday, Fervo said that the DOE’s Office of Energy Dominance Financing…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "policy"
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "Highland Electric Fleets adding edge compute to school bus yards",
@@ -1271,7 +1755,9 @@
       "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring on-site generation or local grid upgrades, the company says.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "storage"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
@@ -1281,7 +1767,12 @@
       "summary": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "ev"
+      "category": "ev",
+      "topics": [
+        "ev",
+        "datacenters"
+      ],
+      "tags": []
     },
     {
       "title": "Georgia PSC orders large load customers to cover additional fuel costs",
@@ -1291,7 +1782,11 @@
       "summary": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "general"
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
     },
     {
       "title": "Robotaxi charging depots proliferate across the US",
@@ -1301,7 +1796,11 @@
       "summary": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "ev"
+      "category": "ev",
+      "topics": [
+        "ev"
+      ],
+      "tags": []
     },
     {
       "title": "What we’ve been reading at The New Humanitarian in 2026, part 2",
@@ -1311,7 +1810,11 @@
       "summary": "Here are some of the books that challenged, inspired, and entertained us in the second half of the year.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
@@ -1321,7 +1824,11 @@
       "summary": "On March 20, the Navy secretary, in a former railcar plant in Cherokee, Alabama, said the Hadrian software and operating platform that ran the factory behind him “allows a workforce to reach productivity in 30 days, not years.” In Nov…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Only AI Can Govern AI",
@@ -1331,7 +1838,11 @@
       "summary": "Why existing tech regulations fall short.",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "MADAGASCAR: ‘The New President Is Continuing the Practices the Old Regime Was Criticised For’",
@@ -1341,7 +1852,11 @@
       "summary": "CIVICUS discusses the prospects for political transition in Madagascar, where last year the army seized power following Gen Z-led protests, with Elliot Randriamandrato, spokesperson for Gen Z Madagasikara, a citizens’ movement of young…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Nuclear Justice Activist, Mountaineer Puts Community at Forefront of Her Advocacy",
@@ -1351,7 +1866,11 @@
       "summary": "In an exclusive interview, Indira Weaver – a Reclaim Community Fellow with the Nuclear Truth Project and a mountaineer from Kazakhstan’s nuclear-affected community – tells IPS about her work to bring community-centred approaches to the…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "How Sudan’s Conflict Explains the World",
@@ -1361,7 +1880,11 @@
       "summary": "A casual observer may be taken aback by the geopolitical contradictions at play in Sudan. A world that many in the global north see organized into somewhat blurred yet still visible geopolitical blocs of power is turned on its head when it…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Can small modular reactors overcome setbacks and revive nuclear power?",
@@ -1371,7 +1894,11 @@
       "summary": "America’s nuclear power industry has a problem: Its output has barely budged in decades. Small modular reactors could boost uptake of the carbon-free energy source, which proponents say is crucial for deep decarbonization . They argue that…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "nuclear"
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
     },
     {
       "title": "What Iceland’s embrace of geothermal energy can teach the US",
@@ -1381,7 +1908,11 @@
       "summary": "Proof of the heat trapped in the Icelandic earth is everywhere you go in the Nordic country. Wisps of steam rise constantly from fissures in the volcanic rock around the capital city of Reykjavík. Tourists and locals alike soak in pools…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "general"
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
     },
     {
       "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
@@ -1391,7 +1922,11 @@
       "summary": "Fatimah first heard about the practice on her journey out of Sudan. Once in Egypt and with no other source of income to feed her children she took a chance A young woman wearing a black niqab wipes a tear from her eye. We are at her flat…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Syrian Children Living in Fear as Lingering Effects of War Continues",
@@ -1401,7 +1936,11 @@
       "summary": "Ten-year-old Tariq Ibrahim never imagined that the home meant to offer him warmth and security would become a place where he lived in constant fear. Since his parents separated in the northern Syrian city of Idlib, his life has changed…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Realists at Odds: The Greatest Family Feud in International Affairs",
@@ -1411,7 +1950,11 @@
       "summary": "Realism is one of the richest intellectual traditions in international affairs, but its meaning has become increasingly contested. What does it mean to be a realist today? And what, if anything, does realism actually prescribe for American…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
@@ -1421,7 +1964,11 @@
       "summary": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,” where he argued that U.S. military planners have not tested whether they could actually move, sustain, and reinforce large…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Food Insecurity Remains a Major Concern in Pakistan, FAO and WFP Warn",
@@ -1431,7 +1978,11 @@
       "summary": "The United Nations World Food Programme (WFP) and the Food and Agriculture Organization of the United Nations (FAO) warned today that high food prices, drought, and declining purchasing power are compounding food insecurity in Pakistan…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
@@ -1441,7 +1992,11 @@
       "summary": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "What do Palestinians in the Gaza Strip want for the future?",
@@ -1451,7 +2006,11 @@
       "summary": "A collection of our recent reporting on who gets to decide what comes next in the Gaza Strip, and what’s at stake.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "The killings began in Guatemala’s rural areas. Now the whole country is paying for ignoring them",
@@ -1461,7 +2020,13 @@
       "summary": "Ahead of June’s polls, environmentalists and Indigenous communities say years of warnings are coming true amid assassinations, narco-violence and a broken legal system Marco Zuleta was a firefighter and forest ranger who led tree-planting…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "Under Prabowo, Indonesia’s Foreign Policy is Failing",
@@ -1471,7 +2036,11 @@
       "summary": "Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s guiding mantra of a…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Nation’s only commercial uranium enricher bets big on nuclear comeback",
@@ -1481,7 +2050,11 @@
       "summary": "EUNICE, N.M. — At the United States’ only commercial plant enriching uranium for use in nuclear reactors, the most distinctive sound in the hallways and rooms is a high-pitched whine that earplugs do little to abate. “That’s the…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "nuclear"
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
     },
     {
       "title": "Restoring Reefs with Sound – A Sustainable First in the Maldives",
@@ -1491,7 +2064,11 @@
       "summary": "Feridhoo is a small island of less than half a square kilometre off Ari Atoll, Maldives. Inhabited by around 500 residents, this is where an innovative international project to restore degraded reefs is taking place. The Republic of…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
@@ -1501,7 +2078,11 @@
       "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "The Age of Great-Power Dysfunction",
@@ -1511,7 +2092,11 @@
       "summary": "What will follow the American order.",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "India After America",
@@ -1521,7 +2106,11 @@
       "summary": "Can New Delhi carve Its own path to power?",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "The World Is Re-Risking",
@@ -1531,7 +2120,11 @@
       "summary": "America, China, and the new interdependence.",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "The End of Lebanon",
@@ -1541,7 +2134,11 @@
       "summary": "Iran, Israel, and the assault on sovereignty.",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "After Populist Economics",
@@ -1551,7 +2148,11 @@
       "summary": "The case for a new consensus.",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "China’s New World Order",
@@ -1561,7 +2162,11 @@
       "summary": "Policymakers around the world have spent the past decade wondering what a future Pax Sinica might look like, should the Pax Americana that has defined the postwar world order continue to fragment. More recently, this thinking has taken on…",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "“Thinking Through the China Problem”",
@@ -1571,7 +2176,11 @@
       "summary": "Fifty years ago, the U.S.-Chinese relationship was at a turning point. As debate raged in Washington over whether to normalize relations with Beijing, the China scholar Richard Solomon, who helped pave the way for the initial opening while…",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "The Information Front: Ukraine Looks to Europe as Elections Near",
@@ -1581,7 +2190,11 @@
       "summary": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Reliable Route to the Sea: Making Freedom of Transit Work for the 21st Century",
@@ -1591,7 +2204,11 @@
       "summary": "Nataša Pirc Musar , President of the Republic of Slovenia; Xavier Bettel , Deputy Prime Minister and Minister of Foreign Affairs of Luxembourg; Mokgweetsi Masisi , Former President of Botswana and Former Global Chair of the Group of LLDCs…",
       "source": "Inter Press Service",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 Gas + CCS gets a buyer #325",
@@ -1601,7 +2218,11 @@
       "summary": "Inside Google's 400MW bet on carbon capture",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "How should the media frame stories about refugee athletes?",
@@ -1611,7 +2232,11 @@
       "summary": "Beyond symbols of hope: The first Youth Refugee Olympic Team athletes want media recognition for their sporting talent, not their trauma.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "What the floods left behind: survivors in Nepal search for hope among the ruins – in pictures",
@@ -1621,7 +2246,11 @@
       "summary": "In August, a catastrophic rock and ice avalanche high in the Himalayas sent flash floods of water and mud along the Nepal-Tibet border. More than 5,000 people died, entire settlements were swept away. Four months on, people remain homeless…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
@@ -1631,7 +2260,11 @@
       "summary": "Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent test and evaluation enterprise. Taken together, they portend a perfect storm of risk, in which the…",
       "source": "War on the Rocks",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "The Real Purpose of Russia Sanctions",
@@ -1641,7 +2274,11 @@
       "summary": "Sanctions won’t stop the war in Ukraine, but they will erode the Kremlin’s power.",
       "source": "Foreign Affairs",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
@@ -1651,7 +2288,11 @@
       "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "general"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "South Sudan famine warnings, Hezbollah weapons showdown, and two years after Assad: The Cheat Sheet",
@@ -1661,7 +2302,11 @@
       "summary": "A weekly read to keep you in the loop on humanitarian issues.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
@@ -1671,7 +2316,14 @@
       "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. …",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy",
+        "fossil"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "A Conversation With Senator Elizabeth Warren",
@@ -1681,7 +2333,11 @@
       "summary": "In this episode, Senator Elizabeth Warren lays out a new strategy to confront ongoing challenges with AI and U.S.-China competition ahead of the congressional transition. Host: Rush Doshi , C.V. Starr Senior Fellow for Asia Studies and…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen",
@@ -1691,7 +2347,11 @@
       "summary": "More than 400 children have been killed or injured since rebel Houthis and government forces resumed fighting It was about 5.30am on 27 November. Most residents were still asleep as it was Friday, the beginning of the weekend, when people…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
@@ -1701,7 +2361,13 @@
       "summary": "As the government embraces foreign-owned open-pit mines, rural communities say SilverCorp is polluting the water – and trampling on their cultural identity In Ecuador ’s Bolívar province, between the highlands and the coast, an ancestral…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "IOM helps Frontex expand its role in Italy’s voluntary migrant returns",
@@ -1711,7 +2377,11 @@
       "summary": "Italy’s expansion of the EU border agency’s role in voluntary returns raises concerns about accountability and safeguards for migrants.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
@@ -1721,7 +2391,11 @@
       "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "UN land report: Five key takeaways for climate, food, nature and people",
@@ -1731,7 +2405,9 @@
       "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -1741,7 +2417,11 @@
       "summary": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "‘They want to destroy the forest’: the Nicaraguans exiled by a dictator’s violent gold rush",
@@ -1751,7 +2431,13 @@
       "summary": "Armed settlers, encouraged by Daniel Ortega’s deregulation, are violently driving Indigenous people away to exploit protected lands Rumsik* is huddled in the corner of a cafe in San José, Costa Rica, traffic noise rushing in through an…",
       "source": "The Guardian: Global development",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "“Nothing left in my bag”: The impact of US aid cuts on Malawi’s HIV front line",
@@ -1761,7 +2447,11 @@
       "summary": "The community outreach networks linking at-risk communities to testing and prevention have collapsed.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
@@ -1771,7 +2461,11 @@
       "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "New report details Israel’s weaponisation of humanitarian aid in Gaza",
@@ -1781,7 +2475,11 @@
       "summary": "It lays bare the impossible choice Israeli authorities have given aid organisations: Let people die, or comply and risk enabling atrocities.",
       "source": "The New Humanitarian",
       "kind": "world",
-      "category": "development"
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
@@ -1791,7 +2489,11 @@
       "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
@@ -1801,7 +2503,9 @@
       "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
@@ -1811,7 +2515,9 @@
       "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "🌎 Make your 2027 prediction bets #324",
@@ -1821,7 +2527,9 @@
       "summary": "Take our predictions survey",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
@@ -1831,7 +2539,11 @@
       "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "policy"
+      "category": "policy",
+      "topics": [
+        "policy"
+      ],
+      "tags": []
     },
     {
       "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
@@ -1841,7 +2553,11 @@
       "summary": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "A Conversation With President Nikos Christodoulides of Cyprus",
@@ -1851,7 +2567,11 @@
       "summary": "Title: A Conversation With President Nikos Christodoulides of Cyprus President Christodoulides discusses Cyprus’s evolving role in the Eastern Mediterranean as a U.S. strategic partner, an EU member state, and a reliable regional actor…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share",
@@ -1861,7 +2581,12 @@
       "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "Nevada relies on neighboring states for its transport fuels",
@@ -1871,7 +2596,11 @@
       "summary": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
@@ -1881,7 +2610,11 @@
       "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 Thanksgiving leftovers #323",
@@ -1891,7 +2624,11 @@
       "summary": "Sodium-ion tailwinds and fusion emerges from stealth",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "nuclear"
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
     },
     {
       "title": "California is a large and changing fuel market",
@@ -1901,7 +2638,11 @@
       "summary": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense District 5 (PADD 5). Our recently released study on West Coast Transportation Fuel…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "Global electricity generation more than doubled from 2000 to 2025",
@@ -1911,7 +2652,9 @@
       "summary": "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000, according to our recently updated International Energy Statistics data. This growth in global…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "On Rearming Europe and the Next Era of Transatlantic Security",
@@ -1921,7 +2664,11 @@
       "summary": "In this episode, panelists discuss the geopolitical factors shaping the European defense landscape, how innovations in artificial intelligence and autonomous weapons are changing the nature of deterrence, and what these shifts mean for…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
@@ -1931,7 +2678,11 @@
       "summary": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "storage"
+      "category": "transmission",
+      "topics": [
+        "transmission"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 Food & ag tech's Thanksgiving table #322",
@@ -1941,7 +2692,9 @@
       "summary": "Hormuz, El Niño, and the biggest food & ag deals of 2026",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "On AI Safety and Governance",
@@ -1951,7 +2704,11 @@
       "summary": "In this episode, panelists discuss recent developments in the progress and dynamics between the White House’s superintelligence task force and the leading AI and technology companies on the governance of safety and risk management in…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "Oil flows through Middle East chokepoints increased in the third quarter",
@@ -1961,7 +2718,11 @@
       "summary": "Collective oil shipments through key chokepoints around the Middle East increased by 19% in the third quarter of 2026 (3Q26), according to our recently published Global Energy Security Data.",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "oilgas"
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 BAAJA blast off #322",
@@ -1971,7 +2732,11 @@
       "summary": "Inside the new grid rules, data center costs, and permits",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "storage"
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
     },
     {
       "title": "A Conversation With Former Secretary of Veterans Affairs David Shulkin",
@@ -1981,7 +2746,11 @@
       "summary": "In this episode, Secretary Shulkin discusses why caring for veterans must remain a unifying national priority and a reflection of America’s values and shared future. Host: Missy Ryan , Staff Writer, The Atlantic; CFR Member Guests: David…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "🌎🏛️ Webinar: Breaking down the midterms",
@@ -1991,7 +2760,11 @@
       "summary": "Join us Friday at 11am ET to explore what the midterms mean for power, data centers, and climate tech, live",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "general"
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 The blue wave lifts (some) climate tech #321",
@@ -2001,7 +2774,11 @@
       "summary": "What the midterm results mean for climate tech and data centers",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "general"
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
     },
     {
       "title": "On China’s Challenge to the U.S. Dollar",
@@ -2011,7 +2788,11 @@
       "summary": "In this episode, panelists examine China’s efforts to reduce its dependence on the U.S. dollar and build alternatives to the dollar-centered international financial system. Experts also assess the progress and limits of these…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 SPAC to the future #320",
@@ -2021,7 +2802,9 @@
       "summary": "11 climate SPACs in 2026, and what the 2021 class tells us about them",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "On the Midterm Elections and Their Implications for U.S. Foreign Policy",
@@ -2031,7 +2814,11 @@
       "summary": "In this episode, panelists discuss how public opinion, election administration, and shifts in congressional power could shape America’s global posture in the months after the midterm elections. Host: Carla Anne Robbins , senior fellow…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 Mid-term, peak demand, high stakes #319",
@@ -2041,7 +2828,11 @@
       "summary": "Inside the power on the ballot this election",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "general"
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": []
     },
     {
       "title": "On American Energy Strategy Post-Hormuz",
@@ -2051,7 +2842,11 @@
       "summary": "In this episode, panelists explore the uncertain status of U.S. security assurances for the free flow of oil, the ongoing crisis in the Strait of Hormuz, and the ramifications of both for U.S. and global energy security. Host: Vijay V…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 Who builds Europe’s biggest climate companies #318",
@@ -2061,7 +2856,9 @@
       "summary": "Old World, new founders",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "general"
+      "category": "general",
+      "topics": [],
+      "tags": []
     },
     {
       "title": "On Combating Human Trafficking",
@@ -2071,7 +2868,11 @@
       "summary": "In this episode, panelists discuss cross-sector efforts to combat human trafficking. Host: Rachel B. Vogelstein , Associate Professor of Professional Practice; Director, Women’s Initiative, Institute of Global Politics, Columbia University…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "🌎 Q3 roundup ft. mega deals, nuclear listings, and more #317",
@@ -2081,7 +2882,11 @@
       "summary": "Mega deals took 82% of Q3 dollars as deal count fell to its lowest since 2020",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "nuclear"
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
     },
     {
       "title": "A Conversation With President John Dramani Mahama of Ghana",
@@ -2091,7 +2896,11 @@
       "summary": "In this episode, President John Dramani Mahama discusses Ghana’s development priorities, the country’s role as a regional leader in West Africa, and the future of U.S.-Ghana relations. Host: Michelle Gavin , Ralph Bunche Senior Fellow for…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "A Conversation With Prime Minister Jonas Gahr Støre of Norway and President Alexander Stubb of Finland",
@@ -2101,7 +2910,11 @@
       "summary": "In this episode, Prime Minister Jonas Gahr Støre of Norway and President Alexander Stubb of Finland discuss the current state of the war in Ukraine, Arctic and European security, shifting geopolitics, and strategic investments in foreign…",
       "source": "Council on Foreign Relations",
       "kind": "world",
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     }
   ]
 }

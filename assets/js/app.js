@@ -33,13 +33,18 @@
     ev: '<path d="M12 40l4-12c1-3 3-4 6-4h20c3 0 5 1 6 4l4 12v8H12z"/><circle cx="22" cy="48" r="4"/><circle cx="42" cy="48" r="4"/><path d="M33 28l-4 7h6l-4 7"/>',
     policy: '<path d="M32 10v44M20 54h24M14 20h36M14 20l-6 14a7 7 0 0 0 12 0zM50 20l-6 14a7 7 0 0 0 12 0z"/>',
     general: '<path d="M36 6 16 36h14l-4 22 22-32H34z"/>',
+    markets: '<path d="M8 52h48M12 44l12-14 10 8 18-22"/><path d="M44 16h8v8"/>',
+    datacenters: '<rect x="14" y="10" width="36" height="12" rx="2"/><rect x="14" y="26" width="36" height="12" rx="2"/><rect x="14" y="42" width="36" height="12" rx="2"/><path d="M20 16h2M20 32h2M20 48h2"/>',
+    transmission: '<path d="M32 6 22 58M32 6l10 52M24 46h16M26 32h12M18 18h28M32 6v12"/>',
+    minerals: '<path d="M20 12h24l10 14-22 28L10 26z"/><path d="M10 26h44M24 12l-4 14 12 28 12-28-4-14"/>',
     geopolitics: '<circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c7 7 7 37 0 44M32 10c-7 7-7 37 0 44"/>',
     development: '<path d="M32 56V30M32 30c0-10 8-16 18-16 0 10-8 16-18 16zM32 38c0-8-6-13-14-13 0 8 6 13 14 13z"/>',
   };
 
+  const ICON_FOR = { renewables: "solar", fossil: "oilgas" };
   function cover(key, extraClass = "") {
     return `<div class="cover ${extraClass}" style="--c:${cat(key).color}" aria-hidden="true">
-      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">${ICONS[key] || ICONS.general}</svg>
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">${ICONS[ICON_FOR[key] || key] || ICONS.general}</svg>
     </div>`;
   }
 
@@ -49,6 +54,17 @@
   const tag = (key) =>
     `<a class="tag" href="${WORLD_CATS.includes(key) ? "world" : "news"}.html?cat=${encodeURIComponent(key)}" style="--c:${cat(key).color}">${esc(cat(key).label)}</a>`;
 
+  const normCat = (k) => CATEGORY_ALIASES[k] || k;
+  const mtags = (it) => (it.tags || []).map((t) =>
+    `<a class="mtag" href="${isWorld(it) ? "world" : "news"}.html?tag=${encodeURIComponent(t)}">${esc(t)}</a>`).join("");
+
+  // Save / bookmark (stored only in this browser).
+  const storyEntry = (it) => ({ type: "story", key: it.url, title: it.title, url: it.url, source: it.source,
+    date: it.date, category: it.category, kind: it.kind });
+  const saveBtn = (entry) =>
+    `<button class="save-btn" type="button" data-save="${esc(JSON.stringify(entry))}" aria-pressed="false" title="Save to your Library">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Save</span></button>`;
+
   const byline = (it) =>
     `<div class="byline"><strong class="source">${esc(it.source)}</strong>${it.author ? ` · ${esc(it.author)}` : ""}${it.date ? ` · <time datetime="${esc(it.date)}" title="${esc(fmtDate(it.date))}">${ago(it.date)}</time>` : ""}</div>`;
 
@@ -56,7 +72,7 @@
     return `<article class="card ${variant}" data-story="${esc(it.url)}">
       <a href="${esc(it.url)}" ${newTab} class="card-media" tabindex="-1" aria-hidden="true">${cover(it.category)}</a>
       <div class="card-body">
-        <div class="meta">${tag(it.category)}<span>${kindLabel(it.kind)}</span></div>
+        <div class="meta">${tag(it.category)}${mtags(it)}<span>${kindLabel(it.kind)}</span>${saveBtn(storyEntry(it))}</div>
         <h3><a href="${esc(it.url)}" ${newTab}>${esc(it.title)}<span class="ext" aria-label="(on ${esc(it.source)})"> ↗</span></a></h3>
         ${it.summary ? `<p>${esc(it.summary)}</p>` : ""}
         ${byline(it)}
@@ -69,7 +85,7 @@
       <time datetime="${esc(it.date)}">${ago(it.date)}</time>
       <div>
         <a href="${esc(it.url)}" ${newTab}>${esc(it.title)}</a>
-        <div class="row-meta">${tag(it.category)}<span>${esc(it.source)}</span></div>
+        <div class="row-meta">${tag(it.category)}${mtags(it)}<span>${esc(it.source)}</span>${saveBtn(storyEntry(it))}</div>
       </div>
     </li>`;
   }
@@ -116,11 +132,17 @@
     </article>`;
   }
 
+  const mins = (m) => (m ? `${m} min` : "");
+  const spotifySearch = (s, ep) => `https://open.spotify.com/search/${encodeURIComponent(`${s.name} ${ep.title}`)}/episodes`;
+  const episodeEntry = (s, ep) => ({ type: "episode", key: `${s.spotifyId}|${ep.title}`, title: ep.title,
+    url: ep.url || spotifySearch(s, ep), source: s.name, date: ep.date, category: ep.category || s.category,
+    spotifyId: s.spotifyId, minutes: ep.minutes || 0 });
+
   function episodeRow(s) {
     return `<li class="episode" data-embed-host style="--c:${cat(s.category).color}">
       ${artwork(s)}
       <div class="episode-info">
-        <div class="meta"><span>${esc(s.name)}</span><span>${fmtDate(s.latest.date)}</span></div>
+        <div class="meta"><span>${esc(s.name)}</span><span>${fmtDate(s.latest.date)}</span>${s.latest.minutes ? `<span>${mins(s.latest.minutes)}</span>` : ""}${saveBtn(episodeEntry(s, s.latest))}</div>
         <h3>${esc(s.latest.title)}</h3>
         ${epSummary(s)}
         <div class="embed-slot"></div>
@@ -128,6 +150,26 @@
       </div>
     </li>`;
   }
+
+  // One recent episode of a show, for browsing and search results.
+  function episodeItem(s, ep) {
+    return `<li class="ep-item" style="--c:${cat(s.category).color}">
+      ${artwork(s)}
+      <div>
+        <div class="meta"><span>${esc(s.name)}</span><span>${fmtDate(ep.date)}</span>${ep.minutes ? `<span>${mins(ep.minutes)}</span>` : ""}</div>
+        <h3>${esc(ep.title)}</h3>
+        ${ep.blurb ? `<p class="ep-blurb">${esc(ep.blurb)}</p>` : ""}
+        <div class="row-meta">${ep.category && ep.category !== "general" ? tag(ep.category) : ""}${mtags(ep)}</div>
+        <div class="show-actions">
+          <a class="btn btn-sm" href="${esc(ep.url || spotifySearch(s, ep))}">Listen ↗</a>
+          <a class="btn-ghost btn-sm" href="${esc(spotifySearch(s, ep))}">Find on Spotify ↗</a>
+          ${saveBtn(episodeEntry(s, ep))}
+        </div>
+      </div>
+    </li>`;
+  }
+  const allEpisodes = () => SHOWS.flatMap((s) => (s.episodes && s.episodes.length ? s.episodes : [s.latest]).map((ep) => ({ s, ep })))
+    .sort((a, b) => String(b.ep.date).localeCompare(String(a.ep.date)));
 
   let SHOWS = [];
   async function loadPodcasts() {
@@ -157,6 +199,11 @@
       if (!res.ok) throw new Error(res.status);
       const feed = await res.json();
       feed.items = (feed.items || []).filter((i) => i.title && i.url).sort(byDate);
+      feed.items.forEach((i) => {
+        i.category = normCat(i.category);
+        i.topics = (i.topics && i.topics.length ? i.topics : [i.category]).map(normCat);
+        i.tags = i.tags || [];
+      });
       return feed;
     } catch (e) {
       return { items: [], sources: [], error: true };
@@ -177,7 +224,7 @@
       ["articles.html", "Analysis", "articles"],
       ["world.html", "World", "world"],
       ["podcasts.html", "Podcasts", "podcasts"],
-      ["about.html", "About", "about"],
+      ["library.html", "Library", "library"],
     ];
     const header = document.createElement("header");
     header.className = "site-header";
@@ -187,7 +234,9 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav">
-        ${nav.map(([href, label, key]) => `<a href="${href}"${key === page ? ' aria-current="page"' : ""}>${label}</a>`).join("")}
+        ${nav.map(([href, label, key]) => `<a href="${href}"${key === page ? ' aria-current="page"' : ""}>${label}${key === "library" ? '<span class="lib-count" hidden></span>' : ""}</a>`).join("")}
+        <a class="icon-link" href="search.html" aria-label="Search" title="Search"${page === "search" ? ' aria-current="page"' : ""}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="icon-link-label">Search</span></a>
         <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
           <svg viewBox="0 0 24 24" class="i-moon"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
           <svg viewBox="0 0 24 24" class="i-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
@@ -213,7 +262,9 @@
         <a href="articles.html">Analysis</a>
         <a href="world.html">World</a>
         <a href="podcasts.html">Podcasts</a>
-        <a href="about.html#sources">Our sources</a>
+        <a href="library.html">Your library</a>
+        <a href="search.html">Search</a>
+        <a href="about.html">About &amp; sources</a>
       </div>
     </div>
     <div class="wrap footer-bottom">Headlines and summaries belong to their publishers and link to the original stories.</div>`;
@@ -235,6 +286,12 @@
     });
   }
 
+  /* ---------- search ---------- */
+  const storyText = (i) => [i.title, i.summary, i.author, i.source, ...(i.topics || []).map((t) => cat(t).label), ...(i.tags || [])].join(" ").toLowerCase();
+  const episodeText = (s, ep) => [ep.title, ep.blurb, s.name, s.publisher, ...(ep.topics || []).map((t) => cat(t).label), ...(ep.tags || [])].join(" ").toLowerCase();
+  // Every word of the query must appear somewhere (e.g. "ercot battery").
+  const matches = (text, q) => q.split(/\s+/).filter(Boolean).every((w) => text.includes(w));
+
   /* ---------- pages ---------- */
   function renderHome(feed) {
     const world = feed.items.filter(isWorld);
@@ -249,7 +306,7 @@
       <article class="lead" data-story="${esc(lead.url)}">
         <a href="${esc(lead.url)}" ${newTab} class="lead-media" tabindex="-1" aria-hidden="true">${cover(lead.category, "cover-lg")}</a>
         <div class="lead-body">
-          <div class="meta">${tag(lead.category)}<span>${lead.kind === "analysis" ? "Analysis" : "Top story"}</span></div>
+          <div class="meta">${tag(lead.category)}${mtags(lead)}<span>${lead.kind === "analysis" ? "Analysis" : "Top story"}</span>${saveBtn(storyEntry(lead))}</div>
           <h1><a href="${esc(lead.url)}" ${newTab}>${esc(lead.title)}</a></h1>
           ${lead.summary ? `<p>${esc(lead.summary)}</p>` : ""}
           ${byline(lead)}
@@ -268,15 +325,22 @@
     $("#topics").innerHTML = Object.entries(CATEGORIES)
       .filter(([k]) => k !== "general" && !WORLD_CATS.includes(k))
       .map(([k, c]) => {
-        const n = items.filter((i) => i.category === k).length;
+        const n = items.filter((i) => i.topics.includes(k)).length;
         return `<a class="topic" href="news.html?cat=${k}" style="--c:${c.color}">${cover(k, "cover-sm")}<span>${esc(c.label)}</span><small>${n} ${n === 1 ? "story" : "stories"}</small></a>`;
       })
       .join("");
+    const ops = $("#operators");
+    if (ops) ops.innerHTML = TAGS.map((t) => {
+      const n = items.filter((i) => i.tags.includes(t)).length;
+      return `<a class="op-chip" href="news.html?tag=${encodeURIComponent(t)}"><strong>${esc(t)}</strong><small>${n}</small></a>`;
+    }).join("");
   }
 
   function renderListing(feed, fixedKind) {
     const params = new URLSearchParams(location.search);
-    let active = params.get("cat") || "all";
+    let active = normCat(params.get("cat") || "all");
+    let tagSel = params.get("tag") || "all";
+    let when = params.get("when") || "any";
     let query = params.get("q") || "";
     let kind = fixedKind || params.get("type") || "all";
     let source = params.get("source") || "all";
@@ -288,7 +352,7 @@
     const sources = $("#sources");
 
     filters.innerHTML = [["all", "All topics"], ...Object.entries(CATEGORIES).map(([k, c]) => [k, c.label])]
-      .filter(([k]) => k === "all" || k === active || pool.some((i) => i.category === k))
+      .filter(([k]) => k === "all" || k === active || pool.some((i) => i.topics.includes(k)))
       .map(([k, label]) => `<button class="chip" data-cat="${k}" style="--c:${k === "all" ? "var(--accent)" : cat(k).color}">${esc(label)}</button>`)
       .join("");
     if (types) {
@@ -299,6 +363,26 @@
         if (b) { kind = b.dataset.type; draw(); }
       });
     }
+    // Market/region tags and date range, added next to the existing filters.
+    const tagNames = TAGS.filter((t) => t === tagSel || pool.some((i) => i.tags.includes(t)));
+    let tagRow = $("#tagfilters");
+    if (!tagRow && tagNames.length) {
+      filters.insertAdjacentHTML("afterend", '<div class="chips chips-tags" id="tagfilters" role="group" aria-label="Markets and regions"></div>');
+      tagRow = $("#tagfilters");
+    }
+    if (tagRow) tagRow.innerHTML = `<span class="chips-label">Markets &amp; regions</span>` + tagNames.map((t) =>
+      `<button class="chip chip-tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("");
+    sources.insertAdjacentHTML("afterend", `<select id="when" class="select" aria-label="Date">
+      <option value="any">Any time</option><option value="day">Last 24 hours</option><option value="week">This week</option><option value="month">This month</option></select>`);
+    const whenSel = $("#when");
+    whenSel.value = ["any", "day", "week", "month"].includes(when) ? when : "any";
+    whenSel.addEventListener("change", () => { when = whenSel.value; draw(); });
+    tagRow?.addEventListener("click", (e) => {
+      const b = e.target.closest(".chip-tag");
+      if (b) { tagSel = tagSel === b.dataset.tag ? "all" : b.dataset.tag; draw(); }
+    });
+    const since = () => ({ day: 1, week: 7, month: 31 }[when] || 0);
+
     const names = [...new Set(pool.map((i) => i.source))].sort();
     sources.innerHTML = `<option value="all">All sources</option>` + names.map((n) => `<option>${esc(n)}</option>`).join("");
     if (!names.includes(source)) source = "all";
@@ -310,19 +394,23 @@
     function draw() {
       filters.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.cat === active)));
       types?.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.type === kind)));
+      tagRow?.querySelectorAll(".chip-tag").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tag === tagSel)));
       const q = query.trim().toLowerCase();
+      const cutoff = since() ? Date.now() - since() * 86400000 : 0;
       const items = pool
         .filter((i) => kind === "all" || i.kind === kind)
-        .filter((i) => active === "all" || i.category === active)
+        .filter((i) => active === "all" || i.topics.includes(active))
+        .filter((i) => tagSel === "all" || i.tags.includes(tagSel))
+        .filter((i) => !cutoff || toDate(i.date) >= cutoff)
         .filter((i) => source === "all" || i.source === source)
-        .filter((i) => !q || [i.title, i.summary, i.author, i.source, cat(i.category).label].join(" ").toLowerCase().includes(q));
+        .filter((i) => !q || matches(storyText(i), q));
       list.innerHTML = items.length
         ? items.map((i) => card(i, "card-row")).join("")
         : pool.length ? `<p class="empty">No stories match${q ? ` “${esc(query)}”` : ""}. Try another search, topic or source.</p>` : emptyMsg(feed);
       $("#result-count").textContent = `${items.length} ${items.length === 1 ? "story" : "stories"}`;
       const url = new URL(location.href);
       const set = (k, v, def) => (v === def || !v ? url.searchParams.delete(k) : url.searchParams.set(k, v));
-      set("cat", active, "all"); set("q", q && query, ""); set("source", source, "all");
+      set("cat", active, "all"); set("q", q && query, ""); set("source", source, "all"); set("tag", tagSel, "all"); set("when", when, "any");
       if (!fixedKind) set("type", kind, "all");
       history.replaceState(null, "", url);
     }
@@ -335,10 +423,114 @@
     draw();
   }
 
+  function renderEpisodeBrowser() {
+    const box = $("#episode-browser");
+    if (!box) return;
+    const input = $("#ep-search"), topicSel = $("#ep-topic"), showSel = $("#ep-show"), out = $("#ep-results"), count = $("#ep-count");
+    const eps = allEpisodes();
+    const topicKeys = Object.keys(CATEGORIES).filter((k) => eps.some(({ ep }) => (ep.topics || []).includes(k)));
+    topicSel.innerHTML = `<option value="all">All topics</option>` + topicKeys.map((k) => `<option value="${k}">${esc(cat(k).label)}</option>`).join("");
+    showSel.innerHTML = `<option value="all">All shows</option>` + SHOWS.map((s) => `<option value="${esc(s.spotifyId)}">${esc(s.name)}</option>`).join("");
+    const params = new URLSearchParams(location.search);
+    input.value = params.get("q") || "";
+    const draw = () => {
+      const q = input.value.trim().toLowerCase();
+      const list = eps.filter(({ s, ep }) => (topicSel.value === "all" || (ep.topics || []).includes(topicSel.value))
+        && (showSel.value === "all" || s.spotifyId === showSel.value) && (!q || matches(episodeText(s, ep), q)));
+      out.innerHTML = list.slice(0, 120).map(({ s, ep }) => episodeItem(s, ep)).join("")
+        || `<p class="empty">No episodes match. Try fewer words or another topic.</p>`;
+      count.textContent = `${list.length} ${list.length === 1 ? "episode" : "episodes"}`;
+    };
+    [input, topicSel, showSel].forEach((el) => el.addEventListener("input", draw));
+    draw();
+  }
+
   function renderPodcasts() {
+    renderEpisodeBrowser();
     $("#episodes").innerHTML = latestEpisodes().map(episodeRow).join("");
     $("#recommended").innerHTML = SHOWS.filter((s) => !isWorldShow(s)).map(showCard).join("");
     $("#recommended-world").innerHTML = SHOWS.filter(isWorldShow).map(showCard).join("");
+  }
+
+  function renderSearch(feed) {
+    const input = $("#q"), out = $("#search-results");
+    input.value = new URLSearchParams(location.search).get("q") || "";
+    const draw = () => {
+      const q = input.value.trim().toLowerCase();
+      const url = new URL(location.href);
+      q ? url.searchParams.set("q", input.value.trim()) : url.searchParams.delete("q");
+      history.replaceState(null, "", url);
+      if (!q) {
+        out.innerHTML = `<div class="search-hints"><p>Search headlines, summaries and podcast episodes from every source.</p>
+          <div class="chips">${["ERCOT battery", "data center demand", "PJM capacity", "lithium", "offshore wind", "transmission permitting", "Latin America"]
+            .map((h) => `<button class="chip" data-hint="${esc(h)}">${esc(h)}</button>`).join("")}</div></div>`;
+        return;
+      }
+      const stories = feed.items.filter((i) => matches(storyText(i), q));
+      const eps = allEpisodes().filter(({ s, ep }) => matches(episodeText(s, ep), q));
+      out.innerHTML = `
+        <section class="search-group">
+          <div class="section-head"><h2>Stories <span class="count">${stories.length}</span></h2></div>
+          ${stories.length ? stories.slice(0, 40).map((i) => card(i, "card-row")).join("") : `<p class="empty">No stories match “${esc(input.value)}”.</p>`}
+        </section>
+        <section class="search-group">
+          <div class="section-head"><h2>Podcast episodes <span class="count">${eps.length}</span></h2></div>
+          ${eps.length ? `<ul class="ep-list">${eps.slice(0, 30).map(({ s, ep }) => episodeItem(s, ep)).join("")}</ul>` : `<p class="empty">No podcast episodes match “${esc(input.value)}”.</p>`}
+        </section>`;
+    };
+    input.addEventListener("input", draw);
+    out.addEventListener("click", (e) => {
+      const h = e.target.closest("[data-hint]");
+      if (h) { input.value = h.dataset.hint; draw(); input.focus(); }
+    });
+    draw();
+    input.focus();
+  }
+
+  function renderLibrary() {
+    const out = $("#library-list"), filters = $("#library-filters"), count = $("#library-count");
+    let show = "all";
+    const draw = () => {
+      const lib = libraryItems();
+      filters.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.show === show)));
+      const list = lib.filter((e) => show === "all" || e.type === show);
+      count.textContent = `${lib.length} saved`;
+      out.innerHTML = list.length ? list.map((e) => `<li class="lib-item" data-key="${esc(e.key)}" style="--c:${cat(e.category).color}">
+          <div class="lib-main">
+            <div class="meta">${tag(e.category)}<span>${e.type === "episode" ? "Podcast episode" : kindLabel(e.kind)}</span>
+              <span>${esc(e.source)}</span>${e.date ? `<span>${fmtDate(e.date)}</span>` : ""}${e.minutes ? `<span>${mins(e.minutes)}</span>` : ""}</div>
+            <h3><a href="${esc(e.url)}">${esc(e.title)} ↗</a></h3>
+            <textarea class="lib-note" rows="2" placeholder="Add a note…" aria-label="Note for ${esc(e.title)}">${esc(e.note || "")}</textarea>
+            <small class="lib-saved">Saved ${fmtDate(e.savedAt)}</small>
+          </div>
+          <button class="btn-ghost btn-sm lib-remove" type="button">Remove</button>
+        </li>`).join("")
+        : `<div class="empty lib-empty"><p><strong>${lib.length ? "Nothing here yet." : "Your library is empty."}</strong></p>
+           <p>Press <span class="save-demo">Save</span> on any story or podcast episode to keep it here. Everything stays in this browser, with no account needed.</p>
+           <p><a class="btn btn-sm" href="news.html">Browse news</a> <a class="btn-ghost btn-sm" href="podcasts.html#browse">Browse episodes</a></p></div>`;
+    };
+    filters.addEventListener("click", (e) => {
+      const b = e.target.closest(".chip");
+      if (b) { show = b.dataset.show; draw(); }
+    });
+    out.addEventListener("click", (e) => {
+      const b = e.target.closest(".lib-remove");
+      if (b) { toggleSaved({ key: b.closest(".lib-item").dataset.key }, false); draw(); }
+    });
+    let t;
+    out.addEventListener("input", (e) => {
+      const ta = e.target.closest(".lib-note");
+      if (!ta) return;
+      clearTimeout(t);
+      t = setTimeout(() => setNote(ta.closest(".lib-item").dataset.key, ta.value), 300);
+    });
+    $("#library-export").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(libraryItems(), null, 2)], { type: "application/json" });
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "gridbase-library.json" });
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+    draw();
   }
 
   function renderAbout(feed) {
@@ -383,6 +575,60 @@
   // Coming back with the Back button can restore an old copy of the page: refresh the markers.
   window.addEventListener("pageshow", applyReadMarkers);
   new MutationObserver(() => applyReadMarkers()).observe(document.body, { childList: true, subtree: true });
+
+  /* ---------- library: saved stories and episodes (this browser only) ---------- */
+  const LIB_KEY = "gridbase-library";
+  function libraryItems() {
+    try { return JSON.parse(localStorage.getItem(LIB_KEY) || "[]"); } catch (e) { return []; }
+  }
+  function writeLibrary(list) {
+    try { localStorage.setItem(LIB_KEY, JSON.stringify(list.slice(0, 2000))); } catch (e) {}
+    applySaved();
+  }
+  function toggleSaved(entry, on) {
+    const list = libraryItems().filter((e) => e.key !== entry.key);
+    if (on) list.unshift({ ...entry, savedAt: new Date().toISOString(), note: "" });
+    writeLibrary(list);
+  }
+  function setNote(key, note) {
+    try {
+      const list = libraryItems();
+      const e = list.find((x) => x.key === key);
+      if (e) { e.note = note; localStorage.setItem(LIB_KEY, JSON.stringify(list)); }
+    } catch (err) {}
+  }
+  function applySaved() {
+    const keys = new Set(libraryItems().map((e) => e.key));
+    document.querySelectorAll(".save-btn").forEach((b) => {
+      let key;
+      try { key = JSON.parse(b.dataset.save).key; } catch (e) { return; }
+      const on = keys.has(key);
+      if (b.getAttribute("aria-pressed") !== String(on)) {
+        b.setAttribute("aria-pressed", String(on));
+        b.querySelector("span").textContent = on ? "Saved" : "Save";
+        b.title = on ? "Remove from your Library" : "Save to your Library";
+      }
+    });
+    const c = $(".lib-count");
+    if (c) { c.textContent = keys.size; c.hidden = !keys.size; }
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".save-btn");
+    if (!b) return;
+    e.preventDefault();
+    e.stopPropagation();
+    let entry;
+    try { entry = JSON.parse(b.dataset.save); } catch (err) { return; }
+    toggleSaved(entry, b.getAttribute("aria-pressed") !== "true");
+  }, true);
+  window.addEventListener("pageshow", applySaved);
+  window.addEventListener("storage", (e) => { if (e.key === LIB_KEY) applySaved(); });
+  let savedQueued = false;
+  new MutationObserver(() => {
+    if (savedQueued) return;
+    savedQueued = true;
+    requestAnimationFrame(() => { savedQueued = false; applySaved(); });
+  }).observe(document.body, { childList: true, subtree: true });
 
   /* ---------- tabs: sections marked data-tab become a tab bar ---------- */
   function setupTabs() {
@@ -443,6 +689,9 @@
   setupTabs();
   wireEmbeds();
   if (page === "podcasts") loadPodcasts().then(renderPodcasts);
+  if (page === "library") renderLibrary();
+  if (page === "search") Promise.all([loadFeed(), loadPodcasts()]).then(([feed]) => renderSearch(feed));
+  applySaved();
   if (["home", "news", "articles", "world", "about"].includes(page)) {
     Promise.all([loadFeed(), ["home", "about", "world"].includes(page) ? loadPodcasts() : null]).then(([feed]) => {
       if (page === "home") renderHome(feed);

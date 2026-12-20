@@ -25,6 +25,8 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+from taxonomy import classify
+
 OUT = Path(__file__).resolve().parent.parent / "assets" / "data" / "feeds.json"
 PER_SOURCE = 12
 SUMMARY_CHARS = 240
@@ -32,6 +34,8 @@ SUMMARY_CHARS = 240
 # kind: "news" (timely reporting), "analysis" (explainers, data, long-form) or "world"
 # (geopolitics & international development; tagged with the source's own "category").
 # "feed" may be a list of candidate URLs; the first that works is used.
+# "require": optional regex; only stories whose headline or summary match it are kept
+# (for broad sources such as a general mining site).
 SOURCES = [
     {"name": "Utility Dive", "site": "https://www.utilitydive.com/", "feed": "https://www.utilitydive.com/feeds/news/", "kind": "news"},
     {"name": "pv magazine", "site": "https://www.pv-magazine.com/", "feed": "https://www.pv-magazine.com/feed/", "kind": "news"},
@@ -40,6 +44,32 @@ SOURCES = [
     {"name": "EIA Today in Energy", "site": "https://www.eia.gov/todayinenergy/", "feed": "https://www.eia.gov/rss/todayinenergy.xml", "kind": "analysis"},
     {"name": "CTVC by Sightline Climate", "site": "https://www.ctvc.co/", "feed": "https://www.ctvc.co/rss/", "kind": "analysis"},
     {"name": "Canary Media", "site": "https://www.canarymedia.com/", "feed": "https://www.canarymedia.com/rss.rss", "kind": "analysis"},
+    # Grid operators, markets and infrastructure
+    {"name": "PJM Inside Lines", "site": "https://insidelines.pjm.com/", "kind": "news",
+     "feed": ["https://insidelines.pjm.com/feed/"]},
+    {"name": "CAISO Energy Matters", "site": "https://energymatters.caiso.com/", "kind": "news",
+     "feed": ["https://energymatters.caiso.com/feed/"]},
+    {"name": "RTO Insider", "site": "https://www.rtoinsider.com/", "kind": "news",
+     "feed": ["https://www.rtoinsider.com/feed/", "https://www.rtoinsider.com/rss"]},
+    {"name": "POWER Magazine", "site": "https://www.powermag.com/", "kind": "news",
+     "feed": ["https://www.powermag.com/feed/"]},
+    {"name": "Latitude Media", "site": "https://www.latitudemedia.com/", "kind": "analysis",
+     "feed": ["https://www.latitudemedia.com/feed", "https://www.latitudemedia.com/rss.xml", "https://www.latitudemedia.com/feed.xml"]},
+    {"name": "Heatmap", "site": "https://heatmap.news/", "kind": "analysis",
+     "feed": ["https://heatmap.news/rss", "https://heatmap.news/feed", "https://heatmap.news/rss.xml"]},
+    # Data centers and demand
+    {"name": "Data Center Dynamics", "site": "https://www.datacenterdynamics.com/", "kind": "news",
+     "feed": ["https://www.datacenterdynamics.com/en/rss/", "https://www.datacenterdynamics.com/rss/"],
+     "require": r"(?i)power|energy|electric|grid|utilit|gigawatt|\bGW\b|megawatt|\bMW\b|nuclear|gas|solar|batter"},
+    # Critical minerals and supply chains
+    {"name": "MINING.COM", "site": "https://www.mining.com/", "kind": "news",
+     "feed": ["https://www.mining.com/feed/"],
+     "require": r"(?i)lithium|cobalt|nickel|graphite|copper|rare earth|critical mineral|uranium|battery|batteries|manganese|vanadium"},
+    # Latin America
+    {"name": "Energía Estratégica", "site": "https://www.energiaestrategica.com/", "kind": "news",
+     "feed": ["https://www.energiaestrategica.com/feed/"], "tags": ["Latin America"]},
+    {"name": "BNamericas", "site": "https://www.bnamericas.com/", "kind": "news",
+     "feed": ["https://www.bnamericas.com/en/rss/news", "https://www.bnamericas.com/feed/en/news"], "tags": ["Latin America"]},
     # World: geopolitics
     {"name": "Foreign Affairs", "site": "https://www.foreignaffairs.com/", "kind": "world", "category": "geopolitics",
      "feed": ["https://www.foreignaffairs.com/rss.xml"]},
@@ -63,18 +93,6 @@ SOURCES = [
     {"name": "Inter Press Service", "site": "https://www.ipsnews.net/", "kind": "world", "category": "development",
      "feed": ["https://www.ipsnews.net/feed/"]},
 ]
-
-# Topic keywords (regex, case-insensitive unless noted). Title hits count triple.
-TOPICS = {
-    "solar": r"\bsolar\b|photovoltaic|\bpv\b|perovskite|rooftop",
-    "wind": r"\bwind\b|turbines?\b|offshore wind|\bnacelle",
-    "storage": r"batter(y|ies)|\bstorage\b|\bgrid\b|transmission|interconnect|\bvpp\b|virtual power plant|\bbess\b|substation|power lines?",
-    "nuclear": r"nuclear|reactors?\b|\bsmrs?\b|uranium|fusion|fission",
-    "oilgas": r"\boil\b|\bgas\b|\blng\b|crude|opec|petroleum|pipeline|drilling|refiner|shale|brent|\bwti\b",
-    "ev": r"electric vehicles?|\bevs?\b|charging|chargers?|\btesla\b|e-bikes?|electric (car|truck|bus)",
-    "policy": r"\bferc\b|\bdoe\b|\bepa\b|congress|senate|regulat|policy|legislat|\btariffs?\b|tax credits?|court|lawsuit|government|minister|\bbill\b|\blaw\b|cop\d+",
-}
-TOPIC_RE = {k: re.compile(v, re.I) for k, v in TOPICS.items()}
 
 ATOM = "{http://www.w3.org/2005/Atom}"
 DC = "{http://purl.org/dc/elements/1.1/}"
@@ -107,12 +125,6 @@ def to_iso(value):
         return ""
 
 
-def topic(title, summary):
-    scores = {k: 3 * len(r.findall(title)) + len(r.findall(summary)) for k, r in TOPIC_RE.items()}
-    best = max(scores, key=scores.get)
-    return best if scores[best] > 0 else "general"
-
-
 XML_ENTITIES = {"amp", "lt", "gt", "quot", "apos"}
 
 
@@ -131,6 +143,16 @@ def tidy(raw, encoding=""):
         return ch.encode() if ch else b""
     raw = re.sub(rb"&([A-Za-z][A-Za-z0-9]*);", fix, raw)
     return re.sub(rb"&(?!#?[A-Za-z0-9]+;)", b"&amp;", raw)  # bare "&" in text
+
+
+def label(item, source):
+    """Add category, topics and tags (see taxonomy.py). World sources keep their own category."""
+    category, topics, tags = classify(item["title"], item.get("summary", ""))
+    tags = list(dict.fromkeys([*source.get("tags", []), *tags]))
+    if source.get("category"):
+        category, topics = source["category"], [source["category"]]
+    item.update(category=category, topics=topics, tags=tags)
+    return item
 
 
 def parse(xml_bytes, source):
@@ -159,13 +181,16 @@ def parse(xml_bytes, source):
         })
 
     items, seen = [], set()
+    require = re.compile(source["require"]) if source.get("require") else None
     for e in entries:
         title, url = clean(e["title"]), e["url"]
         if not title or not url.startswith(("https://", "http://")) or url in seen:
             continue
         seen.add(url)
         summary = shorten(clean(e["summary"]))
-        items.append({
+        if require and not require.search(f"{title} {summary}"):
+            continue
+        items.append(label({
             "title": title,
             "url": url,
             "date": to_iso(e["date"]),
@@ -173,8 +198,7 @@ def parse(xml_bytes, source):
             "summary": summary,
             "source": source["name"],
             "kind": source["kind"],
-            "category": source.get("category") or topic(title, summary),
-        })
+        }, source))
     items.sort(key=lambda x: x["date"], reverse=True)
     return items[:PER_SOURCE]
 
@@ -214,7 +238,7 @@ def main():
 
     items, status = [], []
     for source, fresh, error in results:
-        kept = fresh or [i for i in old_items if i.get("source") == source["name"]]
+        kept = fresh or [label(i, source) for i in old_items if i.get("source") == source["name"]]
         items += kept
         status.append({
             "name": source["name"], "site": source["site"], "kind": source["kind"],

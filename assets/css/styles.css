@@ -351,3 +351,63 @@ p { margin: 0 0 1em; }
 .tabbar + [data-tab], .tabbar ~ [data-tab].section { padding-top: 28px; }
 .tabbar ~ .hero { padding-top: 28px; }
 .tab-panel { padding-top: 28px; }
+
+/* ---------- market tags ---------- */
+.mtag { display: inline-block; padding: 2px 8px; border-radius: 6px; font: 700 .68rem var(--sans); letter-spacing: .04em;
+  color: var(--text); background: var(--surface-2); border: 1px solid var(--border); text-transform: none; }
+.mtag:hover { border-color: var(--accent); color: var(--accent); }
+.chips-tags { align-items: center; }
+.chips-label { font: 700 .72rem var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-right: 4px; }
+.chip-tag[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--bg); }
+.op-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.op-chip { display: inline-flex; align-items: baseline; gap: 8px; padding: 10px 16px; border-radius: 12px;
+  background: var(--surface); border: 1px solid var(--border); }
+.op-chip small { color: var(--muted); }
+.op-chip:hover { border-color: var(--accent); color: var(--text); }
+
+/* ---------- save buttons ---------- */
+.save-btn { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px 3px 8px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--muted); cursor: pointer;
+  font: 600 .74rem var(--sans); text-transform: none; letter-spacing: 0; }
+.save-btn svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.save-btn:hover { color: var(--accent); border-color: var(--accent); }
+.save-btn[aria-pressed="true"] { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.save-btn[aria-pressed="true"] svg { fill: currentColor; }
+.show-actions .save-btn { margin-left: 0; padding: 7px 12px; font-size: .85rem; }
+.row-meta .save-btn { padding: 2px 8px; }
+.podcast-band .save-btn { background: transparent; color: #b9c4c0; border-color: rgba(255,255,255,.25); }
+.lib-count { display: inline-grid; place-items: center; min-width: 18px; height: 18px; margin-left: 6px; padding: 0 5px;
+  border-radius: 999px; background: var(--accent); color: var(--accent-ink); font: 700 .7rem var(--sans); vertical-align: 1px; }
+.lib-count[hidden] { display: none; }
+.icon-link { display: inline-flex; align-items: center; gap: 6px; }
+.icon-link svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
+@media (min-width: 761px) { .icon-link-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }
+
+/* ---------- episode browser & search ---------- */
+.ep-list { list-style: none; margin: 0; padding: 0; }
+.ep-item { display: flex; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--border); }
+.ep-item .show-mono { width: 52px; height: 52px; font-size: .95rem; border-radius: 10px; flex: none; }
+.ep-item > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.ep-item h3 { margin: 0; font-size: 1.05rem; }
+.ep-item .meta { margin: 0; }
+.ep-blurb { margin: 0; color: var(--muted); font-size: .92rem; }
+.ep-item .row-meta:empty { display: none; }
+.search-lg { height: 56px; font-size: 1.1rem; margin-bottom: 24px; }
+.search-group { margin-bottom: 40px; }
+.search-group h2 .count { font: 600 .95rem var(--sans); margin-left: 6px; }
+.search-hints p { color: var(--muted); }
+
+/* ---------- library ---------- */
+.lib-privacy { margin: 0; color: var(--muted); font-size: .85rem; }
+.lib-list { list-style: none; margin: 0; padding: 0; }
+.lib-item { display: flex; gap: 16px; align-items: flex-start; padding: 20px 0; border-bottom: 1px solid var(--border); }
+.lib-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.lib-main h3 { margin: 0; font-size: 1.1rem; }
+.lib-main .meta { margin: 0; }
+.lib-note { width: 100%; resize: vertical; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font: .92rem/1.5 var(--sans); }
+.lib-saved { color: var(--muted); }
+.lib-empty { text-align: left; padding: 32px 0; }
+.lib-empty .btn, .lib-empty .btn-ghost { margin-right: 8px; }
+.save-demo { display: inline-block; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); font-weight: 600; font-size: .85rem; }

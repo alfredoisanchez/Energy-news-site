@@ -13,6 +13,8 @@ No build step: host it on GitHub Pages / Netlify as-is.
 | `world.html` | Geopolitics & international development (think tanks and outlets listed under "World" in `SOURCES`) |
 | `articles.html` | Analysis only (Carbon Brief, EIA Today in Energy, CTVC by Sightline Climate, Canary Media) |
 | `podcasts.html` | Latest episodes from the energy podcasts in `assets/data/podcasts.json`, playable through Spotify's embedded player |
+| `search.html` | One search box across every story and podcast episode (every word must match, e.g. "ERCOT battery") |
+| `library.html` | Your saved stories and episodes, with notes and Export; saved only in the visitor's browser |
 | `about.html` | What the site is, plus live status of every source and the podcast list |
 
 Also: light/dark mode, responsive layout, accessible markup.
@@ -41,6 +43,14 @@ is summarized once. Needs an `ANTHROPIC_API_KEY` repository secret (Settings →
 without it, episodes show no summary.
 
 **Site name, description, topics** — `SITE` and `CATEGORIES` in `assets/js/data.js`.
+
+## Topics, markets and regions
+
+`scripts/taxonomy.py` labels every story and podcast episode by keyword (free, no AI): a main topic
+(Markets & Grid Ops, Battery Storage, Solar & Renewables, Data Centers & Demand, Transmission, Nuclear,
+Oil/Gas/Coal, Critical Minerals, EVs, Policy & Regulation), every topic it mentions, and market/region tags
+(ERCOT, PJM, MISO, CAISO, SPP, NYISO, ISO-NE, Latin America). Keep its keys in step with `CATEGORIES` and
+`TAGS` in `assets/js/data.js`. A source can add fixed tags (`"tags"`) or keep only matching stories (`"require"`).
 
 ## Running locally
 
