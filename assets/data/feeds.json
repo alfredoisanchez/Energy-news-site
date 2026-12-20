@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:27:32+00:00",
+  "fetchedAt": "2026-12-20T19:22:14+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,6 +123,16 @@
     }
   ],
   "items": [
+    {
+      "title": "The courage to speak out and defend human rights",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "date": "2026-12-20T12:00:00+00:00",
+      "author": "",
+      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
     {
       "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
       "url": "https://www.theguardian.com/global-development/2026/dec/19/crisis-humanitarian-gender-violence-services-cuts-unfpa-girls-women",
@@ -438,7 +448,7 @@
       "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
       "date": "2026-12-18T16:12:41+00:00",
       "author": "Lauren Schenkman",
-      "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+      "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "wind"
@@ -564,11 +574,11 @@
       "category": "geopolitics"
     },
     {
-      "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+      "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
       "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
       "date": "2026-12-18T15:13:01+00:00",
       "author": "Brian Martucci",
-      "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+      "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies…",
       "source": "Utility Dive",
       "kind": "news",
       "category": "oilgas"
@@ -1300,16 +1310,6 @@
       "author": "",
       "summary": "Here are some of the books that challenged, inspired, and entertained us in the second half of the year.",
       "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-      "date": "2026-12-16T12:00:00+00:00",
-      "author": "",
-      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang…",
-      "source": "UN News",
       "kind": "world",
       "category": "development"
     },
