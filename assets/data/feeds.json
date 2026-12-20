@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:54:16+00:00",
+  "fetchedAt": "2026-12-20T05:10:37+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -118,8 +118,9 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 12,
+      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
     }
   ],
   "items": [
@@ -784,21 +785,21 @@
       "category": "development"
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
-      "date": "2026-12-18T09:00:00+00:00",
-      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "The Case for Technocommunitarianism",
       "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
       "summary": "How AI can rebuild community and reimagine politics.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "date": "2026-12-18T09:00:00+00:00",
+      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
@@ -1514,6 +1515,26 @@
       "category": "geopolitics"
     },
     {
+      "title": "India After America",
+      "url": "https://www.foreignaffairs.com/india/india-after-america-rao",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Nirupama Rao",
+      "summary": "Can New Delhi carve Its own path to power?",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The World Is Re-Risking",
+      "url": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Brad Setser",
+      "summary": "America, China, and the new interdependence.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "The End of Lebanon",
       "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
       "date": "2026-12-15T05:00:00+00:00",
@@ -1539,26 +1560,6 @@
       "date": "2026-12-15T05:00:00+00:00",
       "author": "Kevin Rudd",
       "summary": "Policymakers around the world have spent the past decade wondering what a future Pax Sinica might look like, should the Pax Americana that has defined the postwar world order continue to fragment. More recently, this thinking has taken on…",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "India After America",
-      "url": "https://www.foreignaffairs.com/india/india-after-america-rao",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Nirupama Rao",
-      "summary": "Can New Delhi carve Its own path to power?",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The World Is Re-Risking",
-      "url": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Brad Setser",
-      "summary": "America, China, and the new interdependence.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
