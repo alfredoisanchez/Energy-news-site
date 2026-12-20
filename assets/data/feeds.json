@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T05:10:37+00:00",
+  "fetchedAt": "2026-12-20T12:27:32+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -118,9 +118,8 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": false,
-      "count": 12,
-      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
+      "ok": true,
+      "count": 12
     }
   ],
   "items": [
@@ -439,7 +438,7 @@
       "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
       "date": "2026-12-18T16:12:41+00:00",
       "author": "Lauren Schenkman",
-      "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+      "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies to cancel such projects.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "wind"
@@ -565,11 +564,11 @@
       "category": "geopolitics"
     },
     {
-      "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+      "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
       "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
       "date": "2026-12-18T15:13:01+00:00",
       "author": "Brian Martucci",
-      "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies…",
+      "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "oilgas"
