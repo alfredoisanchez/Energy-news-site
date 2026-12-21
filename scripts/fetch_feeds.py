@@ -135,7 +135,7 @@ def tidy(raw, encoding=""):
 
 def label(item, source):
     """Add category, topics and tags (see taxonomy.py). World sources keep their own category."""
-    category, topics, tags = classify(item["title"], item.get("summary", ""))
+    category, topics, tags = classify(item["title"], item.get("summary", ""), world=source.get("kind") == "world")
     tags = list(dict.fromkeys([*source.get("tags", []), *tags]))
     if source.get("category"):
         category, topics = source["category"], [source["category"]]

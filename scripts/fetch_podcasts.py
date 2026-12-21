@@ -90,7 +90,21 @@ def plain(text):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text or ""))).strip()
 
 
-def feed_episodes(feed_url):
+WORLD_CATS = ("geopolitics", "development")
+
+
+def topics_for(title, notes, show):
+    """Topics for an episode. World shows keep their own category first and are read by title only;
+    energy shows are read from the title and the opening of the notes (ads tend to come later)."""
+    world = show.get("category") in WORLD_CATS
+    category, topics, tags = classify(title, (notes or "")[:600], world=world)
+    if world:
+        topics = [show["category"], *[t for t in topics if t != show["category"]]]
+        category = show["category"]
+    return category, topics, tags
+
+
+def feed_episodes(feed_url, show):
     """Every episode in a feed, newest first, each with its show notes and audio file."""
     root = ET.fromstring(get(feed_url))
     channel = root.find("channel")
@@ -114,7 +128,7 @@ def feed_episodes(feed_url):
         enc = it.find("enclosure")
         audio = (enc.get("url") or "").strip() if enc is not None else ""
         link = (it.findtext("link") or "").strip()
-        category, topics, tags = classify(title, notes[:1500])
+        category, topics, tags = topics_for(title, notes, show)
         episodes.append({
             "title": title, "date": d, "minutes": duration_minutes(it.findtext(f"{ITUNES}duration")),
             "url": link if link.startswith("https://") else "",
@@ -171,7 +185,7 @@ def main():
                 show["feed"] = find_feed(show) or ""
                 print(f"{show['name']}: feed {'found ' + show['feed'] if show['feed'] else 'NOT FOUND'}")
             if show["feed"]:
-                eps = feed_episodes(show["feed"])
+                eps = feed_episodes(show["feed"], show)
                 if eps:
                     fresh[show["spotifyId"]] = [archive_entry(show["spotifyId"], e) for e in eps]
                     ep, old = eps[0], show.get("latest", {})
@@ -193,6 +207,15 @@ def main():
     ids = {s["spotifyId"] for s in data["shows"]}
     old_eps = [r for r in archive.get("episodes", []) if r.get("s") in ids]  # drop shows no longer listed
     episodes = merge_archive(old_eps, fresh)
+    # Re-tag every archived episode, so changes to the taxonomy apply to old episodes too.
+    by_id = {s["spotifyId"]: s for s in data["shows"]}
+    for r in episodes:
+        _, topics, tags = topics_for(r["t"], r.get("x", ""), by_id[r["s"]])
+        r.pop("k", None); r.pop("g", None)
+        if topics:
+            r["k"] = topics
+        if tags:
+            r["g"] = tags
     if episodes != archive.get("episodes"):
         counts = {}
         for r in episodes:

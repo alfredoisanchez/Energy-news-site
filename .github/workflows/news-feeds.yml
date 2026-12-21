@@ -1,8 +1,11 @@
 name: Update news feeds
 
 on:
+  # GitHub delays or skips many scheduled runs, so there are two attempts an hour. For on-time
+  # updates, an outside scheduler can also start this workflow (see "Update timing" in README.md).
   schedule:
-    - cron: "17 * * * *"   # hourly (GitHub often delays or skips scheduled runs)
+    - cron: "17 * * * *"
+    - cron: "47 * * * *"
   workflow_dispatch:
 
 permissions:

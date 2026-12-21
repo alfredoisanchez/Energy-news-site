@@ -202,8 +202,10 @@
       "summary": "The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead anyway. About a quarter of the nation’s…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "general",
-      "topics": [],
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
       "tags": []
     },
     {
@@ -285,8 +287,10 @@
       "summary": "One of the first things Sungrow guests saw at the manufacturer’s November summit in Hefei, China, was a 400 kW diesel genset. This was not a mistake, but the big reveal would come later. More than 1,200 guests from 80 countries made the…",
       "source": "pv magazine",
       "kind": "news",
-      "category": "general",
-      "topics": [],
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
       "tags": []
     },
     {
@@ -402,8 +406,7 @@
       "kind": "news",
       "category": "renewables",
       "topics": [
-        "renewables",
-        "policy"
+        "renewables"
       ],
       "tags": []
     },
@@ -457,9 +460,8 @@
       "summary": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the…",
       "source": "pv magazine",
       "kind": "news",
-      "category": "storage",
+      "category": "markets",
       "topics": [
-        "storage",
         "markets"
       ],
       "tags": []
@@ -475,6 +477,7 @@
       "category": "policy",
       "topics": [
         "policy",
+        "markets",
         "transmission"
       ],
       "tags": []
@@ -515,10 +518,8 @@
       "summary": "We went to the home of AI to see physical AI take on fire, trash, weeds, and bees",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "datacenters",
-      "topics": [
-        "datacenters"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {
@@ -802,9 +803,8 @@
       "summary": "The Egyptian Megaproject was and remains one of Omterra’s biggest power generation orders in history since it was developed in the mid to late 2010s. It also was constructed and commissioned in an almost unprecedented timeframe, reflecting…",
       "source": "POWER Magazine",
       "kind": "news",
-      "category": "renewables",
+      "category": "fossil",
       "topics": [
-        "renewables",
         "fossil"
       ],
       "tags": []
@@ -817,10 +817,10 @@
       "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to President Donald Trump's desk also includes an important…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "policy",
+      "category": "renewables",
       "topics": [
-        "policy",
-        "renewables"
+        "renewables",
+        "policy"
       ],
       "tags": []
     },
@@ -874,10 +874,8 @@
       "summary": "Follows from Bitcoin mining heater announced last year",
       "source": "Data Center Dynamics",
       "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {
@@ -890,8 +888,7 @@
       "kind": "news",
       "category": "renewables",
       "topics": [
-        "renewables",
-        "policy"
+        "renewables"
       ],
       "tags": []
     },
@@ -1133,8 +1130,7 @@
       "category": "datacenters",
       "topics": [
         "datacenters",
-        "policy",
-        "fossil"
+        "policy"
       ],
       "tags": []
     },
@@ -1218,10 +1214,8 @@
       "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "fossil",
-      "topics": [
-        "fossil"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {
@@ -1320,9 +1314,7 @@
       "topics": [
         "development"
       ],
-      "tags": [
-        "Latin America"
-      ]
+      "tags": []
     },
     {
       "title": "All Ukraine Wants for Christmas Is Weapons",
@@ -1460,10 +1452,10 @@
       "summary": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage",
+      "category": "renewables",
       "topics": [
-        "storage",
-        "renewables"
+        "renewables",
+        "storage"
       ],
       "tags": []
     },
@@ -1475,10 +1467,10 @@
       "summary": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage",
+      "category": "renewables",
       "topics": [
-        "storage",
-        "renewables"
+        "renewables",
+        "storage"
       ],
       "tags": []
     },
@@ -1504,10 +1496,10 @@
       "summary": "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials. Ostensibly, these tariffs represent a trade-off…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "policy",
+      "category": "renewables",
       "topics": [
-        "policy",
-        "renewables"
+        "renewables",
+        "policy"
       ],
       "tags": []
     },
@@ -1633,9 +1625,7 @@
       "category": "nuclear",
       "topics": [
         "nuclear",
-        "policy",
-        "datacenters",
-        "fossil"
+        "policy"
       ],
       "tags": []
     },
@@ -1710,7 +1700,6 @@
       "category": "renewables",
       "topics": [
         "renewables",
-        "storage",
         "policy"
       ],
       "tags": []
@@ -1723,10 +1712,8 @@
       "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "policy",
-      "topics": [
-        "policy"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {
@@ -1808,10 +1795,10 @@
       "summary": "The permitting reform law’s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "policy",
+      "category": "transmission",
       "topics": [
-        "policy",
-        "transmission"
+        "transmission",
+        "policy"
       ],
       "tags": []
     },
@@ -1851,10 +1838,10 @@
       "summary": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "policy",
+      "category": "fossil",
       "topics": [
-        "policy",
-        "fossil"
+        "fossil",
+        "policy"
       ],
       "tags": []
     },
@@ -1878,8 +1865,10 @@
       "summary": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "general",
-      "topics": [],
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
       "tags": []
     },
     {
@@ -1922,10 +1911,10 @@
       "summary": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
       "source": "Energy-Storage.news",
       "kind": "news",
-      "category": "storage",
+      "category": "renewables",
       "topics": [
-        "storage",
-        "renewables"
+        "renewables",
+        "storage"
       ],
       "tags": [
         "Latin America"
@@ -1970,8 +1959,7 @@
       "kind": "news",
       "category": "minerals",
       "topics": [
-        "minerals",
-        "policy"
+        "minerals"
       ],
       "tags": [
         "Latin America"
@@ -2293,10 +2281,10 @@
       "summary": "Fervo Energy has secured a $4.8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah. On Wednesday, Fervo said that the DOE’s Office of Energy Dominance Financing…",
       "source": "Canary Media",
       "kind": "analysis",
-      "category": "renewables",
+      "category": "policy",
       "topics": [
-        "renewables",
-        "policy"
+        "policy",
+        "renewables"
       ],
       "tags": []
     },
@@ -2308,8 +2296,11 @@
       "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring on-site generation or local grid upgrades, the company says.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "general",
-      "topics": [],
+      "category": "ev",
+      "topics": [
+        "ev",
+        "transmission"
+      ],
       "tags": []
     },
     {
@@ -2322,8 +2313,7 @@
       "kind": "analysis",
       "category": "markets",
       "topics": [
-        "markets",
-        "policy"
+        "markets"
       ],
       "tags": [
         "PJM"
@@ -2520,10 +2510,10 @@
       "summary": "After the hype and the backlash, a look at the numbers behind the AI buildout.",
       "source": "Latitude Media",
       "kind": "analysis",
-      "category": "datacenters",
+      "category": "renewables",
       "topics": [
-        "datacenters",
-        "renewables"
+        "renewables",
+        "datacenters"
       ],
       "tags": []
     },
@@ -2775,10 +2765,8 @@
       "summary": "Inside Google's 400MW bet on carbon capture",
       "source": "CTVC by Sightline Climate",
       "kind": "analysis",
-      "category": "fossil",
-      "topics": [
-        "fossil"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {
@@ -2859,10 +2847,10 @@
       "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. …",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "policy",
+      "category": "fossil",
       "topics": [
-        "policy",
-        "fossil"
+        "fossil",
+        "policy"
       ],
       "tags": [
         "Latin America"
@@ -3082,10 +3070,8 @@
       "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim…",
       "source": "Carbon Brief",
       "kind": "analysis",
-      "category": "policy",
-      "topics": [
-        "policy"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {
@@ -3221,10 +3207,8 @@
       "summary": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy…",
       "source": "EIA Today in Energy",
       "kind": "analysis",
-      "category": "transmission",
-      "topics": [
-        "transmission"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {

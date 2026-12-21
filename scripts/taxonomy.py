@@ -10,29 +10,41 @@ Keep the keys in step with CATEGORIES and TAGS in assets/js/data.js.
 """
 import re
 
-# Order matters only for ties: earlier topics win.
+# Order matters only for ties: earlier topics win. Patterns are deliberately specific: a word that is
+# common outside energy ("policy", "court", "AI", "gas" in "greenhouse gas") would tag the wrong stories.
 TOPICS = {
     # Grid operators (ERCOT, PJM, ...) are matched by TAGS below, in capitals only, and add "markets".
-    "markets": r"\bRTOs?\b|wholesale|capacity (market|auction|prices?)|power prices?|electricity prices?|"
-               r"energy prices?|ancillary|grid operators?|reliability|blackouts?|outages?|peak demand|"
-               r"load forecast|energy markets?|power markets?|electricity markets?|utility bills?|rates? case",
-    "storage": r"batter(y|ies)|energy storage|\bstorage\b|\bbess\b|long[- ]duration|\bldes\b|pumped hydro|"
+    "markets": r"\bRTOs?\b|\bISOs?\b|wholesale (power|electricity|market)|capacity (market|auction|prices?)|"
+               r"(power|electricity|energy) (prices?|markets?|bills?|rates?|costs?)|ancillary services|"
+               r"grid operators?|grid reliability|resource adequacy|blackouts?|power outages?|peak demand|"
+               r"load forecast|utility bills?|rate cases?|affordability",
+    "storage": r"batter(y|ies)|energy storage|\bbess\b|long[- ]duration storage|\bldes\b|pumped hydro|"
                r"virtual power plants?|\bvpps?\b",
-    "renewables": r"\bsolar\b|photovoltaic|\bpv\b|perovskite|\bwind\b|turbines?\b|offshore wind|geothermal|"
-                  r"hydropower|\bhydro\b|renewables?|clean energy|clean power",
-    "nuclear": r"nuclear|reactors?\b|\bsmrs?\b|uranium|fusion|fission",
-    "fossil": r"\boil\b|natural gas|\bgas\b|\blng\b|crude|opec|petroleum|pipelines?|drilling|refiner|shale|"
-              r"brent|\bwti\b|\bcoal\b",
-    "datacenters": r"data ?cent(er|re)s?|hyperscalers?|\bai\b|artificial intelligence|load growth|"
-                   r"(electricity|power) demand|demand growth|large loads?",
-    "transmission": r"transmission|interconnection|power lines?|substations?|transformers?|\bhvdc\b|"
-                    r"reconductor|grid infrastructure|distribution (grid|system|network)",
-    "minerals": r"lithium|cobalt|nickel|graphite|copper|rare earths?|critical minerals?|supply chains?|"
-                r"mining|polysilicon|minerals?",
-    "ev": r"electric vehicles?|\bevs?\b|charging|chargers?|\btesla\b|e-bikes?|electric (cars?|trucks?|bus(es)?)",
-    "policy": r"\bferc\b|\bdoe\b|\bepa\b|congress|senate|regulat|policy|policies|legislat|\btariffs?\b|"
-              r"tax credits?|\bira\b|court|lawsuit|government|minister|\bbill\b|\blaw\b|cop\d+|permitting|"
-              r"executive order|white house",
+    "renewables": r"\bsolar\b|photovoltaic|\bpv\b|perovskite|\bwind (power|farms?|energy|turbines?|projects?)\b|"
+                  r"offshore wind|onshore wind|wind and solar|solar and wind|geothermal|hydropower|hydroelectric|"
+                  r"renewables?|clean (energy|power|electricity)",
+    "nuclear": r"\bnuclear\b|"  # on world sources classify() only counts power-sector wording
+               r"reactors?\b|\bsmrs?\b|small modular|uranium|fusion|fission|NuScale|Westinghouse|\bNRC\b",
+    "fossil": r"\boil\b|natural gas|(?<!greenhouse )(?<!greenhouse-)\bgas(-fired|-powered| (prices?|plants?|turbines?|"
+              r"production|exports?|supply|supplies|fields?|pipelines?|power|demand|generation))|diesel|"
+              r"gasoline|jet fuel|fuel (prices|exports|imports)|\blng\b|crude|\bopec|"
+              r"petroleum|(oil|gas) pipelines?|drilling|refiner(y|ies)|shale|brent|\bwti\b|\bcoal\b|"
+              r"fossil fuels?|upstream|offshore (oil|gas)",
+    "datacenters": r"data ?cent(er|re)s?|hyperscalers?|load growth|(electricity|power|energy) demand|demand growth|"
+                   r"large loads?|\bAI (data|power|demand|boom|load|energy|infrastructure)|"
+                   r"(power|energy)[- ]hungry",
+    "transmission": r"transmission (lines?|projects?|planning|grid|capacity|system|buildout|expansion)|"
+                    r"\btransmission\b(?= (and|&) )|interconnection (queues?|requests?|process)?|power lines?|"
+                    r"substations?|grid transformers?|\bhvdc\b|reconductor|grid infrastructure|"
+                    r"distribution (grid|system|network)|grid (upgrades?|expansion|modernization)",
+    "minerals": r"lithium|cobalt|nickel|graphite|\bcopper\b|rare earths?|critical minerals?|polysilicon|"
+                r"battery (materials|metals|minerals)|(lithium|copper|nickel|cobalt|uranium) min(e|es|ing)",
+    "ev": r"electric vehicles?|\bevs?\b|ev charging|charging (stations?|networks?|infrastructure|depots?)|robotaxis?|"
+          r"\bchargers?\b|\btesla\b|e-bikes?|electric (cars?|trucks?|bus(es)?|fleets?)",
+    "policy": r"\bferc\b|\bdoe\b|department of energy|\bepa\b|\bcongress|senate|regulat(ors?|ory|ion)|"
+              r"legislat|\btariffs?\b|tax credits?|\bira\b|inflation reduction act|permitting|"
+              r"executive order|white house|(energy|climate|clean energy|industrial) polic(y|ies)|"
+              r"public utilit(y|ies) commissions?|\bpucs?\b|state (legislature|lawmakers)|cop\d+",
 }
 TOPIC_RE = {k: re.compile(v, re.I) for k, v in TOPICS.items()}
 
@@ -52,11 +64,27 @@ TAGS = {
 TAG_RE = {k: re.compile(v) for k, v in TAGS.items()}
 
 
-def classify(title, summary=""):
-    """Return (category, topics, tags) for a headline and its summary."""
-    title, summary = title or "", summary or ""
-    scores = {k: 3 * len(r.findall(title)) + len(r.findall(summary)) for k, r in TOPIC_RE.items()}
-    topics = [k for k in sorted(scores, key=lambda k: -scores[k]) if scores[k] > 0]
+# A topic is added when it appears in the headline or the summary (podcasts: the opening of the show notes,
+# before sponsor reads). Raise MIN_SCORE to 2 to require a repeated mention in the summary.
+TITLE_WEIGHT, MIN_SCORE = 3, 1
+# On world sources "nuclear" usually means weapons; only clear power-sector wording counts there.
+WORLD_NUCLEAR = re.compile(r"nuclear (power|energy|plants?|reactors?|fuel|industry)|\bSMRs?\b|small modular|"
+                           r"uranium (supply|mining|enrichment for power)", re.I)
+
+
+def classify(title, summary="", world=False):
+    """Return (category, topics, tags) for a headline and its summary.
+
+    world=True is for geopolitics and development sources: only the headline is read, and nuclear needs
+    power-sector wording, so a story on Iran's nuclear programme is not tagged as nuclear energy.
+    """
+    title, summary = title or "", (summary or "")[:1500]
+    if world:
+        summary = ""
+    scores = {k: TITLE_WEIGHT * len(r.findall(title)) + len(r.findall(summary)) for k, r in TOPIC_RE.items()}
+    if world and not WORLD_NUCLEAR.search(title):
+        scores["nuclear"] = 0
+    topics = [k for k in sorted(scores, key=lambda k: -scores[k]) if scores[k] >= MIN_SCORE]
     text = f"{title} {summary}"
     tags = [k for k, r in TAG_RE.items() if r.search(text)]
     if tags and any(t != "Latin America" for t in tags) and "markets" not in topics:

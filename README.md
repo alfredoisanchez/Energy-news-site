@@ -34,7 +34,7 @@ and the About page shows which feeds are currently unavailable.
 To add or remove a publication, edit `SOURCES` in `scripts/fetch_feeds.py` (`kind` is `news` or `analysis`).
 
 **Podcasts** — the shows are listed in `assets/data/podcasts.json` (Spotify show id, name, publisher, topic,
-description). `scripts/fetch_podcasts.py`, part of the same 3-hourly workflow, finds each show's public RSS feed via
+description). `scripts/fetch_podcasts.py`, part of the same scheduled workflow, finds each show's public RSS feed via
 Apple's podcast directory (saved in `feed`; set it yourself to pin one) and updates `latest` with the newest
 episode's title, date and cover image. "Play" loads Spotify's player for the show, which starts on its newest
 episode. To add a show, add an entry with its `spotifyId` and leave `feed` empty.
@@ -68,6 +68,24 @@ network first. Bump `VERSION` in `sw.js` when changing which files it pre-caches
 Oil/Gas/Coal, Critical Minerals, EVs, Policy & Regulation), every topic it mentions, and market/region tags
 (ERCOT, PJM, MISO, CAISO, SPP, NYISO, ISO-NE, Latin America). Keep its keys in step with `CATEGORIES` and
 `TAGS` in `assets/js/data.js`. A source can add fixed tags (`"tags"`) or keep only matching stories (`"require"`).
+
+## Update timing
+
+GitHub runs scheduled workflows late or not at all when it is busy, so the two-per-hour schedule in
+`.github/workflows/news-feeds.yml` often turns into one update every few hours. For reliable updates,
+a free outside scheduler can start the workflow:
+
+1. GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token.
+   Repository access: only `Energy-news-site`. Permissions: **Actions: Read and write** (nothing else). Pick the
+   longest expiry you are comfortable with and copy the token.
+2. At [cron-job.org](https://cron-job.org) (free), create a cron job:
+   - URL: `https://api.github.com/repos/alfredoisanchez/Energy-news-site/actions/workflows/news-feeds.yml/dispatches`
+   - Schedule: every 30 minutes
+   - Advanced → Request method **POST**; headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`,
+     `Content-Type: application/json`; request body `{"ref":"claude/keen-gauss-k1q9lp"}`
+3. Save and use "Test run": cron-job.org should report HTTP 204, and a new run appears under the repository's Actions tab.
+
+If the token expires, the updates fall back to GitHub's own schedule; nothing breaks.
 
 ## Running locally
 
