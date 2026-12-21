@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:02:29+00:00",
+  "updatedAt": "2026-12-21T19:03:42+00:00",
   "shows": [
     {
       "spotifyId": "0GT5BuD33AiPnqOzQE7YAE",
@@ -16,13 +16,14 @@
         "notes": "The US LNG industry is booming, its export capacity growing fast to meet global demand for gas. And that is inevitably raising questions about the consequences for carbon emissions. Coastal Bend LNG is betting that with carbon capture at its plant, and certified low-emissions feed gas, it can supply low-carbon LNG at a price that will still be competitive in world markets. Host Ed Crooks is joined by Keith Shoemaker, Chief Commercial Officer at Coastal Bend LNG. Keith outlines the company’s plans for its proposed 19.2 million tons per year project near Corpus Christi, Texas. The plant would capture dioxide both from its gas processing and from the combustion emissions from its liquefaction and power generation. Keith says the design could reduce CO₂ emissions from liquefaction and eneration by 90–95%, capturing 3.1 million tons a year for each 9.6-million-tonne phase. He puts the project’s emissions intensity at about 9 grams of CO₂-equivalent per megajoule, against an industry benchmark of 18–20 grams. Carbon capture is expensive, but Keith says Coastal Bend’s economics can be made to work by Enbridge’s existing maritime facilities at the site. The Plant will also benefit from US 45Q tax credits, currently worth $85 per ton of stored CO₂ for 12 years. Keith argues that combination can keep the project competitive with other Gulf Coast LNG developments. For European sales, the other piece is methane. New European regulations on the methane emissions intensity of its gas imports have raised concerns among US suppliers. Keith says Coastal Bend can succeed in the European market using certified low-methane gas. He advocates for a book-and-claim system: rather than tracing specific molecules through the integrated gas network, the buyer would acquire the verified environmental attributes for an equivalent volume and retire them in a registry. The conversation also covers Keith’s proposal that European governments should create credits for avoided emissions. Verified emissions reductions from gas and LNG could be used to help offset fees charged under the European Carbon Border Adjustment Mechanism (CBAM) on products such as steel, cement, fertilizer and electricity. Coastal Bend has not yet signed contracts with LNG buyers. Keith says it is in advanced discussions with about half a dozen potential offtakers, and is targeting a final investment decision in early 2028, with operations expected around 2031. The project will whether buyers and policy can reward verified emissions cuts enough to make carbon capture a competitive design choice for LNG. Learn more about the organization behind Coastal Bend LNG, the principles guiding its work, its role in advancing the proposed development, and its commitment to responsible stewardship, regulatory coordination, and clear stakeholder communication. Find out more See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
         "image": "https://content.production.cdn.art19.com/images/eb/77/cd/8a/eb77cd8a-67ce-411b-bf0e-c526711bc1aa/3c13de2a603359e3c72edb66785394ca3cd8d31691034f741cce62e4014c8c528ce94e6791256bba4882574c2084270cc5b6d84e7d332025e5434515d4927872.jpeg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fa309acf7647e36db84d1053b",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fa309acf7647e36db84d1053b",
       "episodes": [
         {
           "title": "Can LNG have low emissions? Coastal Bend LNG’s bet on carbon capture",
           "date": "2026-12-15",
           "minutes": 36,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/9b042458-0d41-4a5f-9ec2-a3ad1c4f3ef7.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "The US LNG industry is booming, its export capacity growing fast to meet global demand for gas. And that is inevitably raising questions about the consequences for carbon emissions. Coastal Bend LNG is betting that with carbon capture at its plant, and certified low-emissions…",
           "category": "fossil",
           "topics": [
@@ -35,6 +36,7 @@
           "date": "2026-12-08",
           "minutes": 54,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/386e6a50-f416-4d5f-a12f-170a19f73de7.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "The AI revolution is changing the world of energy in many different ways. Chevron, one of the world’s largest oil and gas companies, has not generally been in the business of selling electricity to its customers. But with its planned 2.67GW gas-fired plant in west Texas…",
           "category": "datacenters",
           "topics": [
@@ -48,6 +50,7 @@
           "date": "2026-12-01",
           "minutes": 38,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/c8243ebe-ee54-4edb-8b53-e052a6c51c49.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "One of the critical inputs for solar power is land. And while the sun may be an effectively infinite resource, land is not. Sites with the best solar irradiance, electricity market conditions, policy and regulatory frameworks, potential for connection to the grid, ground…",
           "category": "renewables",
           "topics": [
@@ -62,10 +65,12 @@
           "date": "2026-11-24",
           "minutes": 38,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/715c0cf6-41f0-495f-929e-8b51f2602e86.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "Howard Wenger, president of Nextpower, first got interested in solar power during the energy crisis of the 1970s. In his 42-year career in the industry, he has seen an astonishing transformation, as solar has moved from a niche technology for highly specialized applications to a…",
           "category": "renewables",
           "topics": [
-            "renewables"
+            "renewables",
+            "datacenters"
           ],
           "tags": []
         },
@@ -74,6 +79,7 @@
           "date": "2026-11-19",
           "minutes": 39,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/777d0299-c1ce-46b0-a16b-729d0a4c282a.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "Conditions have been challenging for the US solar industry over the past couple of years, as Washington’s energy priorities have shifted dramatically. Yet the industry has remained resilient, thanks in part to rapid growth in demand for electricity to power data centres. The key…",
           "category": "renewables",
           "topics": [
@@ -88,6 +94,7 @@
           "date": "2026-11-12",
           "minutes": 68,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a68bef30-12f3-406a-a8ed-28c55ce44b75.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "The first ADIPEC special examined how conflict in the Middle East has put energy security under pressure, and how the industry is responding. This second episode looks at the role of innovation: can new technologies help energy systems withstand disruption? It is an increasingly…",
           "category": "general",
           "topics": [],
@@ -98,6 +105,7 @@
           "date": "2026-11-10",
           "minutes": 64,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f1a537cd-ef68-49eb-baf3-5147597c2af8.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "Amazon says it has deployed 60,000 electric vehicles worldwide against its commitment to reach 100,000 by 2030. But the next challenge is bigger than replacing delivery vans: can fleet electrification cut emissions while maintaining delivery speed, cost and reliability as it…",
           "category": "ev",
           "topics": [
@@ -110,6 +118,7 @@
           "date": "2026-11-05",
           "minutes": 46,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/622e4ee1-8c6c-4a74-a466-78282abdfe3b.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "The conflict in the Middle East has made energy security the dominant issue at this year’s ADIPEC, the huge global energy conference in Abu Dhabi. In this special episode, recorded live in front of an audience at the event, host Ed Crooks asks what resilience means for a range…",
           "category": "general",
           "topics": [],
@@ -120,6 +129,7 @@
           "date": "2026-11-02",
           "minutes": 34,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/7aff0ea3-033c-43f1-a300-53a2ae4cfd7e.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "As the ADIPEC 2026 conference gets under way, energy security and resilience are the central themes. Technological advances and international conflicts are creating new physical and cyber threats to energy supplies and infrastructure. The energy industry is being called on to…",
           "category": "general",
           "topics": [],
@@ -130,11 +140,13 @@
           "date": "2026-10-29",
           "minutes": 78,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/35145628-0407-48aa-bb53-ecad703c7385.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "America needs more electricity, but building new power lines takes time. Some transmission projects in the US have taken more than 20 years to complete. Many others have been blocked completely. With power demand rising rapidly, driven by AI data centres, electrification and…",
           "category": "datacenters",
           "topics": [
             "datacenters",
-            "transmission"
+            "transmission",
+            "markets"
           ],
           "tags": []
         }
@@ -155,13 +167,14 @@
         "notes": "This summer, headlines casting China as the \"new OPEC\" started popping up everywhere. The Economist wrote that \"China has wrested control of oil markets from OPEC.\" Behind these headlines was the surprising stability of oil prices in the wake of the Strait of Hormuz crisis, linked to deep cuts that China—the world's largest oil importer—had made to its crude oil purchases. But the headlines don't tell the full story according to a recent report, \" Why China Isn't the New OPEC ,\" published by the Oxford Institute for Energy Studies. So what really drove China's oil strategy this year? And what does it tell us about China's influence over global oil markets? How will Beijing likely manage its oil reserves in the months ahead? And what does that mean for global markets over the coming months and years? Today on the show, Bill Loveless speaks with Erica Downs and Michal Meidan, authors of the OIES report, about their research and what they think was missed about China's oil market. Erica is a senior research scholar at the Center on Global Energy Policy, where she focuses on Chinese energy markets and geopolitics. Michal Meidan leads China energy research at the Oxford Institute for Energy Studies. Credits: Hosted by Jason Bordoff, Bill Loveless, and Daniel Sternoff. Produced by Mary Catherine O'Connor, Dara Diamond, and Kyu Lee. Engineering by Gregory Vilfranc.",
         "image": "https://static.libsyn.com/p/assets/3/d/d/0/3dd0245c6a06d0c0a04421dee9605cbd/Final-Columbia-Energy-Exchange-Cover-Art-01.png"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fd49d0f90b31a78108ce9890f",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fd49d0f90b31a78108ce9890f",
       "episodes": [
         {
           "title": "Erica Downs and Michal Meidan on Why China Isn't the 'New OPEC'",
           "date": "2026-12-15",
           "minutes": 51,
           "url": "https://columbiaenergyexchange.libsyn.com/erica-downs-and-michal-meidan-on-why-china-isnt-the-new-opec",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.12.15_CEX_Downs-Meidan_MIX-2.mp3?dest-id=343325",
           "blurb": "This summer, headlines casting China as the \"new OPEC\" started popping up everywhere. The Economist wrote that \"China has wrested control of oil markets from OPEC.\" Behind these headlines was the surprising stability of oil prices in the wake of the Strait of Hormuz crisis…",
           "category": "fossil",
           "topics": [
@@ -174,11 +187,14 @@
           "date": "2026-12-08",
           "minutes": 69,
           "url": "https://columbiaenergyexchange.libsyn.com/baaja-is-now-law-robin-millican-and-daniel-palken-on-what-comes-next-for-permitting-reform",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.12.08_CEX_Palken-Millican_MIX_-16LKFS.mp3?dest-id=343325",
           "blurb": "Last week, the Bipartisan American Affordability and Jobs Act, or BAAJA, became law. It's the biggest change in decades to how the United States approves energy and infrastructure projects. It sets new deadlines for environmental reviews and limits on lawsuits. It gives the…",
           "category": "policy",
           "topics": [
             "policy",
-            "markets"
+            "markets",
+            "datacenters",
+            "transmission"
           ],
           "tags": []
         },
@@ -187,10 +203,12 @@
           "date": "2026-12-01",
           "minutes": 59,
           "url": "https://columbiaenergyexchange.libsyn.com/spencer-dale-and-rob-west-on-the-costs-of-energy-security",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.12.01_CEX_Dale-West_MIX_-16LKFS.mp3?dest-id=343325",
           "blurb": "From Russia to the Middle East, energy infrastructure has become a frontline target in major military conflicts. This year, those conflicts have caused the largest oil supply disruption in history. While prices have not surged as much as many feared, and crude flows have largely…",
           "category": "fossil",
           "topics": [
-            "fossil"
+            "fossil",
+            "datacenters"
           ],
           "tags": []
         },
@@ -199,10 +217,13 @@
           "date": "2026-11-24",
           "minutes": 60,
           "url": "https://columbiaenergyexchange.libsyn.com/tim-gould-on-the-ieas-world-energy-outlook-in-a-year-of-energy-shocks",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.11.24_CEX_Tim_Gould_MIX_-16LKFS.mp3?dest-id=343325",
           "blurb": "The global energy system is being reshaped by powerful forces all at once. The Iran war and the disruption of shipping through the Strait of Hormuz have caused the largest oil supply shock in history. War and geopolitical tensions more broadly are changing how countries think…",
-          "category": "fossil",
+          "category": "markets",
           "topics": [
-            "fossil"
+            "markets",
+            "fossil",
+            "datacenters"
           ],
           "tags": []
         },
@@ -211,6 +232,7 @@
           "date": "2026-11-17",
           "minutes": 60,
           "url": "https://columbiaenergyexchange.libsyn.com/ethan-zindler-and-lily-bermel-on-clean-energys-headwinds-and-tailwinds",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.11.17_CEX_Bermel-Zindler_MIX_-16LKFS_V2.mp3?dest-id=343325",
           "blurb": "Earlier this month, US voters handed Democrats control of both chambers of Congress and flipped several governorships across the country. The dramatic shift in power raises big questions about where US energy policy is headed. Following the passage of the One Big Beautiful Bill…",
           "category": "renewables",
           "topics": [
@@ -224,11 +246,13 @@
           "date": "2026-11-10",
           "minutes": 45,
           "url": "https://columbiaenergyexchange.libsyn.com/aliya-haq-and-rich-powell-on-energy-affordability-and-the-new-congress",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.11.10_CEX_Aliya_Haq-Rich_Powell_MIX_-16LKFS_V2.mp3?dest-id=343325",
           "blurb": "Affordability was one of the key issues that drove US voters to the polls last week, and the resulting message for the newly elected Congress is clear: driving down costs is job number one. As part of that, energy affordability has become the most politically consequential issue…",
           "category": "markets",
           "topics": [
             "markets",
-            "policy"
+            "policy",
+            "datacenters"
           ],
           "tags": []
         },
@@ -237,11 +261,12 @@
           "date": "2026-11-03",
           "minutes": 48,
           "url": "https://columbiaenergyexchange.libsyn.com/katie-dykes-shares-lessons-on-building-and-regulating-a-modern-grid",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.11.03_CEX_Katie_Dykes_MIX_-16LKFS.mp3?dest-id=343325",
           "blurb": "Energy costs are a big consideration for voters in much of the US today as they head to the polls. But the decisions that shape those costs will ultimately fall on state regulators and policymakers, and will vary across different regions. Today's episode turns to New England…",
-          "category": "markets",
+          "category": "policy",
           "topics": [
-            "markets",
-            "policy"
+            "policy",
+            "markets"
           ],
           "tags": []
         },
@@ -250,6 +275,7 @@
           "date": "2026-10-27",
           "minutes": 70,
           "url": "https://columbiaenergyexchange.libsyn.com/senate-permitting-reform-bill-if-it-passes-will-it-work",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.10.27_CEX_CGEP_Permitting_Paper_MIX_-16LKFS_256kbps.mp3?dest-id=343325",
           "blurb": "Every permitting bill promises the same thing: build faster. The harder question is what the trade-offs are, and who bears them. That question is at the heart of the Bipartisan American Affordability and Jobs Act (BAAJA), the US Senate permitting deal introduced in September by…",
           "category": "policy",
           "topics": [
@@ -263,11 +289,13 @@
           "date": "2026-10-20",
           "minutes": 51,
           "url": "https://columbiaenergyexchange.libsyn.com/does-julie-kozeracki-on-the-federal-role-in-us-nuclear-financing",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.10.20_CEX_Julie_Kozeracki_MIX_-16LKFS.mp3?dest-id=343325",
           "blurb": "The US may finally, after years of trying, be on the cusp of a nuclear renaissance. Commercial nuclear generation began in this country in 1958. Today, the US has 94 operating reactors, supplying roughly a fifth of the nation's electricity. But since 1996 only three new reactors…",
           "category": "nuclear",
           "topics": [
             "nuclear",
-            "policy"
+            "policy",
+            "datacenters"
           ],
           "tags": []
         },
@@ -276,6 +304,7 @@
           "date": "2026-10-13",
           "minutes": 65,
           "url": "https://columbiaenergyexchange.libsyn.com/daniel-palken-on-the-bipartisan-senate-bill-to-reform-energy-permitting",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.10.13_CEX_Daniel_Palken_MIX_-16LKFS.mp3?dest-id=343325",
           "blurb": "Permitting reform—to allow for faster approvals on new projects—is one thing that both climate advocates and energy developers have wanted for a long time. With demand for power climbing, the pressure to act is as strong as it has been in years. Now, a new effort is on the…",
           "category": "policy",
           "topics": [
@@ -300,13 +329,14 @@
         "notes": "You may never have heard of Envision, but the Chinese company is one of the world’s largest producers of wind turbines and builds a wide range of other electrotech. Its latest venture includes an off-grid industrial campus where data centers are powered entirely by clean energy. This week on Zero, Akshat Rathi talks to Envision Founder and CEO Zhang Lei about China’s environmental goals and why he thinks green tech companies are sitting on a mountain of gold. Listener Questions: As 2026 comes to an end, what are some of the questions on climate and energy that remain unanswered for you? It could be something as simple as “Should I get a heat pump?” Or something expansive like “How will the Iran War change the energy system?\" We're keen to hear from you. Please email your questions to zeropod@bloomberg.net . No question is too silly, no question is too small. Explore further: Envision to Complete Massive Inner Mongolia Data Center by 2028 - Bloomberg Envision Deploys First 800V System to Deliver Green Power for AI - Bloomberg Zero is a production of Bloomberg Green . This episode was produced by Oscar Boyd and Julia Press. Special thanks to Sommer Saadi and Alyssa McDonald. Thoughts or suggestions? Email us at zeropod@bloomberg.net. For more coverage of climate change and solutions, visit https://www.bloomberg.com/green . See omnystudio.com/listener for privacy information.",
         "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/a7faefb0-28ec-4b1d-85f3-af9d012ed5c9/image.jpg?t=1675362156&size=Large"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f6bec58495d75ca878579150d",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f6bec58495d75ca878579150d",
       "episodes": [
         {
           "title": "China’s Envision has a plan for green data centers",
           "date": "2026-12-17",
           "minutes": 44,
           "url": "https://omny.fm/shows/zero/china-s-envision-has-a-plan-for-green-data-centers",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/ab1d574f-64a3-4577-ae6e-b52200b861ba/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "You may never have heard of Envision, but the Chinese company is one of the world’s largest producers of wind turbines and builds a wide range of other electrotech. Its latest venture includes an off-grid industrial campus where data centers are powered entirely by clean energy…",
           "category": "datacenters",
           "topics": [
@@ -320,11 +350,12 @@
           "date": "2026-12-09",
           "minutes": 42,
           "url": "https://omny.fm/shows/zero/this-battery-tech-is-changing-the-game-for-electric-trucks",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/6c0f9b53-52ec-4f90-ac49-b519012d4f07/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "Heavy-duty trucks are going electric. China is currently responsible for 90% of electric truck sales globally, but with high diesel prices persisting, e-trucks are gaining popularity around the world. Today on Zero, Akshat Rathi speaks with Zhao Boliang of Qiji Energy, a…",
-          "category": "ev",
+          "category": "storage",
           "topics": [
-            "ev",
             "storage",
+            "ev",
             "fossil"
           ],
           "tags": []
@@ -334,6 +365,7 @@
           "date": "2026-12-03",
           "minutes": 41,
           "url": "https://omny.fm/shows/zero/where-to-look-for-the-next-battery-breakthrough",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/01dd4a93-60b8-4431-8dc6-b50e00bcee7e/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "Batteries are one of the most exciting, fast-scaling technologies the world has ever seen. So what’s next for this remarkable story? This week on Zero , Akshat Rathi is joined by James Frith, principal at Volta Energy Technologies and former head of energy storage at…",
           "category": "storage",
           "topics": [
@@ -346,10 +378,12 @@
           "date": "2026-11-26",
           "minutes": 39,
           "url": "https://omny.fm/shows/zero/why-the-global-solar-buildout-is-starting-to-slow-down",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/3751dea3-9410-4a13-a566-b50801269f5e/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "Amid the doom and gloom of climate news, solar is one of the great success stories. This year, however, the pace of deployment is predicted to drop slightly. So has solar lost its mojo, right when the world needs it most? This week on Zero, Akshat Rathi speaks with Jenny Chase…",
           "category": "renewables",
           "topics": [
-            "renewables"
+            "renewables",
+            "storage"
           ],
           "tags": []
         },
@@ -358,6 +392,7 @@
           "date": "2026-11-23",
           "minutes": 35,
           "url": "https://omny.fm/shows/zero/inside-the-collapse-of-the-cop31-climate-summit",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/bd4a7668-a85b-45e2-be11-b50b009a76a4/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "Over the weekend, negotiations at the COP31 climate summit in Antalya, Turkey broke down in spectacular fashion, with the world unable to come up with any consensus deal to accelerate progress on the energy transition. So what went wrong and was anything achieved at all? This…",
           "category": "policy",
           "topics": [
@@ -370,9 +405,12 @@
           "date": "2026-11-19",
           "minutes": 44,
           "url": "https://omny.fm/shows/zero/developing-countries-are-now-leading-global-electrification-efforts",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/abd02565-5b09-4430-9db6-b50500d441e0/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "Around 600 million people today still have no access to electricity. It's a shockingly high number and a shortfall that stops the provision of healthcare, schooling and basic services necessary for a functioning economy. Today on Zero , Akshat Rathi is joined by Damilola…",
-          "category": "general",
-          "topics": [],
+          "category": "renewables",
+          "topics": [
+            "renewables"
+          ],
           "tags": []
         },
         {
@@ -380,6 +418,7 @@
           "date": "2026-11-17",
           "minutes": 38,
           "url": "https://omny.fm/shows/zero/al-gore-fossil-fuels-are-losing-their-two-main-markets",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/9ac72fb4-9a3f-431d-9587-b50400b712ba/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "At COP31, the absence of an official US delegation — following the country’s withdrawal from the Paris Agreement — has been notable. This week on Zero , Akshat Rathi asks former US Vice President Al Gore what it would take to bring the world’s largest economy back into the…",
           "category": "fossil",
           "topics": [
@@ -393,6 +432,7 @@
           "date": "2026-11-12",
           "minutes": 42,
           "url": "https://omny.fm/shows/zero/why-electricity-is-the-answer-to-energy-security",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/949d472b-1ca4-4516-81b9-b4fb00e8db65/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "Electricity isn’t exactly new, but all of a sudden, electrotech seems to be winning over the masses. What can be done to help people electrify even faster? This week on Zero, Akshat Rathi is joined by Jan Rosenow, Professor of Energy and Climate Policy at Oxford University. Jan…",
           "category": "policy",
           "topics": [
@@ -405,6 +445,7 @@
           "date": "2026-11-10",
           "minutes": 31,
           "url": "https://omny.fm/shows/zero/how-two-historic-elections-will-reshape-climate-policy",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/6218ee39-7b3e-4447-b919-b4fd00ec24e8/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "The world has seen two historic elections in the past few weeks. First in Brazil, where President Luiz Inácio Lula da Silva came from behind to win a fourth term. Then in the US, where a “blue tsunami” led to the Democratic party winning both the House and Senate. So what does…",
           "category": "policy",
           "topics": [
@@ -419,6 +460,7 @@
           "date": "2026-11-05",
           "minutes": 46,
           "url": "https://omny.fm/shows/zero/how-australia-gives-its-citizens-free-electricity",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/2f089c60-067f-45b0-a0ab-b4f700b3c7cf/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
           "blurb": "The COP31 climate conference begins in Turkey next week. Can countries make headway in the current geopolitical landscape? This week on Zero, Akshat Rathi is joined by Chris Bowen, Australia's minister for climate change and energy and the president of negotiations at COP31, to…",
           "category": "policy",
           "topics": [
@@ -450,9 +492,12 @@
           "date": "2026-12-17",
           "minutes": 25,
           "url": "https://xenetwork.org/ets/episodes/episode-289-beyond-the-pilot/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-289-beyondthepilot-mini.mp3",
           "blurb": "Demand response, where homes and businesses shift or cut their electricity use when the grid needs it, can be an important tool for the energy transition. But the International Energy Agency sums up the worldwide picture in its Electricity 2026 report, showing around 100…",
-          "category": "general",
-          "topics": [],
+          "category": "markets",
+          "topics": [
+            "markets"
+          ],
           "tags": []
         },
         {
@@ -460,6 +505,7 @@
           "date": "2026-11-25",
           "minutes": 37,
           "url": "https://xenetwork.org/ets/episodes/episode-288-extending-the-grid/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-288-extendingthegrid-mini.mp3",
           "blurb": "For a century, the bulk power system has grown region by region, with much of it built to handle peaks in demand that happen for a subset of hours each year. The energy transition will certainly need a plan for new grid infrastructure, one that looks beyond its old boundaries…",
           "category": "transmission",
           "topics": [
@@ -472,6 +518,7 @@
           "date": "2026-11-12",
           "minutes": 31,
           "url": "https://xenetwork.org/ets/episodes/episode-287-clearing-the-connection-queue/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-287-clearingtheconnectionqueue-mini.mp3",
           "blurb": "Around the world, renewable energy and storage projects are waiting years in queues before they can come onto the grid. Even as the energy transition accelerated, many of these queues continued to run on the conventional first-come, first-served basis. So speculative proposals…",
           "category": "renewables",
           "topics": [
@@ -484,10 +531,12 @@
           "date": "2026-10-28",
           "minutes": 32,
           "url": "https://xenetwork.org/ets/episodes/episode-286-a-moving-target/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-286-amovingtarget-mini.mp3",
           "blurb": "Doubters of the transition have always been quick to share doom scenarios about grids losing stability once wind and solar supplied a large share of their power. In the Energy Transition Show’s early episodes , our host Chris noted how defenders of the status quo “have claimed…",
           "category": "renewables",
           "topics": [
-            "renewables"
+            "renewables",
+            "markets"
           ],
           "tags": []
         },
@@ -496,10 +545,12 @@
           "date": "2026-10-14",
           "minutes": 25,
           "url": "https://xenetwork.org/ets/episodes/episode-285-covering-demand-growth/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-285-coveringdemandgrowth-mini.mp3",
           "blurb": "Over the summer, the IEA projected that carbon emissions from the world’s power sector are on track for a new record in 2026. Electricity demand is expected to grow 20% faster than it did a year ago, and this year’s gas shock has pushed some countries to use more coal. But we’re…",
           "category": "datacenters",
           "topics": [
             "datacenters",
+            "renewables",
             "fossil"
           ],
           "tags": []
@@ -509,10 +560,13 @@
           "date": "2026-09-29",
           "minutes": 31,
           "url": "https://xenetwork.org/ets/episodes/episode-284-faster-than-forecast/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-284-fasterthanforecast-mini.mp3",
           "blurb": "When we first created the Energy Transition Show in 2015, solar generated about 250 terawatt hours worldwide. That was roughly as much electricity as California used the same year. A decade later, as the energy transition moved ahead, solar generates more than ten times as much…",
           "category": "renewables",
           "topics": [
-            "renewables"
+            "renewables",
+            "fossil",
+            "datacenters"
           ],
           "tags": []
         },
@@ -521,10 +575,12 @@
           "date": "2026-09-16",
           "minutes": 39,
           "url": "https://xenetwork.org/ets/episodes/episode-283-transportation-beyond-electrification/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-283-transportationbeyondelectrification-mini.mp3",
           "blurb": "Transportation continues to electrify, as a quarter of the world’s new car market in 2025 was electric, both battery and plug-in hybrids. And this area of the energy transition is already showing up in metrics that matter for the climate. Recent data shows that running a battery…",
           "category": "storage",
           "topics": [
-            "storage"
+            "storage",
+            "ev"
           ],
           "tags": []
         },
@@ -533,6 +589,7 @@
           "date": "2026-08-31",
           "minutes": 55,
           "url": "https://xenetwork.org/ets/episodes/episode-282-regulatory-moats-around-transmission/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-282-regulatorymoatsaroundtransmission-mini.mp3",
           "blurb": "The energy transition calls for more electrification. As transportation, heating, industry, and now power demand from data centers all crowd the interconnection queues, the US needs more transmission than it has built in generations. Even energy transition skeptics can agree on…",
           "category": "policy",
           "topics": [
@@ -547,6 +604,7 @@
           "date": "2026-08-10",
           "minutes": 53,
           "url": "https://xenetwork.org/ets/episodes/episode-281-revisiting-the-jet-stream/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-281-revisitingthejetstream-lagniappe.mp3",
           "blurb": "Millions of Americans are sweltering under heat domes this summer, with temperatures soaring to record highs when weather systems stall. The grid feels the strain of these events too. This extreme heat often creates a precarious situation that pushes electricity demand to levels…",
           "category": "datacenters",
           "topics": [
@@ -559,9 +617,13 @@
           "date": "2026-07-15",
           "minutes": 25,
           "url": "https://xenetwork.org/ets/episodes/episode-280-statistical-review-of-world-energy-2026/",
+          "audio": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-280-statisticalreviewofworldenergy2026-mini.mp3",
           "blurb": "The Statistical Review of World Energy 2026 is out, offering the first complete look at global energy data for 2025. The report’s 75th edition, now presented in partnership with the energy think tank Ember, reveals a year in which demand for every form of energy hit a new record…",
-          "category": "general",
-          "topics": [],
+          "category": "renewables",
+          "topics": [
+            "renewables",
+            "fossil"
+          ],
           "tags": []
         }
       ]
@@ -728,9 +790,13 @@
           "date": "2026-12-17",
           "minutes": 47,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI6691891295.mp3",
           "blurb": "Instead of reflecting on the past year in the energy sector, Catalyst wraps up 2026 with a look to the future. Shayle sits down with industry expert Jesse Jenkins, co-founder and CTO of Firma Power and founder of Princeton University's ZERO Lab , to dig into the biggest trends…",
-          "category": "general",
-          "topics": [],
+          "category": "storage",
+          "topics": [
+            "storage",
+            "datacenters"
+          ],
           "tags": []
         },
         {
@@ -738,10 +804,12 @@
           "date": "2026-12-15",
           "minutes": 24,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI8748800113.mp3",
           "blurb": "The energy storage market is surging around the world. In 2025, we could see 188 gigawatts of storage, a 45% increase over last year. But the battery cell is now a commodity. As projects get bigger and grid requirements get more demanding, the value comes from everything around…",
           "category": "storage",
           "topics": [
-            "storage"
+            "storage",
+            "renewables"
           ],
           "tags": []
         },
@@ -750,6 +818,7 @@
           "date": "2026-12-10",
           "minutes": 36,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI3028305374.mp3",
           "blurb": "Note: Shayle is off this week. In light of Quaise's recent PPA with Google , we are republishing our interview with CEO Carlos Araque. /// Despite its ability to deliver ample carbon-free energy, the potential of geothermal and EGS is limited by the number of drilling sites…",
           "category": "renewables",
           "topics": [
@@ -763,11 +832,14 @@
           "date": "2026-12-09",
           "minutes": 27,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI1411326054.mp3",
           "blurb": "We’ve entered into a new phase of the virtual power plant market. The underlying technology and algorithms for controlling them are mature, and more utilities are recognizing their role to manage rapid load growth. Now utilities are asking VPPs to execute more complicated jobs…",
           "category": "storage",
           "topics": [
             "storage",
-            "datacenters"
+            "renewables",
+            "datacenters",
+            "transmission"
           ],
           "tags": []
         },
@@ -776,10 +848,12 @@
           "date": "2026-12-03",
           "minutes": 37,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI4398868312.mp3",
           "blurb": "In recent years, hackers have brought down the electric grid in Ukraine and targeted wind and solar sites in Poland. But America’s grid has proven resilient to attack. So far… AI is changing the cybersecurity game though. The same technology that is making the grid more…",
           "category": "renewables",
           "topics": [
-            "renewables"
+            "renewables",
+            "policy"
           ],
           "tags": []
         },
@@ -788,9 +862,11 @@
           "date": "2026-11-24",
           "minutes": 36,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI9146801810.mp3",
           "blurb": "Note: In observation of Thanksgiving, this week we are re-publishing one of our favorite episodes of 2026. Look out for a new episode of Catalyst next week. /// While many energy insiders remain focused on the staggering demand coming from AI and data centers, a much larger and…",
-          "category": "datacenters",
+          "category": "renewables",
           "topics": [
+            "renewables",
             "datacenters"
           ],
           "tags": []
@@ -800,6 +876,7 @@
           "date": "2026-11-19",
           "minutes": 30,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI9875172009.mp3",
           "blurb": "Since industry record-keeping began in 1976, global solar capacity has grown every single year. That streak, however, could end in 2026. Every year since 2017, Jenny Chase, a solar and clean power analyst at BloombergNEF, has published an annual thread on social media outlining…",
           "category": "renewables",
           "topics": [
@@ -812,6 +889,7 @@
           "date": "2026-11-12",
           "minutes": 44,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI7280691896.mp3",
           "blurb": "As the nuclear renaissance comes into focus in the U.S., the sector’s true bottleneck might not be advanced reactors, but its lack of heavy-lifting project developers. These are the companies who secure and permit sites, navigate the interconnection queue, line up offtakers, and…",
           "category": "nuclear",
           "topics": [
@@ -825,10 +903,12 @@
           "date": "2026-11-05",
           "minutes": 36,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI1571481168.mp3",
           "blurb": "This fall, uranium prices set a record high — $96.50 per pound. But even though the radioactive metal is critical to the nuclear power buildout, rising prices haven’t triggered panic among uranium buyers. So how are buyers continuing to rely on the supply chain to keep…",
           "category": "nuclear",
           "topics": [
-            "nuclear"
+            "nuclear",
+            "minerals"
           ],
           "tags": []
         },
@@ -837,6 +917,7 @@
           "date": "2026-10-29",
           "minutes": 32,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI1205330727.mp3",
           "blurb": "Data center developers are facing unprecedented roadblocks to power new facilities. In addition to being hampered by an enormous interconnection queue backlog, the major gas turbine suppliers — GE Vernova, Mitsubishi, and Siemens — are completely sold out past 2030. As a result…",
           "category": "fossil",
           "topics": [
@@ -863,13 +944,14 @@
         "notes": "For the last few years, data centers have set the terms of development. Now everyone else is setting the terms for them. Utilities are writing a whole new class of tariffs. Washington passed a permitting law that makes data centers pay for grid upgrades. And voters across the country are rejecting development. This has enormous implications for how we build power: how much, how fast, what kind, and who pays for it. In this episode, Stephen sits down with Latitude Media senior reporter Maeve Allsup and Latitude Intelligence research director Nick Zenkin for a conversation on the new terms of power. This discussion was recorded live as part of the Latitude Dispatch series. We’ll dig into the gap between signed and reported data center load, how much of the supply gap clean energy can fill, why so few data centers want to be flexible, and how market reforms are shaping up around the country. Want to see what’s real in the data center pipeline? Explore Latitude Intelligence , our platform tracking data center load and tariff terms, utility by utility. And catch our next Latitude Dispatch live at latitudemedia.com/events . Open Circuit is brought to you by EnergyHub. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com . Open Circuit is brought to you by Giving Green. Giving Green researches the climate nonprofits best positioned for the next big climate win, and sends 100% of every dollar donated to the Giving Green Fund to them. Make your first gift before 2027, and it’s matched up to $500. Go to GivingGreen.earth/Circuit or select Open Circuit at checkout. Open Circuit is brought to you by Everyday Electric. Everyday Electric simplifies savings at home, helping support a more reliable, affordable grid. Operating the country’s largest residential VPP, it coordinates 6+ GW of capacity across connected products. Learn more at everydayelectric.com .",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/7ec68a0c-e24b-11ef-b277-7b3d3c3c73b9/image/796dd136afa5782eae8ad683dd946957.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f82393edffecf4fe4af073720",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f82393edffecf4fe4af073720",
       "episodes": [
         {
           "title": "The AI power outlook for 2027: What's real, what's not?",
           "date": "2026-12-15",
           "minutes": 64,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI3005288018.mp3",
           "blurb": "For the last few years, data centers have set the terms of development. Now everyone else is setting the terms for them. Utilities are writing a whole new class of tariffs. Washington passed a permitting law that makes data centers pay for grid upgrades. And voters across the…",
           "category": "datacenters",
           "topics": [
@@ -884,11 +966,13 @@
           "date": "2026-12-08",
           "minutes": 47,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI7643020039.mp3",
           "blurb": "Congress just passed the biggest overhaul for federal permitting in decades. It’s a big deal for clean energy, and it’s also the first real reading of the political temperature after the elections. Debate over the bill cracked open fault lines between environmental groups and…",
           "category": "policy",
           "topics": [
             "policy",
-            "renewables"
+            "renewables",
+            "datacenters"
           ],
           "tags": []
         },
@@ -897,6 +981,7 @@
           "date": "2026-12-01",
           "minutes": 54,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI6900144477.mp3",
           "blurb": "In the span of a week, Microsoft, Chase Bank, and the NSA’s classified network all went down. The leading theory is that patches rushed to fix software vulnerabilities were the culprit. Experts are now warning that these disruptions are the new normal. For seven months, warnings…",
           "category": "general",
           "topics": [],
@@ -907,10 +992,12 @@
           "date": "2026-11-24",
           "minutes": 41,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI9557253177.mp3",
           "blurb": "The grid is built to serve peaks on the hottest afternoon or coldest morning of the year. The rest of the time, much of that capacity is unused. So how do we use more of it to accommodate load growth? A growing coalition of experts argues that the US electric system has vast…",
           "category": "datacenters",
           "topics": [
-            "datacenters"
+            "datacenters",
+            "policy"
           ],
           "tags": []
         },
@@ -919,11 +1006,13 @@
           "date": "2026-11-20",
           "minutes": 23,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI9731691510.mp3",
           "blurb": "Data center developers face a difficult choice: wait years for a traditional grid connection, or build their own power systems and operate independently of the grid. But a third path is emerging. By bringing onsite generation, batteries, and sophisticated software controls, data…",
           "category": "datacenters",
           "topics": [
             "datacenters",
-            "storage"
+            "storage",
+            "markets"
           ],
           "tags": []
         },
@@ -932,10 +1021,12 @@
           "date": "2026-11-17",
           "minutes": 55,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI7341659137.mp3",
           "blurb": "We’ve been sold a very specific story about AI data centers: bigger is always better. But is that true? There’s no question that we need a lot more computation to push the limits of large language models. But there’s a new debate emerging around how it should get built. Over the…",
           "category": "datacenters",
           "topics": [
-            "datacenters"
+            "datacenters",
+            "transmission"
           ],
           "tags": []
         },
@@ -944,10 +1035,12 @@
           "date": "2026-11-10",
           "minutes": 69,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI3419778298.mp3",
           "blurb": "Energy is at the center of one of the biggest political swings in a generation. Two years ago, Trump rode into Washington with a powerful MAGA coalition. He promised, among many things, to dismantle woke energy and cut utility bills in half. But the midterm elections cracked…",
           "category": "markets",
           "topics": [
-            "markets"
+            "markets",
+            "policy"
           ],
           "tags": []
         },
@@ -956,9 +1049,12 @@
           "date": "2026-11-02",
           "minutes": 51,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI2453499028.mp3",
           "blurb": "The prepping vibes online are very high right now. Spend any time on X, and you’ll get inundated with warnings about AI hacking, possible grid collapse, and stockpile checklists. There’s a reason people are anxious. Security experts are sounding the alarm about AI agent swarms…",
-          "category": "general",
-          "topics": [],
+          "category": "markets",
+          "topics": [
+            "markets"
+          ],
           "tags": []
         },
         {
@@ -966,10 +1062,12 @@
           "date": "2026-10-27",
           "minutes": 60,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI2789847142.mp3",
           "blurb": "This was supposed to be the year when clean energy rode the AI wave onto Wall Street. Instead, the pipeline for energy IPOs is dwindling. What happened? A combination of high interest rates, uncertain AI revenue growth, investor concerns over capital expenditures, and local…",
           "category": "renewables",
           "topics": [
-            "renewables"
+            "renewables",
+            "nuclear"
           ],
           "tags": []
         },
@@ -978,9 +1076,11 @@
           "date": "2026-10-20",
           "minutes": 58,
           "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI9340386859.mp3",
           "blurb": "The last few months have brought more momentum for grid flexibility than the last decade. All across the country, load growth is pushing policymakers to leverage DERs and other flexibility tech to get more out of the grid we’ve already built. But can utilities count on it? This…",
-          "category": "datacenters",
+          "category": "storage",
           "topics": [
+            "storage",
             "datacenters"
           ],
           "tags": []
@@ -1002,13 +1102,14 @@
         "notes": "New host Caitlin Connelly looks back at conversations from across 2026 to examine how the power and energy sector is responding to fast-growing demand. From data center interconnection queues to the technologies that could bring new capacity online, the episode revisits the year’s big questions: which projects are real, how quickly can new power be delivered, and what can the grid do with the infrastructure it already has? Tom Falcone, CEO of the Large Public Power Council, explains how utilities are using financial commitments and milestones to test whether large-load requests are real. About two-thirds of requested demand can fall away once customers put money on the table. Caitlin points out Wood Mackenzie’s tracking shows a similar divide: just over 300 GW of large-load capacity is classed as high confidence, alongside another 689 GW of uncommitted pipeline. New cost-recovery rules are raising the bar for projects and changing who bears the risk if a customer walks away. The episode then looks at what can come online faster. Tim Montague, clean-power consultant and host of the Clean Power Hour, makes the case for distributed solar and storage to help customers manage energy costs and provide capacity near load. But smaller projects cannot replace the need for large, firm supply. Jennifer Shafer of Colorado School of Mines and Anna Littlefield of the Payne Institute for Public Policy discuss the progress to watch in nuclear and geothermal, from permits and contracts to plants that actually operate, alongside near-term options such as existing nuclear plants and oil-and-gas drilling expertise. Finally, the conversation turns to advanced conductors and reconductoring. JD Sitton and Theodore Paradise of CTC Global explain how upgrading existing transmission routes could increase capacity, ease congestion, and expand where new loads can connect without waiting for entirely new lines. Taken together, these conversations show why the response to rising demand will depend on separating credible projects from speculative ones, building a mix of new supply, and making better use of the grid already in place. See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
         "image": "https://content.production.cdn.art19.com/images/b6/56/1c/53/b6561c53-206c-4247-a10b-24ba827509b0/c2860f4a864766abfde003250fb48d283b0bd02e55fd77f8d26e983ada7d82f5ccf8d280d42ff7eadf18b30e0ac0b9005c949c6efcc5f5c4f73f1d69c44a3e15.jpeg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fa028ee82fcccb4d5577a5cd4",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fa028ee82fcccb4d5577a5cd4",
       "episodes": [
         {
           "title": "The grid’s 2026 reality check",
           "date": "2026-12-15",
           "minutes": 21,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/3d8770ea-f742-41fb-9934-a382962e2a81.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "New host Caitlin Connelly looks back at conversations from across 2026 to examine how the power and energy sector is responding to fast-growing demand. From data center interconnection queues to the technologies that could bring new capacity online, the episode revisits the…",
           "category": "datacenters",
           "topics": [
@@ -1022,11 +1123,12 @@
           "date": "2026-12-08",
           "minutes": 43,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/556d3a81-13c0-4c0a-a9c7-763999ac1098.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "Ocean thermal energy conversion (OTEC) has a compelling proposition: renewable electricity that can run around the clock, without batteries, by using the temperature difference between warm surface water and cold deep water. Yet despite more than a century of research, no…",
-          "category": "storage",
+          "category": "renewables",
           "topics": [
-            "storage",
-            "renewables"
+            "renewables",
+            "storage"
           ],
           "tags": []
         },
@@ -1035,6 +1137,7 @@
           "date": "2026-12-01",
           "minutes": 40,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/92f0d579-9e70-451c-b656-81540e0122a3.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "Every conversation at RE+ in Las Vegas this year bent towards the same question. AI data centers and the surge in US power demand are arriving faster than grids, generation and transmission can be built. So how do you get new capacity online quickly, affordably, and in a policy…",
           "category": "datacenters",
           "topics": [
@@ -1047,6 +1150,7 @@
           "date": "2026-11-17",
           "minutes": 59,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/963d96e9-ce8d-4d4c-a6ae-35d3569ba730.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "Rising electricity demand, especially from AI and data centers, has brought nuclear and geothermal back into focus as sources of clean, firm power. But demand, corporate partnerships and policy support are not the same as projects delivering affordable electricity on time. The…",
           "category": "renewables",
           "topics": [
@@ -1061,10 +1165,12 @@
           "date": "2026-11-03",
           "minutes": 45,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/c84d6dbb-042d-410f-9e22-d403c9dea345.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "Millions of enrolled devices, 60 utilities, and the participation rate gap that's been embarrassing the US market for a decade. US residential virtual power plants have been a promising idea that's consistently underdelivered — participation rates below 5%, fragmented apps…",
           "category": "storage",
           "topics": [
-            "storage"
+            "storage",
+            "ev"
           ],
           "tags": []
         },
@@ -1073,6 +1179,7 @@
           "date": "2026-10-20",
           "minutes": 44,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/cdea4f3e-2e30-4792-b2d5-b94d0a46b3d7.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "We're looking back at some of our most popular episodes of the year. Here is one from January this year. US data centre announcements are averaging 435MW a month, and there’s around 175GW of large-load capacity already committed or under construction. AI hyperscalers are looking…",
           "category": "datacenters",
           "topics": [
@@ -1085,10 +1192,12 @@
           "date": "2026-10-06",
           "minutes": 44,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/c4db2d28-c9ca-450b-b983-18d703883e2c.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "After more than a decade of flat demand, the US power sector is now facing explosive growth, arriving faster than grids, generation, and transmission can be built. In this episode, Interim host of Interchange Recharged Bridget van Dorsten is joined by Chris Seiple, Vice Chairman…",
           "category": "datacenters",
           "topics": [
-            "datacenters"
+            "datacenters",
+            "renewables"
           ],
           "tags": []
         },
@@ -1097,6 +1206,7 @@
           "date": "2026-09-22",
           "minutes": 43,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/8970880e-03a8-41d8-bb3a-3337e09a2492.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "Colombia’s power system was built around a powerful advantage: abundant hydropower backed by domestic gas, delivering electricity that was relatively cheap, relatively clean, and largely local. But that model is coming under pressure from two directions at once. Climate…",
           "category": "renewables",
           "topics": [
@@ -1111,6 +1221,7 @@
           "date": "2026-09-15",
           "minutes": 47,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/01d54525-b59a-4009-9b4f-ef940d3091b2.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "The pressure on the power system is no longer theoretical. AI, data centers, electrification, and new industrial load are arriving faster than utilities can build generation and transmission through conventional timelines. One of the least glamorous but potentially most…",
           "category": "datacenters",
           "topics": [
@@ -1123,12 +1234,14 @@
           "date": "2026-09-08",
           "minutes": 49,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/76e7a3f4-c2ef-457b-8e90-ad13b33e04e1.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
           "blurb": "After a decade of flat demand, power markets are being forced to absorb a very different problem: rapid load growth arriving faster than transmission, large-scale generation, and utility interconnection processes can respond. The focus shifts from utility-scale procurement to…",
-          "category": "datacenters",
+          "category": "renewables",
           "topics": [
-            "datacenters",
             "renewables",
+            "datacenters",
             "markets",
+            "storage",
             "transmission"
           ],
           "tags": []
@@ -1150,13 +1263,14 @@
         "notes": "2026 has been a year of extraordinary progress for the energy transition. In this final episode of the year, Laurent and Gerard look back at the developments reshaping the industry, from record-breaking battery deployment and gigawatt-scale renewable projects to the electrification of transport, heating and industry. The big takeaway? Clean energy is no longer an alternative to the traditional energy system. It is becoming the infrastructure on which the global economy increasingly depends. Battery storage emerged as one of the year's biggest success stories, with global installations reaching 230 GWh in the first ten months of 2026, up 42% year-on-year. Falling costs, expanding manufacturing and new chemistries are transforming batteries into essential energy infrastructure. We explore multi-day and thermal storage, growing integration with data centres and households, and emerging market dynamics as manufacturing capacity begins to outpace installations. Renewable projects are also reaching unprecedented scale, driving a parallel revolution in electricity grids. From China's mega solar parks to major developments across India, Africa and North America, clean power generation continues to expand. Yet generation is only part of the story: transmission, flexibility, storage and new technologies are becoming critical to connecting renewable resources with demand. Renewables have now overtaken coal as the world's largest source of electricity generation, marking a major milestone. Another defining story of 2026 is the convergence of artificial intelligence and energy infrastructure. AI is driving enormous investment in data centres , dedicated power generation, storage and transmission. Technology companies, infrastructure investors and utilities are increasingly joining forces, with hundreds of billions flowing into the ecosystem. We examine how this new electricity demand is reshaping investment priorities and creating opportunities across the energy value chain. Finally, we explore accelerating electrification across transport, heating and industry . Global EV sales are approaching 23 million in 2026, electric trucks are gaining market share, charging infrastructure is expanding and heat pumps are making rapid progress. From battery supply-chain investments in Europe and the US to off-grid solar reaching millions of African households, electrification is spreading across markets and sectors. These developments made 2026 a remarkable year for energy and offer important clues about what comes next. Join us on 4 January 2027 alongside Michael Barnard for our predictions for 2027.",
         "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fa1c63cafe4125f965be053136455eca.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fb0d067b94164ba6fdb871390",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fb0d067b94164ba6fdb871390",
       "episodes": [
         {
           "title": "260. What Went RIGHT in 2026",
           "date": "2026-12-21",
           "minutes": 25,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77111780/260_2026_right.mp3",
           "blurb": "2026 has been a year of extraordinary progress for the energy transition. In this final episode of the year, Laurent and Gerard look back at the developments reshaping the industry, from record-breaking battery deployment and gigawatt-scale renewable projects to the…",
           "category": "storage",
           "topics": [
@@ -1170,9 +1284,12 @@
           "date": "2026-12-14",
           "minutes": 28,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76961843/259_2026_wrong.mp3",
           "blurb": "As 2026 comes to an end, Laurent and Gerard do what every self-respecting energy analyst should do: look back at the year, take stock, and ask themselves just how many things could possibly have gone wrong in twelve months. Quite a lot, as it turns out. In this first of our…",
-          "category": "general",
-          "topics": [],
+          "category": "fossil",
+          "topics": [
+            "fossil"
+          ],
           "tags": []
         },
         {
@@ -1180,6 +1297,7 @@
           "date": "2026-12-07",
           "minutes": 27,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76320974/258_gerard_pexa.mp3",
           "blurb": "Gerard Reid recently published a Substack article that attracted considerable attention, entitled “The European Market Has Changed.” The article opens with a striking observation: Gerard was genuinely shocked to hear that Enerparc, one of Germany’s most respected solar…",
           "category": "renewables",
           "topics": [
@@ -1192,6 +1310,7 @@
           "date": "2026-11-30",
           "minutes": 37,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76320973/257_swaptopus.mp3",
           "blurb": "Electric trucks need affordable electricity, productive working hours and vehicles operators can finance. Could separating the battery from the truck help achieve all three? Recorded at Octopus Energy’s London headquarters, Michael Barnard speaks with Will Rowe, founder of…",
           "category": "storage",
           "topics": [
@@ -1205,6 +1324,7 @@
           "date": "2026-11-23",
           "minutes": 33,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76320972/256_nuveen.mp3",
           "blurb": "The renewable energy landscape has changed dramatically over the past decade. In the 2010s, investors benefited from cheap financing, generous government support and power grids able to absorb renewable intermittency. Today, the industry faces curtailment, negative power prices…",
           "category": "renewables",
           "topics": [
@@ -1218,6 +1338,7 @@
           "date": "2026-11-16",
           "minutes": 32,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76158133/255_digital_twin.mp3",
           "blurb": "Geographic Information System (GIS) are used by all Infrastructure managers to map where physical assets are. But they are mostly a glorified version of Google Maps. Here come digital twins, where new systems seemingly integrate and unifies fragmented software tools for GIS…",
           "category": "general",
           "topics": [],
@@ -1228,6 +1349,7 @@
           "date": "2026-11-09",
           "minutes": 27,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76153438/254_fidra.mp3",
           "blurb": "Battery Energy Storage Systems (BESS) were traditionally developed as portfolios of relatively small, MW-scale projects, reflecting the experience of renewable energy funds rooted in solar and wind. But a new generation of GW-scale projects is entering the market, led by…",
           "category": "storage",
           "topics": [
@@ -1241,6 +1363,7 @@
           "date": "2026-11-02",
           "minutes": 30,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75994007/carbon_tracker.mp3",
           "blurb": "For almost two decades, the environmental movement has repeatedly announced the demise of fossil fuels. The headlines have been dramatic, but the results have been less convincing. As COP31 is about to begin, the world remains remarkably indifferent — despite the climate crisis…",
           "category": "fossil",
           "topics": [
@@ -1254,10 +1377,13 @@
           "date": "2026-10-26",
           "minutes": 29,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75826601/252_lazard.mp3",
           "blurb": "Founded in 1848, Lazard is one of the world’s most prestigious investment banks. But in energy, its influence goes well beyond Wall Street. For twenty years, Lazard’s Levelized Cost of Energy (LCOE) report has shaped how investors think about the economics of solar, wind, gas…",
           "category": "renewables",
           "topics": [
-            "renewables"
+            "renewables",
+            "nuclear",
+            "fossil"
           ],
           "tags": []
         },
@@ -1266,10 +1392,13 @@
           "date": "2026-10-19",
           "minutes": 36,
           "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75643885/251_smr.mp3",
           "blurb": "Last year, the nuclear industry experienced something close to a gold rush. SMRs — Small Modular Reactors — became the hottest story in energy. Private capital poured in, valuations exploded, and the industry produced an impressive collection of truly bombastic promises. The…",
           "category": "nuclear",
           "topics": [
-            "nuclear"
+            "nuclear",
+            "markets",
+            "renewables"
           ],
           "tags": []
         }
@@ -1297,6 +1426,7 @@
           "date": "2026-12-09",
           "minutes": 52,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG8897230896.mp3",
           "blurb": "Climate investors often fund either new technologies that may take years to reach the market or large projects such as solar and wind farms. Daniel Prawda explains a different approach: investing in smaller, already profitable businesses whose products and services help other…",
           "category": "renewables",
           "topics": [
@@ -1309,6 +1439,7 @@
           "date": "2026-11-24",
           "minutes": 46,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG1110219849.mp3",
           "blurb": "Raising venture capital is often presented as a series of milestones: find investors, close a seed round, raise a Series A, and keep scaling. But what happens when a company does all those things successfully—and yet the market was built for changes? Chris Tolles, co-founder &…",
           "category": "general",
           "topics": [],
@@ -1319,9 +1450,12 @@
           "date": "2026-11-11",
           "minutes": 42,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG9520403859.mp3",
           "blurb": "Many of the technologies needed to address climate change are not easy to fund with the traditional venture capital model that is developed around software. They can require significant upfront investment, take years to reach commercial scale, and operate in sectors where…",
-          "category": "general",
-          "topics": [],
+          "category": "policy",
+          "topics": [
+            "policy"
+          ],
           "tags": []
         },
         {
@@ -1329,6 +1463,7 @@
           "date": "2026-10-28",
           "minutes": 53,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG1559816765.mp3",
           "blurb": "Are companies following through on their climate commitments—and how can we tell? In this bonus episode of Climate Rising, we feature a conversation originally published by CleanLaw, a podcast from Harvard Law School's Environmental and Energy Law Program. Harvard Law School…",
           "category": "general",
           "topics": [],
@@ -1339,6 +1474,7 @@
           "date": "2026-10-14",
           "minutes": 53,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG2127518116.mp3",
           "blurb": "Large corporations play a critical role in addressing climate change—but transforming complex global supply chains is no small task. This episode, originally from the Invested in Climate podcast hosted by Jason Rissman, features a conversation with Katie Anderson of the…",
           "category": "general",
           "topics": [],
@@ -1349,11 +1485,14 @@
           "date": "2026-09-30",
           "minutes": 69,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG1773367591.mp3",
           "blurb": "Permitting reform has become one of the most consequential—and controversial—topics in U.S. climate and energy policy. As electricity demand rises due to AI, data centers, electrification, and economic growth, many argue that the country’s permitting, transmission, and…",
           "category": "policy",
           "topics": [
             "policy",
-            "datacenters"
+            "datacenters",
+            "renewables",
+            "transmission"
           ],
           "tags": []
         },
@@ -1362,6 +1501,7 @@
           "date": "2026-09-16",
           "minutes": 40,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG9928925533.mp3",
           "blurb": "How can companies make sustainability information useful to consumers at the moment they make a purchase? Justine Mahler and Cameron Westfall of Amazon join Climate Rising to discuss Climate Pledge Friendly, Amazon’s sustainable shopping program. They explain how Amazon uses…",
           "category": "general",
           "topics": [],
@@ -1372,6 +1512,7 @@
           "date": "2026-09-02",
           "minutes": 24,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG4690744376.mp3",
           "blurb": "Climate action requires more than technology, policy, and capital. It also requires communication. In this special curated episode of Climate Rising, we revisit three past conversations to explore how companies communicate about climate change to different audiences. The episode…",
           "category": "general",
           "topics": [],
@@ -1382,6 +1523,7 @@
           "date": "2026-08-19",
           "minutes": 30,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG5030172864.mp3",
           "blurb": "Carbon labeling has become one of the most visible ways climate actions enter everyday consumer decisions. In this episode of Climate Rising, Julia Nicoara, Marketing and Communications Director at the Carbon Trust, explains how carbon labeling systems, certification standards…",
           "category": "general",
           "topics": [],
@@ -1392,6 +1534,7 @@
           "date": "2026-08-05",
           "minutes": 46,
           "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG2385542581.mp3",
           "blurb": "Addressing climate change isn’t just a technology or policy challenge - it’s a communication challenge. John Marshall, founder of Potential Energy Coalition, joins Climate Rising to discuss how marketing techniques can accelerate climate action. Drawing on decades of experience…",
           "category": "general",
           "topics": [],
@@ -1421,6 +1564,7 @@
           "date": "2026-12-09",
           "minutes": 27,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-dec-9-2026-ep-414/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw414.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027 https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html Europe Is Burning Through Its Gas…",
           "category": "fossil",
           "topics": [
@@ -1433,6 +1577,7 @@
           "date": "2026-10-28",
           "minutes": 42,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-oct-28-2026-ep-413/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw413.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology News Stories Russia to Send First Diesel Tanker to U.S. on Thursday https://oilprice.com/Latest-Energy-News/World-News/Russia-to-Send-First-Diesel-Tanker-to-US-on-Thursday.html S&P Global Warns Hormuz…",
           "category": "fossil",
           "topics": [
@@ -1445,6 +1590,7 @@
           "date": "2026-10-09",
           "minutes": 32,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-oct-9-2026-ep-412/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw412.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology Global Warming To Exceed 2 Degrees Celsius Limit By 2050: Exxon https://oilprice.com/Latest-Energy-News/World-News/Global-Warming-To-Exceed-2-Degrees-Celsius-Limit-By-2050-Exxon.html ExxonMobil Global…",
           "category": "fossil",
           "topics": [
@@ -1457,6 +1603,7 @@
           "date": "2026-09-23",
           "minutes": 32,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-sep-23-2026-ep-411/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw411.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology Equinor Targets 15 Million Tons of LNG as Qatar Exports Stay Blocked https://oilprice.com/Latest-Energy-News/World-News/Equinor-Targets-15-Million-Tons-of-LNG-as-Qatar-Exports-Stay-Blocked.html Japanese…",
           "category": "fossil",
           "topics": [
@@ -1469,6 +1616,7 @@
           "date": "2026-09-03",
           "minutes": 4,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-sep-3-2026-ep-410/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw410.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology On behalf of the LaCour family, it with deep sadness and a heavy heart that we announce the passing of Mark’s bother, Michael James LaCour. Michael’s obituary can be viewed here…",
           "category": "fossil",
           "topics": [
@@ -1481,6 +1629,7 @@
           "date": "2026-08-22",
           "minutes": 32,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-aug-22-2026-ep-409/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw409.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology Gulf-to-China Supertanker Rates Hit $510,000 a Day https://oilprice.com/Latest-Energy-News/World-News/Gulf-to-China-Supertanker-Rates-Hit-510000-a-Day.html Tankers U-Turn at Hormuz as Iran Tightens Its Grip…",
           "category": "fossil",
           "topics": [
@@ -1493,6 +1642,7 @@
           "date": "2026-08-14",
           "minutes": 28,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-aug-14-2026-ep-408/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw408.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology U.S. Gulf lease sale draws $82.7 million in high bids from 16 companies https://www.worldoil.com/news/2026/8/12/u-s-gulf-lease-sale-draws-82-7-million-in-high-bids-from-16-companies/ Crude Steady as Iran…",
           "category": "fossil",
           "topics": [
@@ -1505,6 +1655,7 @@
           "date": "2026-07-31",
           "minutes": 28,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-july-31-2026-ep-407/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw407.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology See a photo of Mark wearing the NavVis VLX LiDAR Scanner ! Oil prices slide as U.S. and Iran pause strikes to give ‘space’ for diplomacy…",
           "category": "fossil",
           "topics": [
@@ -1517,6 +1668,7 @@
           "date": "2026-07-11",
           "minutes": 31,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-july-11-2026-ep-406/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw406.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology Drone Strike Shuts Russia’s Largest Refinery as Fuel Shortages Worsen https://oilprice.com/Latest-Energy-News/World-News/Drone-Strike-Shuts-Russias-Largest-Refinery-as-Fuel-Shortages-Worsen.html US Cancels…",
           "category": "fossil",
           "topics": [
@@ -1529,10 +1681,12 @@
           "date": "2026-07-01",
           "minutes": 33,
           "url": "https://feeds.oggn.com/oil-and-gas-this-week-july-1-2026-ep-405/",
+          "audio": "https://media.blubrry.com/oil_and_gas_this_week/ins.blubrry.com/oil_and_gas_this_week/ogtw405.mp3",
           "blurb": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology Exxon Mobil (XOM) Is Moving Its Legal Home To Texas In 2026 https://finance.yahoo.com/energy/articles/exxon-mobil-xom-moving-legal-161236474.html Oil prices ease after spiking over halt to Strait of Hormuz…",
           "category": "fossil",
           "topics": [
-            "fossil"
+            "fossil",
+            "markets"
           ],
           "tags": []
         }
@@ -1546,20 +1700,34 @@
       "description": "Long conversations with leading thinkers and policymakers on international affairs.",
       "feed": "https://feed.podbean.com/foreignaffairsmagazine/feed.xml",
       "latest": {
-        "title": "Israel After Netanyahu: A Conversation With Shira Efron and Andrew Miller",
-        "date": "2026-12-17",
-        "minutes": 70,
-        "url": "https://foreignaffairsmagazine.podbean.com/e/israel-after-netanyahu-a-conversation-with-shira-efron-and-andrew-miller/",
-        "notes": "In Israel this month, a new government led by Prime Minister Gadi Eisenkot is promising a sharp departure from the Netanyahu era. In Washington, meanwhile, as a new Congress prepares to take over next year, major debates about U.S. policy toward Israel and the Middle East are underway on both the left and the right. It’s a moment of big questions about the future of the U.S.-Israeli relationship, of the Israeli-Palestinian issue, and of the Middle East and the United States’ role in it. Shira Efron is a distinguished chair for Israel policy at the RAND corporation and has advised the Israeli Ministry of Defense and National Security Council. Andrew Miller, a senior fellow at the Center for American Progress, worked on Middle East policy in the Obama and Biden administrations, including as deputy assistant secretary of state for Israeli-Palestinian affairs from December 2022 until June 2024. Dan Kurtz-Phelan spoke with Efron and Miller on Monday, December 14, about how Israeli policy will change in the coming months; about how U.S. policy may change in turn; and about what these shifts could mean for Israelis, for Palestinians, and for the rest of the Middle East. You can find sources, transcripts, and more episodes of The Foreign Affairs Interview at https://www.foreignaffairs.com/podcasts/foreign-affairs-interview .",
+        "title": "The World Xi Wants: A Conversation with Kevin Rudd",
+        "date": "2026-12-21",
+        "minutes": 66,
+        "url": "https://foreignaffairsmagazine.podbean.com/e/the-world-xi-wants-a-conversation-with-kevin-rudd/",
+        "notes": "For years, both policymakers and analysts have debated what China wants to achieve with its growing power. In a new essay in Foreign Affairs , Kevin Rudd argues that there is a new answer to that question. Xi Jinping’s global ambitions are today becoming both more expansive and more urgent in response to what Xi sees as a unique moment of opportunity since Donald Trump returned to the White House. Rudd brings exceptional credibility to this question. A longtime China hand who served as a diplomat in Beijing, Rudd went on to become Australia’s prime minister and then, until June of this year, its ambassador to Washington. He has been a close observer of China’s rise and the world’s response and has frequently been in the room with Trump, Xi, and other world leaders as they set the terms of competition. The question now, Rudd argues, is whether Beijing can succeed in its aims of “deploying that power in support of a new, more China-centric global order.” You can find sources, transcripts, and more episodes of The Foreign Affairs Interview at https://www.foreignaffairs.com/podcasts/foreign-affairs-interview .",
         "image": "https://pbcdn1.podbean.com/imglogo/image-logo/13951093/FAI_Logo_2023.jpg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f9ed6c133cba9b15fbc0e23ab",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9ed6c133cba9b15fbc0e23ab",
       "episodes": [
+        {
+          "title": "The World Xi Wants: A Conversation with Kevin Rudd",
+          "date": "2026-12-21",
+          "minutes": 66,
+          "url": "https://foreignaffairsmagazine.podbean.com/e/the-world-xi-wants-a-conversation-with-kevin-rudd/",
+          "audio": "https://mcdn.podbean.com/mf/web/udd5cdhtm2gctbmn/261221_FAI_Kevin_Rudd_v270l5b.mp3",
+          "blurb": "For years, both policymakers and analysts have debated what China wants to achieve with its growing power. In a new essay in Foreign Affairs , Kevin Rudd argues that there is a new answer to that question. Xi Jinping’s global ambitions are today becoming both more expansive and…",
+          "category": "geopolitics",
+          "topics": [
+            "geopolitics"
+          ],
+          "tags": []
+        },
         {
           "title": "Israel After Netanyahu: A Conversation With Shira Efron and Andrew Miller",
           "date": "2026-12-17",
           "minutes": 70,
           "url": "https://foreignaffairsmagazine.podbean.com/e/israel-after-netanyahu-a-conversation-with-shira-efron-and-andrew-miller/",
+          "audio": "https://mcdn.podbean.com/mf/web/rtuw44kwrdpap225/261217_FAI_Andrew_Miller_Shira_Efron_v37dqv7.mp3",
           "blurb": "In Israel this month, a new government led by Prime Minister Gadi Eisenkot is promising a sharp departure from the Netanyahu era. In Washington, meanwhile, as a new Congress prepares to take over next year, major debates about U.S. policy toward Israel and the Middle East are…",
           "category": "geopolitics",
           "topics": [
@@ -1572,6 +1740,7 @@
           "date": "2026-12-10",
           "minutes": 82,
           "url": "https://foreignaffairsmagazine.podbean.com/e/a-progressive-vision-for-us-foreign-policy-a-conversation-with-ben-rhodes/",
+          "audio": "https://mcdn.podbean.com/mf/web/57vq7xvim5n5zq92/261210_FAI_Ben_Rhodes_v2b5m6s.mp3",
           "blurb": "In the coming months, debate about the future of American foreign policy will become more intense, more fractious, and more consequential as both parties start to consider a post-Trump world. Last week, Ben Rhodes fired one of the opening salvos in that debate with a new essay…",
           "category": "geopolitics",
           "topics": [
@@ -1584,6 +1753,7 @@
           "date": "2026-12-03",
           "minutes": 56,
           "url": "https://foreignaffairsmagazine.podbean.com/e/iran-s-strength-is-its-weakness-a-conversation-with-karim-sadjadpour/",
+          "audio": "https://mcdn.podbean.com/mf/web/28k6r7m5gwzpu5xa/261203_FAI_Karim_Sadjadpour_v27fc0w.mp3",
           "blurb": "At the start of this year, the Iranian regime appeared more endangered than at any point since the 1979 revolution. U.S. and Israeli strikes had severely damaged Iran’s nuclear sites and military leadership. Tehran was facing economic crisis and mass protests. Yet nine months…",
           "category": "geopolitics",
           "topics": [
@@ -1596,6 +1766,7 @@
           "date": "2026-11-25",
           "minutes": 66,
           "url": "https://foreignaffairsmagazine.podbean.com/e/the-failed-pivot-to-asia%e2%80%94and-what-comes-next-a-conversation-with-mira-rapp-hooper-and-zack-cooper/",
+          "audio": "https://mcdn.podbean.com/mf/web/g6gqsdfda9knkzcu/2161124_Zack_Cooper_Mira_Rapp-Hooper_v293l8l.mp3",
           "blurb": "For almost two decades, the United States has struggled to settle on and commit to the right strategy in Asia in the face of a rising China. U.S. President Donald Trump’s second-term foreign policy has put the struggle in particularly stark relief—as seen in recent days with his…",
           "category": "geopolitics",
           "topics": [
@@ -1608,6 +1779,7 @@
           "date": "2026-11-19",
           "minutes": 63,
           "url": "https://foreignaffairsmagazine.podbean.com/e/what-the-world-fears-of-a-lame-duck-trump-a-conversation-with-daniel-drezner-and-elizabeth-saunders/",
+          "audio": "https://mcdn.podbean.com/mf/web/xcijczf7f436kvqs/261119_Elizabeth_Sauners_Daniel_Drezner_v2aeutc.mp3",
           "blurb": "Donald Trump’s second-term foreign policy has brought some continuity, with the president acting on long-standing fixations on trade and allies and more. It’s also brought some surprises, especially when it comes to the use of military force. Now, Trump is entering the lame-duck…",
           "category": "geopolitics",
           "topics": [
@@ -1620,6 +1792,7 @@
           "date": "2026-11-12",
           "minutes": 51,
           "url": "https://foreignaffairsmagazine.podbean.com/e/title-tk-a-conversation-with-carl-minzner/",
+          "audio": "https://mcdn.podbean.com/mf/web/m7jus5q8px7q8aaw/261112_FAI_Carl_Misner_v49731j.mp3",
           "blurb": "In 2021, China’s population hit a peak of 1.4 billion and then rapidly started to decline. This demographic picture presents enormous challenges in its own right. But Carl Minzner stresses in a new essay in Foreign Affairs that what makes China’s future “especially bleak” is the…",
           "category": "geopolitics",
           "topics": [
@@ -1632,6 +1805,7 @@
           "date": "2026-11-05",
           "minutes": 65,
           "url": "https://foreignaffairsmagazine.podbean.com/e/the-coming-battles-over-american-foreign-policy-a-conversation-with-kori-schake-and-thomas-wright/",
+          "audio": "https://mcdn.podbean.com/mf/web/rk26ztc5wdppzxns/261104_FAI_Kori_Schake_Tom_Wright_v29btae.mp3",
           "blurb": "The Democrats’ sweeping victory in the midterm elections this week marks not only the start of a new phase for Donald Trump’s foreign policy. It also kicks off a more intensive discussion among both Democrats and Republicans about the future of American foreign policy beyond…",
           "category": "geopolitics",
           "topics": [
@@ -1644,6 +1818,7 @@
           "date": "2026-10-29",
           "minutes": 58,
           "url": "https://foreignaffairsmagazine.podbean.com/e/a-warrior-s-view-of-why-war-fails-a-conversation-with-william-mcraven/",
+          "audio": "https://mcdn.podbean.com/mf/web/sqcd4i5cit6jrnf3/261029_FAI_William_McRaven_v36hvze.mp3",
           "blurb": "William McRaven spent four decades in the U.S. military as a Navy SEAL, a four-star admiral, and head of U.S. Special Operations Command. He led the 2003 operation that captured Saddam Hussein and oversaw the 2011 operation that killed Osama bin Laden. But in a new essay in…",
           "category": "geopolitics",
           "topics": [
@@ -1656,19 +1831,8 @@
           "date": "2026-10-22",
           "minutes": 67,
           "url": "https://foreignaffairsmagazine.podbean.com/e/what-india-s-protests-reveal-about-the-future-of-liberalism-a-conversation-with-pratap-bhanu-mehta/",
+          "audio": "https://mcdn.podbean.com/mf/web/g838dn2e9d66wn5h/261022_FAI_Pratap_Bhanu_Mehta_v289vyv.mp3",
           "blurb": "Indian Prime Minister Narendra Modi is facing his biggest challenge since taking office in 2014. But in an essay in Foreign Affairs , Pratap Bhanu Mehta argues that the youth protests that have swept New Delhi don’t just pose a test for Modi’s authority—they may also mark an…",
-          "category": "geopolitics",
-          "topics": [
-            "geopolitics"
-          ],
-          "tags": []
-        },
-        {
-          "title": "Iran’s Long War: A Conversation With Ali Vaez and Mohammad Ayatollahi Tabaar",
-          "date": "2026-10-15",
-          "minutes": 60,
-          "url": "https://foreignaffairsmagazine.podbean.com/e/iran-s-long-war-a-conversation-with-ali-vaez-and-mohammad-ayatollahi-tabaar/",
-          "blurb": "Nearly eight months since it began, the war in Iran has settled into a grim stalemate. Two essays in the new issue of Foreign Affairs consider just how long this stalemate could continue—and what decision-makers in Tehran think they can achieve in the coming months. In “The New…",
           "category": "geopolitics",
           "topics": [
             "geopolitics"
@@ -1692,13 +1856,14 @@
         "notes": "This episode unpacks the inflation, debt, and artificial intelligence-driven risks that could shape the U.S. and global economies in 2027. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Rebecca Patterson , Senior Fellow, CFR We Discuss: Why inflation has run above the Federal Reserve’s 2 percent target for nearly seven years, and how the pandemic, war, tariffs, immigration restrictions, and an artificial intelligence (AI) investment boom have kept it there. Why diesel and jet fuel prices remain elevated even as oil shipments through the Strait of Hormuz recover. Whether the incoming Democratic-controlled Congress can pursue its affordability agenda without greatly increasing spending. Whether the repricing of AI stocks after the Nvidia scandal has let air out of a market bubble, and what a slower data-center build-out means for growth. Whether the U.S.-China trade truce, set to expire on January 10, can survive tighter chip export controls and the threat of critical-mineral retaliation. How much leverage China’s export-heavy, consumption-light economy actually gives Beijing, and whether its debt burden could spark a global crisis. Which potential shocks—from the French elections to Japan’s debt trap—might tip the balance. Mentioned on the Episode: Rebecca Patterson, The Spillover , Council on Foreign Relations “ Summary of Economic Projections, December 2026 ,” Federal Reserve For an episode transcript and show notes, visit The President’s Inbox at: https://www.cfr.org/podcasts/presidents-inbox/the-biggest-economic-risks-of-2027 Opinions expressed on The President’s Inbox are solely those of the host or guests, not of CFR, which takes no institutional positions on matters of policy.",
         "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7700361/CFR_TPI_261216_ApplePodcasts-Website_3000x3000.jpeg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1ffb2a2e907401ba52cfcae643",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1ffb2a2e907401ba52cfcae643",
       "episodes": [
         {
           "title": "The Biggest Economic Risks of 2027",
           "date": "2026-12-16",
           "minutes": 42,
           "url": "https://thepresidentsinbox.podbean.com/e/the-biggest-economic-risks-of-2027/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/ffpyue2979ys8k6i/261214_TPI_PATTERSON-MASTER.mp3",
           "blurb": "This episode unpacks the inflation, debt, and artificial intelligence-driven risks that could shape the U.S. and global economies in 2027. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Rebecca Patterson , Senior…",
           "category": "geopolitics",
           "topics": [
@@ -1711,6 +1876,7 @@
           "date": "2026-12-10",
           "minutes": 42,
           "url": "https://thepresidentsinbox.podbean.com/e/the-g20-won-t-repair-the-global-order-what-will/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/xg6mkeycif665uq7/20261209_TPI_KUPCHAN-MASTER.mp3",
           "blurb": "This episode unpacks the upcoming G20 summit in Miami and what it will take to build a new international order for a multipolar world. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Charles A. Kupchan , Senior Fellow…",
           "category": "geopolitics",
           "topics": [
@@ -1723,6 +1889,7 @@
           "date": "2026-12-02",
           "minutes": 33,
           "url": "https://thepresidentsinbox.podbean.com/e/are-tech-outages-a-warning-of-an-ai-pearl-harbor/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/cx96kagydk3j5ptz/20261202_TPI_SEGAL-MASTER.mp3",
           "blurb": "This episode unpacks how AI is accelerating the discovery and exploitation of software vulnerabilities, and what private companies and Washington can do about it. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Adam…",
           "category": "geopolitics",
           "topics": [
@@ -1735,6 +1902,7 @@
           "date": "2026-11-25",
           "minutes": 37,
           "url": "https://thepresidentsinbox.podbean.com/e/the-father-of-realism-and-the-purpose-of-power/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/fau9eubqcqdx9hys/261125_TPI_SACKS-MASTER.mp3",
           "blurb": "This episode unpacks the legacy of Hans Morgenthau, the founder of modern realist thought in foreign policy, and what it can teach us about American power today. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: David M…",
           "category": "geopolitics",
           "topics": [
@@ -1747,6 +1915,7 @@
           "date": "2026-11-18",
           "minutes": 33,
           "url": "https://thepresidentsinbox.podbean.com/e/can-the-new-congress-shift-trump-s-foreign-policy/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/xx6evxnfvk8dipi7/261118_TPI_HURD-MASTER.mp3",
           "blurb": "This episode unpacks what the 2026 midterm elections mean for Congress, bipartisanship, and the future of U.S. foreign policy. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Will Hurd , former U.S. representative from…",
           "category": "geopolitics",
           "topics": [
@@ -1760,6 +1929,7 @@
           "date": "2026-11-11",
           "minutes": 45,
           "url": "https://thepresidentsinbox.podbean.com/e/a-general-and-an-admiral-discuss-the-pentagon-purge/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/cn7s44w97ai3xt4d/261111_TPI_BOLDEN_SMITH-MASTER.mp3",
           "blurb": "This episode unpacks Secretary of Defense Pete Hegseth's purge of senior military leaders and what it means for civilian control, retention, and the armed forces. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Charles…",
           "category": "geopolitics",
           "topics": [
@@ -1772,6 +1942,7 @@
           "date": "2026-11-04",
           "minutes": 32,
           "url": "https://thepresidentsinbox.podbean.com/e/is-2026-the-new-1914/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/wn5r4687vsqqrq8x/261104_TPI_WESTAD-MASTER.mp3",
           "blurb": "This episode unpacks unsettling parallels between today’s increasingly multipolar world and geopolitical conditions on the eve of World War I, and reviews lessons from history about the cost of great-power war. Host: James M. Lindsay , Mary and David Boies Distinguished Senior…",
           "category": "geopolitics",
           "topics": [
@@ -1784,6 +1955,7 @@
           "date": "2026-10-29",
           "minutes": 31,
           "url": "https://thepresidentsinbox.podbean.com/e/foreign-policy-and-the-2026-midterms/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/jrqm6vys2sk7iew5/261028_TPI_HARTIG_HUSEMAN-MASTER.mp3",
           "blurb": "This episode surveys the foreign policy stakes of the 2026 U.S. midterm elections, from the Iran war and gas prices to tariffs, Ukraine, and Israel. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guests: Hannah Hartig …",
           "category": "geopolitics",
           "topics": [
@@ -1796,6 +1968,7 @@
           "date": "2026-10-22",
           "minutes": 38,
           "url": "https://thepresidentsinbox.podbean.com/e/the-iran-war-and-the-midterms/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/qs93dmkytaxay8kv/261021_TPI_SWANSON_BUCY-MASTER.mp3",
           "blurb": "This episode unpacks America’s strategic stalemate with Iran, Trump’s post-midterm options, and how Tehran and the Gulf see the war. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guests: Cole Bucy , former CIA analyst…",
           "category": "geopolitics",
           "topics": [
@@ -1808,6 +1981,7 @@
           "date": "2026-10-07",
           "minutes": 34,
           "url": "https://thepresidentsinbox.podbean.com/e/will-there-be-meddling-in-the-midterms/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/dymr6mq8kqu7dd9w/261007_TPI-BRANDT-MASTER.mp3",
           "blurb": "This episode unpacks the ongoing threat of influence and interference operations posed by Russia, China, and Iran as the 2026 U.S. midterm elections approach. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Jessica…",
           "category": "geopolitics",
           "topics": [
@@ -1832,13 +2006,14 @@
         "notes": "Israel has a new prime minister: Gadi Eisenkot. In a speech last week, he announced that his government’s purpose was change. But what will that look like, and how will he get there? Daniel Levy, the president of the U.S./Middle East Project and a former peace negotiator for Israel, joins FP Live to argue that real change will only come from pressuring the new prime minister from within and outside Israel. Plus, Ravi shares his read on the G-20 “Trump show.” White House: The Doral Declaration Sarang Shidore: An Overcorrection in Miami Alexandra Sharp: Empty Chairs Foster Divisions at G-20 Fareed Zakaria: Israel Has a Chance to Turn the Page on Netanyahu John Haltiwanger and Rishi Iyengar: Gaza Remains in Limbo as Eisenkot Takes Over Daniel C. Kurtzer and Aaron David Miller: What Eisenkot Must Do to Repair Relations With the United States Anchal Vohra: Israel’s Abandonment by the World’s Center-Left Is Nearly Complete Learn more about your ad choices. Visit megaphone.fm/adchoices",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/68929e6a-fa54-11f1-9fff-4ff07d19b017/image/291f480df233494bc1666bd79e8641b9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab000015be5785f570d5678fca12bfd6e4",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be5785f570d5678fca12bfd6e4",
       "episodes": [
         {
           "title": "A New Era for Israel?",
           "date": "2026-12-17",
           "minutes": 46,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP5349681027.mp3",
           "blurb": "Israel has a new prime minister: Gadi Eisenkot. In a speech last week, he announced that his government’s purpose was change. But what will that look like, and how will he get there? Daniel Levy, the president of the U.S./Middle East Project and a former peace negotiator for…",
           "category": "geopolitics",
           "topics": [
@@ -1851,6 +2026,7 @@
           "date": "2026-12-09",
           "minutes": 41,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP7985028450.mp3",
           "blurb": "Beyond the headlines about sex and spying, the Jensen Huang scandal is, at its core, about competition between the United States and China. Ben Buchanan designed the Biden administration’s efforts to keep the highest-end chips out of Beijing’s hands—a policy he knew Huang…",
           "category": "geopolitics",
           "topics": [
@@ -1863,6 +2039,7 @@
           "date": "2026-12-02",
           "minutes": 39,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP8593733865.mp3",
           "blurb": "How should countries navigate a lame-duck Donald Trump? Canada’s experience might be worth learning from. Chrystia Freeland negotiated Canada’s free trade deal during Trump 1.0 only to see it overturned by tariffs. The author of a new memoir, Unreliable Boyfriend: An Insider’s…",
           "category": "geopolitics",
           "topics": [
@@ -1875,6 +2052,7 @@
           "date": "2026-11-24",
           "minutes": 43,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP9305288718.mp3",
           "blurb": "Americans want the new Congress to do something about corruption. But what can Democrats do without controlling the White House? Casey Michel, the author of United States of Oligarchy: How America’s Wealthiest Ally with Dictators, Weaken the U.S., and Destroy Democracy , lays…",
           "category": "geopolitics",
           "topics": [
@@ -1888,6 +2066,7 @@
           "date": "2026-11-20",
           "minutes": 40,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP4686107651.mp3",
           "blurb": "The United States and Iran were in a holding pattern until the midterms. But now that they are over, will the countries’ tactics change? One theory is that Iran sees the midterm results as evidence that its strategy to impose economic pain on the West is working. But the other…",
           "category": "geopolitics",
           "topics": [
@@ -1900,6 +2079,7 @@
           "date": "2026-11-12",
           "minutes": 27,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP3751708226.mp3",
           "blurb": "When Democrats take over the House and Senate in January, how will they use their new powers, and what foreign-policy issues will they prioritize? Representative Jason Crow just won reelection in Colorado, and helped lead the selection of Democratic midterm candidates and direct…",
           "category": "geopolitics",
           "topics": [
@@ -1913,6 +2093,7 @@
           "date": "2026-11-06",
           "minutes": 40,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP7365359291.mp3",
           "blurb": "The election results are in. Democrats have taken back both houses of Congress, and U.S. President Donald Trump is now a lame duck. Having asked the electorate to pretend he was on the ballot, voters did just that, rejecting the White House’s policies in district after district…",
           "category": "geopolitics",
           "topics": [
@@ -1925,6 +2106,7 @@
           "date": "2026-10-30",
           "minutes": 33,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP4260418818.mp3",
           "blurb": "Israel’s first elections since the Oct. 7, 2023, attacks by Hamas have failed to deliver a clear winner. Prime Minister Benjamin Netanyahu will continue to run the country until a coalition emerges to claim a majority. What do the results mean for Israel’s future and its place…",
           "category": "geopolitics",
           "topics": [
@@ -1937,6 +2119,7 @@
           "date": "2026-10-22",
           "minutes": 40,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP4124717080.mp3",
           "blurb": "Relations between Kyiv and Washington have become particularly rocky this month. U.S. President Donald Trump is making political and diplomatic moves that seem to benefit Moscow. But why, and to what end? How should Kyiv adjust its strategy? Andrea Kendall-Taylor, a former CIA…",
           "category": "geopolitics",
           "topics": [
@@ -1949,6 +2132,7 @@
           "date": "2026-10-15",
           "minutes": 35,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP9550487365.mp3",
           "blurb": "What’s the best way to navigate the Trump White House? Some countries employ flattery; others look to keep a low profile. Spain is a rare country that openly disagrees with several U.S. positions. On issue after issue, from the war in Iran to immigration policy, Prime Minister…",
           "category": "geopolitics",
           "topics": [
@@ -1970,7 +2154,7 @@
         "date": "2026-12-18",
         "minutes": 52,
         "url": "",
-        "notes": "Adam and Cameron discuss a recent essay by Evgeny Morozov, Max Weber in Silicon Valley? Published this month in The Ideas Letter , the essay diagnoses at some length what contemporary capitalism has become—it runs more than 400 pages. Also a reminder that Adam and Cameron will be recording a live episode of Ones and Tooze at the Festaal Kreuzberg in Berlin on March 15. Tickets are available at this website: https://www.eventbrite.com/e/ones-and-tooze-live-in-berlin-tickets-2003735342348 Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "notes": "Adam and Cameron discuss Evgeny Morozov’s recent essay “ ⁠Max Weber in Silicon Valley?⁠ ” Published this month in the Ideas Letter⁠ , the essay diagnoses at some length—it runs more than 400 pages—what contemporary capitalism has become. Also, a reminder that Adam and Cameron will be recording a live episode of Ones and Tooze at the Festaal Kreuzberg in Berlin on March 15. Tickets are available here . Learn more about your ad choices. Visit megaphone.fm/adchoices",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/a47bf0a0-fa60-11f1-a743-4b046ff2c5ad/image/c9c7d8725955895c6b5ca812e857b58e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
       "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f2e4ea4669769f7cea4d20ab6",
@@ -1980,7 +2164,8 @@
           "date": "2026-12-18",
           "minutes": 52,
           "url": "",
-          "blurb": "Adam and Cameron discuss a recent essay by Evgeny Morozov, Max Weber in Silicon Valley? Published this month in The Ideas Letter , the essay diagnoses at some length what contemporary capitalism has become—it runs more than 400 pages. Also a reminder that Adam and Cameron will…",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP6778381471.mp3",
+          "blurb": "Adam and Cameron discuss Evgeny Morozov’s recent essay “ ⁠Max Weber in Silicon Valley?⁠ ” Published this month in the Ideas Letter⁠ , the essay diagnoses at some length—it runs more than 400 pages—what contemporary capitalism has become. Also, a reminder that Adam and Cameron…",
           "category": "geopolitics",
           "topics": [
             "geopolitics"
@@ -1992,6 +2177,7 @@
           "date": "2026-12-11",
           "minutes": 55,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP1020036840.mp3",
           "blurb": "Russia struck some 150 energy infrastructure targets in Ukraine during the first two weeks of December alone. This is part of a new strategy ahead of the winter months to break Ukraine's will. Adam and Cameron discuss the strategic logic of the campaign and its humanitarian and…",
           "category": "geopolitics",
           "topics": [
@@ -2004,6 +2190,7 @@
           "date": "2026-12-04",
           "minutes": 45,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP1808215428.mp3",
           "blurb": "Spain is about to get a new government—a coalition of the center-right People’s Party and the far-right Vox. The outgoing Socialist government, led by Pedro Sánchez, performed relatively well economically over the past eight years, delivering moderate growth, cutting the…",
           "category": "geopolitics",
           "topics": [
@@ -2016,6 +2203,7 @@
           "date": "2026-11-25",
           "minutes": 50,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP4812018425.mp3",
           "blurb": "If you haven’t been living under a rock, you’ve likely heard about Nvidia’s stunning reversal. On Nov. 12, Nvidia CEO and President Jensen Huang resigned after disclosing he had had an affair with a woman who may have been a Chinese intelligence asset. On Monday, Nvidia’s board…",
           "category": "geopolitics",
           "topics": [
@@ -2028,6 +2216,7 @@
           "date": "2026-11-20",
           "minutes": 55,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP7384358843.mp3",
           "blurb": "On Thursday, the U.S. Senate passed the Bipartisan American Affordability and Jobs Act (BAAJA), a permitting bill that would in part streamline environmental review and enable a rapid build-out of the country’s electricity transmission system. Adam and Cameron discuss. Also on…",
           "category": "geopolitics",
           "topics": [
@@ -2041,6 +2230,7 @@
           "date": "2026-11-13",
           "minutes": 56,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP4027890770.mp3",
           "blurb": "Nvidia lost around $200 billion in market value in a single day this week after its CEO, Jensen Huang, disclosed having an affair with a woman who may have been a Chinese intelligence asset. The story has broader implications for the global economy. Adam and Cameron discuss. And…",
           "category": "geopolitics",
           "topics": [
@@ -2053,6 +2243,7 @@
           "date": "2026-11-04",
           "minutes": 56,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP5252147256.mp3",
           "blurb": "We still have some tickets left for Adam and Cameron’s live taping of Ones and Tooze in Berlin on Nov. 10 at the Festsaal Kreuzberg . Get yours now: https://www.eventbrite.com/e/ones-and-tooze-live-in-berlin-tickets-2003735342348 This week on the show: What were the economic…",
           "category": "geopolitics",
           "topics": [
@@ -2065,6 +2256,7 @@
           "date": "2026-10-30",
           "minutes": 58,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP6864164606.mp3",
           "blurb": "Economic grievances have driven protests across France during the past weeks, over everything from the rising cost of living to the housing crisis and the lack of funding for education. Adam and Cameron discuss. Also on the show: How Serbian students threw out strongman…",
           "category": "geopolitics",
           "topics": [
@@ -2077,6 +2269,7 @@
           "date": "2026-10-23",
           "minutes": 38,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP7180086889.mp3",
           "blurb": "Fraternities are so deeply embedded in the culture of American universities that even rape and sexual assault scandals like the one at Cornell University don’t seem to jeopardize their status. That’s in part because of their ubiquity. Across the country, there are some 6,000…",
           "category": "geopolitics",
           "topics": [
@@ -2089,6 +2282,7 @@
           "date": "2026-10-16",
           "minutes": 47,
           "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP9628902260.mp3",
           "blurb": "This year’s Nobel Prize in economic sciences was awarded to two Americans, Michael Woodford and Robert Hall, for developing “new macroeconomic models that have significantly improved our ability to implement effective stabilisation policy.” Adam and Cameron discuss. Plus: the…",
           "category": "geopolitics",
           "topics": [
@@ -2120,6 +2314,7 @@
           "date": "2026-12-17",
           "minutes": 24,
           "url": "https://shows.acast.com/therachmanreview/episodes/spain-vox-and-the-rise-of-the-european-right",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6b22cbb098415c8790595cde/media.mp3",
           "blurb": "Spanish voters have firmly ousted Socialist leader Pedro Sánchez after eight years in power. The conservative People’s Party (PP) is preparing to assume power alongside Vox, the far-right party that has proven popular with younger Spanish voters. How will PP leader Alberto Nuñez…",
           "category": "geopolitics",
           "topics": [
@@ -2132,6 +2327,7 @@
           "date": "2026-12-10",
           "minutes": 35,
           "url": "https://shows.acast.com/therachmanreview/episodes/russia-iran-and-ai-how-the-worlds-biggest-threats-overlap",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6b198b925d923ef52be0798a/media.mp3",
           "blurb": "Three geopolitical stories have dominated 2026: conflict in the Middle East, the continuing war in Ukraine and growing concerns over the impact of AI. These stories will loom large in 2027. How might they overlap? In a special episode of the Rachman Review recorded as part of…",
           "category": "geopolitics",
           "topics": [
@@ -2144,6 +2340,7 @@
           "date": "2026-12-03",
           "minutes": 33,
           "url": "https://shows.acast.com/therachmanreview/episodes/how-long-can-the-ukraine-war-continue",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6b105058ea5951cae9b95ef0/media.mp3",
           "blurb": "Deep into the fifth year of Russia’s full-scale invasion of Ukraine, casualties are mounting on both sides. Behind a relatively static frontline, long-range strikes are wreaking havoc on Russian and Ukrainian infrastructure. Ukraine’s economy is in serious trouble, while…",
           "category": "geopolitics",
           "topics": [
@@ -2156,6 +2353,7 @@
           "date": "2026-11-26",
           "minutes": 31,
           "url": "https://shows.acast.com/therachmanreview/episodes/what-the-rise-of-the-far-right-means-for-germany-and-europe",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6b07262ada97641065fdb1a8/media.mp3",
           "blurb": "Germany has been one of Ukraine’s staunchest supporters since Russia’s full-scale invasion, but that support has become a wedge issue in German politics. The right-wing Alternative für Deutschland party, or AfD, has repeatedly called for an end to military support for Ukraine…",
           "category": "geopolitics",
           "topics": [
@@ -2168,6 +2366,7 @@
           "date": "2026-11-19",
           "minutes": 25,
           "url": "https://www.ft.com/rachman-review",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6aff4bd1d6567033edf83fa6/media.mp3",
           "blurb": "Xi Jinping hosted Donald Trump and Vladimir Putin in Shenzhen on Thursday for what he called a “groundbreaking” trilateral meeting. The symbolism of the presidents of China, Russia and the US sitting down together with Xi at the head of the table was extraordinary, but was there…",
           "category": "geopolitics",
           "topics": [
@@ -2180,6 +2379,7 @@
           "date": "2026-11-12",
           "minutes": 26,
           "url": "https://shows.acast.com/therachmanreview/episodes/can-middle-powers-emerge-from-americas-shadow",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6af4a30f0d8e2af0b2699e89/media.mp3",
           "blurb": "The world’s superpowers have become increasingly unpredictable. How should ‘middle powers’ such as Japan, Canada, Brazil and the UK react? Gideon speaks to Robin Niblett, warden of New College, Oxford, who is the former chief executive of Chatham House, and author of ‘After…",
           "category": "geopolitics",
           "topics": [
@@ -2192,6 +2392,7 @@
           "date": "2026-11-04",
           "minutes": 27,
           "url": "https://shows.acast.com/therachmanreview/episodes/impeachments-iran-and-the-presidency-whats-next-after-the-mi",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6aeb823a7be9b695a649cfba/media.mp3",
           "blurb": "Democrats secured control of both chambers of congress in a stunning victory for the party, and a sharp rejection of President Trump’s Republican Party. Democrats won closely-watched senate races in Michigan and Maine, as well as in conservative strongholds including Texas and…",
           "category": "geopolitics",
           "topics": [
@@ -2204,6 +2405,7 @@
           "date": "2026-10-29",
           "minutes": 25,
           "url": "https://shows.acast.com/therachmanreview/episodes/can-netanyahu-hold-on-to-power",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6ae2451c33b363c95d6a6aa1/media.mp3",
           "blurb": "Benjamin Netanyahu emerged from this week’s Israeli elections with a slender lead over his closest rival, Gadi Eisenkot, but his far-right coalition fell short of an overall majority. The prime minister’s performance was better than pre-election polls had predicted, and sets up…",
           "category": "geopolitics",
           "topics": [
@@ -2216,6 +2418,7 @@
           "date": "2026-10-22",
           "minutes": 35,
           "url": "https://shows.acast.com/therachmanreview/episodes/are-we-sleepwalking-into-a-third-world-war",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6ad8eb611eb6e512e5720564/media.mp3",
           "blurb": "A third world war may seem a distant prospect to the general public, but to world leaders, it’s very real. In recent years, In recent years, presidents Donald Trump and Xi Jinping along with Nato secretary-general Mark Rutte have all alluded to the possibility of a global…",
           "category": "geopolitics",
           "topics": [
@@ -2228,6 +2431,7 @@
           "date": "2026-10-15",
           "minutes": 28,
           "url": "https://shows.acast.com/therachmanreview/episodes/whats-at-stake-in-the-saudi-houthi-conflict",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6acfbc7f3dc1c1be4ada708c/media.mp3",
           "blurb": "Saturday’s missile strike on King Khalid International Airport in Riyadh was the deadliest attack on Saudi Arabia since the US and Israel’s war on Iran began in February. By bringing the conflict to the heart of Saudi Arabia, Houthi rebels are hoping to inflict economic damage…",
           "category": "geopolitics",
           "topics": [
@@ -2259,6 +2463,7 @@
           "date": "2026-12-18",
           "minutes": 40,
           "url": "https://www.spreaker.com/episode/special-edition-delivering-lasting-systems-change--77110115",
+          "audio": "https://api.spreaker.com/download/episode/77110115/audio_twigd_special_edition_onesight_essilorluxottica_foundation.mp3",
           "blurb": "The inaugural Global Summit for Eye Health secured 200 commitments from governments, NGOs, and the private sector. But as the global health community moves on to the next big event, the harder question is what comes next. In this special edition of This Week in Global…",
           "category": "development",
           "topics": [
@@ -2271,6 +2476,7 @@
           "date": "2026-12-17",
           "minutes": 30,
           "url": "https://www.spreaker.com/episode/inside-the-leadership-battle-at-africa-cdc--77111058",
+          "audio": "https://api.spreaker.com/download/episode/77111058/devex_podcast_draft175_mixdown.mp3",
           "blurb": "This week we discuss our exclusive reporting on the Africa Centres for Disease Control and Prevention , where Devex found the organization's governing board split over whether to grant a second term to Director-General Dr. Jean Kaseya. Unable to reach an agreement, the board has…",
           "category": "development",
           "topics": [
@@ -2283,6 +2489,7 @@
           "date": "2026-12-10",
           "minutes": 34,
           "url": "https://www.spreaker.com/episode/inside-abu-dhabi-s-water-summit-and-the-un-leadership-race--76961981",
+          "audio": "https://api.spreaker.com/download/episode/76961981/devex_podcast_draft1742_mixdown.mp3",
           "blurb": "This week, we are reporting live from the U.N. Water Conference in Abu Dhabi, United Arab Emirates. At what has been labeled a “conference of implementation,” we break down the summit’s key talking points, including innovative financing models and a focus on women and girls…",
           "category": "development",
           "topics": [
@@ -2295,6 +2502,7 @@
           "date": "2026-12-08",
           "minutes": 33,
           "url": "https://www.spreaker.com/episode/special-edition-is-burnout-a-funding-issue--76856423",
+          "audio": "https://api.spreaker.com/download/episode/76856423/audio_twigd_special_edition_urgent_action_fund_for_feminist_activism_1.mp3",
           "blurb": "Feminist and LGBTQ+ activists and organizations are often the first to respond when public systems fail, running shelters, legal aid, and mutual aid networks. Yet many of the groups behind that work can’t afford to pay their staff a living wage — and funding is shrinking. In…",
           "category": "development",
           "topics": [
@@ -2307,6 +2515,7 @@
           "date": "2026-12-07",
           "minutes": 36,
           "url": "https://www.spreaker.com/episode/special-edition-care-is-infrastructure-rethinking-climate-resilience-from-the-ground-up--76884923",
+          "audio": "https://api.spreaker.com/download/episode/76884923/utf_8_q_audio_twigd_special_edition_fundaci_c3_b3n_avina_mp3.mp3",
           "blurb": "When climate disasters strike, the paid and unpaid care work holding communities together — largely done by women and girls — is often left out of adaptation plans. Yet less than 1% of global development aid reaches women-led organizations, leaving frontline workers and…",
           "category": "development",
           "topics": [
@@ -2319,6 +2528,7 @@
           "date": "2026-12-03",
           "minutes": 31,
           "url": "https://www.spreaker.com/episode/a-deep-dive-into-the-latest-usaid-news-from-rebooted-website-to-fbi-visits--76820356",
+          "audio": "https://api.spreaker.com/download/episode/76820356/devex_podcast_draft1743_mixdown.mp3",
           "blurb": "Following our newsroom’s reporting that USAID’s official website has come back online , Business Editor David Ainsworth sits down with reporters Elissa Miolene and Adva Saldinger to discuss a whirlwind week in USAID news. The Trump administration, in restarting the U.S. Agency…",
           "category": "development",
           "topics": [
@@ -2331,6 +2541,7 @@
           "date": "2026-12-03",
           "minutes": 44,
           "url": "https://www.spreaker.com/episode/special-edition-can-humanitarian-institutions-keep-up-in-the-ai-era--76808532",
+          "audio": "https://api.spreaker.com/download/episode/76808532/final_audio_twigd_special_edition_microsoft_elevate.mp3",
           "blurb": "Artificial intelligence has arrived in humanitarian and development organizations faster than most institutions planned for, just as the system is being asked to do more with less. In this special edition episode of the This Week in Global Development podcast, sponsored by…",
           "category": "development",
           "topics": [
@@ -2343,6 +2554,7 @@
           "date": "2026-12-01",
           "minutes": 9,
           "url": "https://www.spreaker.com/episode/special-edition-building-africa-s-surgical-workforce-from-within--76693338",
+          "audio": "https://api.spreaker.com/download/episode/76693338/final_aiudio_twigd_special_edition_operation_smile.mp3",
           "blurb": "With the world short by an estimated 2.2 million surgeons, anesthetists, and obstetricians, how can training programs turn into lasting care in the communities that need it most? In this special edition episode of This Week in Global Development, sponsored by Operation Smile…",
           "category": "development",
           "topics": [
@@ -2355,6 +2567,7 @@
           "date": "2026-11-30",
           "minutes": 36,
           "url": "https://www.spreaker.com/episode/special-edition-how-can-we-scale-outcomes-based-financing--76700589",
+          "audio": "https://api.spreaker.com/download/episode/76700589/final_audio_twigd_sponsored_by_ciff.mp3",
           "blurb": "Tighter traditional aid budgets, debt pressures, and low placement rates in legacy training programs are pushing governments and donors to tie funding more closely to verified outcomes. In this special edition episode of This Week in Global Development, sponsored by the…",
           "category": "development",
           "topics": [
@@ -2367,6 +2580,7 @@
           "date": "2026-11-26",
           "minutes": 29,
           "url": "https://www.spreaker.com/episode/what-s-the-status-of-the-leadership-races-across-the-un-system--76621056",
+          "audio": "https://api.spreaker.com/download/episode/76621056/devex_podcast_draft1722_mixdown.mp3",
           "blurb": "This week, we discussed the event that brought together seven candidates vying for the World Health Organization’s top job : the WHO inaugural candidates’ forum. The seven faced questions on everything from their core agendas to how they would set priorities under the agency’s…",
           "category": "development",
           "topics": [
@@ -2398,6 +2612,7 @@
           "date": "2026-12-21",
           "minutes": 25,
           "url": "https://undispatch.libsyn.com/why-landmines-are-making-a-deadly-comeback",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_JamesHalo_12182026_MIX.mp3?dest-id=125334",
           "blurb": "For decades, the international campaign to ban landmines was heralded as one of the great successes of humanitarian diplomacy. But that progress is now under threat. The latest Landmine Monitor report documents a rise in deaths from landmines, while several countries are…",
           "category": "development",
           "topics": [
@@ -2410,6 +2625,7 @@
           "date": "2026-12-17",
           "minutes": 32,
           "url": "https://undispatch.libsyn.com/why-the-security-council-cant-agree-on-the-next-un-secretary-general",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/TSUFH_E71_12172026_MIX.mp3?dest-id=125334",
           "blurb": "The Security Council met for the 11th time in an effort to select a new UN Secretary-General to succeed António Guterres when his term expires on December 31. And for the 11th time, the Council failed to reach consensus. This deadlock now threatens to plunge the United Nations…",
           "category": "development",
           "topics": [
@@ -2422,6 +2638,7 @@
           "date": "2026-12-14",
           "minutes": 29,
           "url": "https://undispatch.libsyn.com/what-decades-of-humanitarian-work-reveal-about-north-korea",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_MikeAndKathy_10272026_MIX_1.mp3?dest-id=125334",
           "blurb": "Few foreigners have had as sustained a presence inside North Korea as humanitarian aid worker Katharina Zellweger. Over the course of several decades, she visited North Korea some 75 times and spent years living and working in the country. Her experiences are the subject of a…",
           "category": "development",
           "topics": [
@@ -2434,6 +2651,7 @@
           "date": "2026-12-10",
           "minutes": 23,
           "url": "https://undispatch.libsyn.com/how-mass-starvation-became-a-tool-of-war-in-south-sudan",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_DanielA_12092026_MIX.mp3?dest-id=125334",
           "blurb": "South Sudan is the world's youngest country. It gained independence from Sudan in 2011, but just two years later descended into a civil war. That war largely ended with a 2018 peace agreement, but last year, the power-sharing arrangement at the heart of that agreement began to…",
           "category": "development",
           "topics": [
@@ -2446,6 +2664,7 @@
           "date": "2026-12-07",
           "minutes": 23,
           "url": "https://undispatch.libsyn.com/how-the-icc-is-defending-itself-from-the-trump-administration-stephen-rapp-live-from-the-halifax-international-security-forum",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_Rapp_12062026_MIX.mp3?dest-id=125334",
           "blurb": "The Trump administration has vowed to dismantle the International Criminal Court, brick by brick. Key to this strategy is the imposition of sanctions on court officials. International judges and other civil servants have suddenly found themselves cut off from the international…",
           "category": "development",
           "topics": [
@@ -2458,6 +2677,7 @@
           "date": "2026-12-03",
           "minutes": 35,
           "url": "https://undispatch.libsyn.com/the-evolution-of-ai-diplomacy-at-the-un",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_Renata_11302026_MIX.mp3?dest-id=125334",
           "blurb": "Long before ChatGPT, the United Nations was grappling with the threats that artificial intelligence could pose to international peace and security. Those discussions began in 2013 and have since evolved into a much broader set of diplomatic processes around AI governance. But at…",
           "category": "development",
           "topics": [
@@ -2470,6 +2690,7 @@
           "date": "2026-11-30",
           "minutes": 28,
           "url": "https://undispatch.libsyn.com/winnie-byanyima-on-the-uncertain-future-of-unaids-and-the-global-hiv-response",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_Byanyima_11292026_MIX.mp3?dest-id=125334",
           "blurb": "UNAIDS was slated to shut down this year. The organization has survived, but steep budget cuts will leave it a diminished institution at a critical moment in the global fight against HIV/AIDS. Joining me today is UNAIDS Executive Director Winnie Byanyima. We kick off with a…",
           "category": "development",
           "topics": [
@@ -2482,6 +2703,7 @@
           "date": "2026-11-23",
           "minutes": 23,
           "url": "https://undispatch.libsyn.com/middle-powers-unite-at-the-halifax-international-security-forum",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_Ling_11232026_MIX.mp3?dest-id=125334",
           "blurb": "One of the big questions on my mind heading into this year's Halifax International Security Forum in Nova Scotia was how the Democratic landslide in the midterm elections would shape discussions among leading security officials from Canada, the United States, and Europe. On the…",
           "category": "development",
           "topics": [
@@ -2494,6 +2716,7 @@
           "date": "2026-11-19",
           "minutes": 22,
           "url": "https://undispatch.libsyn.com/from-the-frontlines-of-the-fight-against-ebola-in-the-democratic-republic-of-the-congo",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_drcebola_11172026_MIX.mp3?dest-id=125334",
           "blurb": "The Ebola outbreak in the eastern regions of the Democratic Republic of the Congo is now the second-largest outbreak on record—and is on pace to surpass the 2014 West Africa Ebola outbreak. There have been more than 11,000 confirmed cases and over 5,000 deaths. But unlike the…",
           "category": "development",
           "topics": [
@@ -2506,6 +2729,7 @@
           "date": "2026-11-16",
           "minutes": 25,
           "url": "https://undispatch.libsyn.com/can-the-world-learn-to-cooperate-on-ai-safety",
+          "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/undispatch/GD_Gill_11142026_MIX_1.mp3?dest-id=125334",
           "blurb": "Next week, the United Nations is co-hosting the Bridgetown Summit on AI Safety in Barbados, bringing together governments, technology experts, and civil society to explore how countries can work together to make AI safer. A key goal is to establish common approaches to assessing…",
           "category": "development",
           "topics": [
@@ -2530,13 +2754,14 @@
         "notes": "CGD's Mikaela Gavas speaks with JICA's Yoichi Mine and Tetsuya Harada about Japan's experience working with India on the Delhi Metro, the importance of mutual trust in an increasingly transactional world, and the role of human security at a time when development and foreign policy are becoming increasingly intertwined.",
         "image": "https://static.libsyn.com/p/assets/4/1/0/c/410c7e1c4214f32888c4a68c3ddbc4f2/CGDpodcastlogo_square.png"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f93825c292bf1e76b95c471fd",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f93825c292bf1e76b95c471fd",
       "episodes": [
         {
           "title": "How Japan Does Development Differently with Yoichi Mine and Tetsuya Harada",
           "date": "2026-12-10",
           "minutes": 34,
           "url": "https://cgdev.libsyn.com/how-japan-does-development-differently-with-yoichi-mine-and-tetsuya-harada",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_podcast_JICA.mp3?dest-id=21653",
           "blurb": "CGD's Mikaela Gavas speaks with JICA's Yoichi Mine and Tetsuya Harada about Japan's experience working with India on the Delhi Metro, the importance of mutual trust in an increasingly transactional world, and the role of human security at a time when development and foreign…",
           "category": "development",
           "topics": [
@@ -2549,6 +2774,7 @@
           "date": "2026-12-03",
           "minutes": 34,
           "url": "https://cgdev.libsyn.com/what-is-aid-for-with-koen-doens-and-mikaela-gavas",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_Pod_DevCooperation.mp3?dest-id=21653",
           "blurb": "CGD's Masood Ahmed speaks with the European Commission's Koen Doens and CGD's Mikaela Gavas about how Europe balances its own interests with those of partner countries, and what that means for the effectiveness and legitimacy of its development cooperation policy abroad.",
           "category": "development",
           "topics": [
@@ -2561,6 +2787,7 @@
           "date": "2026-11-19",
           "minutes": 36,
           "url": "https://cgdev.libsyn.com/who-should-and-shouldnt-get-aid-with-stefan-dercon-and-charles-kenny",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_Pod_Who_Gets_Aid.mp3?dest-id=21653",
           "blurb": "CGD's Rachel Glennerster speaks with the University of Oxford's Stefan Dercon and CGD's Charles Kenny about how donors should weigh poverty, political commitment, and the potential for impact when deciding where aid goes; whether aid can support both economic transformation and…",
           "category": "development",
           "topics": [
@@ -2573,6 +2800,7 @@
           "date": "2026-11-05",
           "minutes": 34,
           "url": "https://cgdev.libsyn.com/who-is-responsible-for-climate-change-with-melanie-robinson-and-jonathan-beynon",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_s2026__Climate_EP-MIX3-261104.mp3?dest-id=21653",
           "blurb": "Ahead of COP31, CGD's Ian Mitchell speaks with colleague Jonathan Beynon and the World Resources Institute's Melanie Robinson about climate policy. Together they explore what the data say about countries' responsibility for emissions and climate change, discuss the financial…",
           "category": "development",
           "topics": [
@@ -2585,6 +2813,7 @@
           "date": "2026-10-29",
           "minutes": 33,
           "url": "https://cgdev.libsyn.com/responding-to-the-ebola-outbreak-with-charlotte-watts-and-jeremy-konyndyk",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_2026-27_E6_Ebola.mp3?dest-id=21653",
           "blurb": "CGD's Rachel Glennerster speaks with Wellcome's Charlotte Watts and Refugees International's Jeremy Konyndyk about how scientific progress since 2014 has strengthened our ability to respond to Ebola, how funding cuts are affecting that progress, and the implications for both…",
           "category": "development",
           "topics": [
@@ -2597,6 +2826,7 @@
           "date": "2026-10-09",
           "minutes": 35,
           "url": "https://cgdev.libsyn.com/what-were-watching-at-the-imfworld-bank-annual-meetings",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_S2026_EP5_SDZY_MIX1_SD.mp3?dest-id=21653",
           "blurb": "CGD's Clemence Landers presents highlights from our recent event on what to watch at the Annual Meetings next week. She was joined at the event by CGD's Rachel Glennerster, Markus Goldstein, and Mikaela Gavas, as well as Devex's Adva Saldinger. Together they examined how the…",
           "category": "development",
           "topics": [
@@ -2609,6 +2839,7 @@
           "date": "2026-10-01",
           "minutes": 42,
           "url": "https://cgdev.libsyn.com/rethinking-how-to-boost-learning-in-africa-with-kwame-akyeampong-and-rachel-glennerster",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_S2026_EP4_SDZY_MIX1_SD.mp3?dest-id=21653",
           "blurb": "CGD's David Evans and Rachel Glennerster speak with Kwame Akyeampong, professor at the Open University, about his book Reconceptualising the Learning Crisis in Africa . Together they discuss where the book and the evidence consensus agree and diverge: the framing of the learning…",
           "category": "development",
           "topics": [
@@ -2621,6 +2852,7 @@
           "date": "2026-08-06",
           "minutes": 30,
           "url": "https://cgdev.libsyn.com/women-and-work-in-south-asia-with-seema-jayachandran",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_S2026_EP3_SDZY_MIX2.mp3?dest-id=21653",
           "blurb": "CGD's Rachel Glennerster speaks with Princeton's Seema Jayachandran about how gender inequality can manifest differently in different regions, why GDP and labor access don't necessarily align, and what the research shows about how to increase women's access to jobs.",
           "category": "development",
           "topics": [
@@ -2633,6 +2865,7 @@
           "date": "2026-07-23",
           "minutes": 45,
           "url": "https://cgdev.libsyn.com/the-future-of-development-finance-with-leslie-maasdorp",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_S2026_EP2_SDZY_MIX1.mp3?dest-id=21653",
           "blurb": "CGD's Sam Attridge and Nancy Lee speak with British International Investment CEO Leslie Maasdorp about balancing national interests with development mandates, setting reachable targets, and strategies for mobilization and prioritization.",
           "category": "development",
           "topics": [
@@ -2645,6 +2878,7 @@
           "date": "2026-06-25",
           "minutes": 31,
           "url": "https://cgdev.libsyn.com/the-lasting-impact-of-the-middle-east-war-for-low-and-middle-income-countries-with-mohamed-el-erian-and-judy-woodruff",
+          "audio": "https://traffic.libsyn.com/secure/cgdev/CGD_S2026_event.mp3?dest-id=21653",
           "blurb": "CGD Board Chair Mohamed A. El-Erian speaks with renowned journalist Judy Woodruff about the Middle East War's impacts on low- and middle-income countries, including how governments can best respond to shocks, implications for the global economy, and what to watch for in the…",
           "category": "development",
           "topics": [
@@ -2662,20 +2896,34 @@
       "description": "A daily rundown of national security and world events, modelled on the intelligence briefing prepared for the president.",
       "feed": "https://feeds.speakeasystudio.ai/feeds/IJjonugk7iAsLucB/feed.xml",
       "latest": {
-        "title": "The PDB Situation Report | December 19th, 2026: Iran Is on the Brink of Another Nationwide Uprising & Tehran’s Latin American Foothold",
-        "date": "2026-12-19",
-        "minutes": 64,
+        "title": "December 21st, 2026: Did Putin Just Attack One of His Closest Allies? & Ukraine’s Operation Griffin’s Claws",
+        "date": "2026-12-21",
+        "minutes": 26,
         "url": "",
-        "notes": "In this episode of The PDB Situation Report: Economic desperation is fueling growing unrest inside Iran, raising the prospect of another nationwide uprising against the regime. Alireza Jafarzadeh of the National Council of Resistance of Iran joins us to assess the mounting pressure on Tehran. As Washington confronts Iran in the Middle East, a potential threat is emerging much closer to home. Todd Bensman of The Heritage Foundation joins us to examine Tehran’s longstanding relationship with Nicaragua and its implications for American security. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. YouTube: youtube.com/@presidentsdailybrief Quince: Refresh your wardrobe with timeless, high-quality pieces from Quince—go to https://Quince.com for free shipping and 365-day returns! Ghostbed: Discover how GhostBed’s cooling, pressure-relieving design can help you sleep more comfortably and wake up feeling refreshed, plus get an extra 10% off their lowest prices of the season at https://GhostBed.com/PDB with code PDB. For advertising inquiries, please email Advertising@redseatventures.com",
+        "notes": "In this episode of The President’s Daily Brief: • American intelligence officials suspect Russian military intelligence was behind the catastrophic explosions at a Serbian explosives factory. We examine why Moscow may have targeted one of its closest European partners and how the incident fits into Russia’s broader sabotage campaign across Europe. • Ukraine launches another massive assault on the Kerch Bridge as Kyiv reveals details of Operation Griffin’s Claws, an ambitious military campaign to isolate Russian-occupied Crimea. • President Trump prepares for his first meeting with newly installed Israeli Prime Minister Gadi Eisenkot as the White House considers resuming major combat operations against Iran in the new year. • And in today’s Back of the Brief, former Israeli Prime Minister Benjamin Netanyahu is calling for the downfall of his successor’s government as anti-government demonstrations in Tel Aviv turn violent. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. UnderDog: Download Underdog today and get in on the action. New users can score $50 in bonus entries when you play $10. Underdog. Unleash your dog. #ad Trading involves risk, including total loss on positions. Terms apply. Promotion issued by affiliate. For Fantasy contests: Must be 18+ (19+ in AL, NE; 19+ in CO for some games; 21+ in AZ and VA). Concerned with your play? Call 1-800-MY-RESET or 1-800-GAMBLER. NY: Call the 24/7 HOPEline at 1-877-8-HOPENY or Text HOPENY Rugiet: Rugiet is offering our listeners 15% off your first order at https://rugiet.com/PDB Goldbelly: Impress your family and friends - get free shipping and 20% off your first order at https://GOLDBELLY.com with code PDB. YouTube: youtube.com/@presidentsdailybrief For advertising inquiries, please email Advertising@redseatventures.com",
         "image": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01f88-f140-7740-aecd-eb99550c84f1/main.jpg?1787235464136"
       },
       "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1ff7858a55a8ca07f98fb48d5a",
       "episodes": [
         {
+          "title": "December 21st, 2026: Did Putin Just Attack One of His Closest Allies? & Ukraine’s Operation Griffin’s Claws",
+          "date": "2026-12-21",
+          "minutes": 26,
+          "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/Rpe3f78pv38OnT9Q.mp3?u=1797851061",
+          "blurb": "In this episode of The President’s Daily Brief: • American intelligence officials suspect Russian military intelligence was behind the catastrophic explosions at a Serbian explosives factory. We examine why Moscow may have targeted one of its closest European partners and how…",
+          "category": "geopolitics",
+          "topics": [
+            "geopolitics"
+          ],
+          "tags": []
+        },
+        {
           "title": "The PDB Situation Report | December 19th, 2026: Iran Is on the Brink of Another Nationwide Uprising & Tehran’s Latin American Foothold",
           "date": "2026-12-19",
           "minutes": 64,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/k3GXnx6m8ztTDTwN.mp3?u=1797635575",
           "blurb": "In this episode of The PDB Situation Report: Economic desperation is fueling growing unrest inside Iran, raising the prospect of another nationwide uprising against the regime. Alireza Jafarzadeh of the National Council of Resistance of Iran joins us to assess the mounting…",
           "category": "geopolitics",
           "topics": [
@@ -2690,6 +2938,7 @@
           "date": "2026-12-18",
           "minutes": 15,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/nZ6sV5uJEcUj97b5.mp3?u=1797627500",
           "blurb": "In this episode of The PDB Afternoon Bulletin: America's biggest banks are scrambling to defend themselves against a growing wave of AI-powered cyberattacks, with China and other state actors suspected of targeting sensitive information about the U.S. financial system. Israel is…",
           "category": "geopolitics",
           "topics": [
@@ -2702,6 +2951,7 @@
           "date": "2026-12-18",
           "minutes": 24,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/fAgmwv9GoRwz15U9.mp3?u=1797591705",
           "blurb": "In this episode of The President’s Daily Brief: A disturbing new BBC investigation exposes an alleged Russian intelligence campaign involving the recruitment and manipulation of vulnerable teenage girls to carry out deadly attacks against Ukrainian soldiers. A businessman…",
           "category": "geopolitics",
           "topics": [
@@ -2714,6 +2964,7 @@
           "date": "2026-12-17",
           "minutes": 12,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/emTVB26debrcrKbA.mp3?u=1797539838",
           "blurb": "In this episode of The PDB Afternoon Bulletin: Iran is escalating its war on commercial shipping, expanding its campaign of attacks throughout the Persian Gulf and Gulf of Oman as Tehran attempts to disrupt global energy supplies. A Saudi-linked oil tanker has been struck and…",
           "category": "geopolitics",
           "topics": [
@@ -2726,6 +2977,7 @@
           "date": "2026-12-17",
           "minutes": 22,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/r0laFFcNAkM7kV7O.mp3?u=1797505569",
           "blurb": "In this episode of The President’s Daily Brief: • First up—the Pentagon is reportedly preparing to deploy additional American troops to Guantanamo Bay as the Trump administration intensifies pressure on Cuba’s communist leadership to relinquish power. • A new Wall Street Journal…",
           "category": "geopolitics",
           "topics": [
@@ -2738,6 +2990,7 @@
           "date": "2026-12-16",
           "minutes": 16,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/12dYHVVck4dAhpkX.mp3?u=1797460717",
           "blurb": "In this episode of The President’s Daily Brief: • First up—the Iraqi government is escalating its crackdown on one of Iran’s most powerful regional proxies, ordering the dissolution of three military brigades affiliated with the terrorist organization Kataib Hezbollah. The move…",
           "category": "geopolitics",
           "topics": [
@@ -2750,6 +3003,7 @@
           "date": "2026-12-16",
           "minutes": 25,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/U3rc118fD0xgiByj.mp3?u=1797418780",
           "blurb": "In this episode of The President’s Daily Brief: • First up—Iran’s deepening economic crisis is fueling a fresh wave of domestic unrest, with workers, pensioners and students taking to the streets as the country grapples with soaring inflation, energy shortages and deteriorating…",
           "category": "geopolitics",
           "topics": [
@@ -2762,6 +3016,7 @@
           "date": "2026-12-16",
           "minutes": 14,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/l63uGP0qOv1LLopS.mp3?u=1797391260",
           "blurb": "In this episode of The PDB Evening Bulletin: • First up—Iran says it has authorized its military to attack American warships in an effort to break the U.S. naval blockade, raising the prospect of a direct confrontation with the U.S. Navy. • Later in the show—Israel has launched…",
           "category": "geopolitics",
           "topics": [
@@ -2774,19 +3029,8 @@
           "date": "2026-12-15",
           "minutes": 23,
           "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/nGrg6R6G2ZFF4EPX.mp3?u=1797332837",
           "blurb": "In this episode of The President’s Daily Brief: • First up—new reporting on a foiled Iranian-backed plot targeting a British air base used by American forces reveals how Tehran is expanding its covert war beyond the Middle East, prompting heightened security measures at U.S…",
-          "category": "geopolitics",
-          "topics": [
-            "geopolitics"
-          ],
-          "tags": []
-        },
-        {
-          "title": "PDB Afternoon Bulletin | December 14th, 2026: Iran Strikes U.S. Military Base & Putin Returns to the G20",
-          "date": "2026-12-14",
-          "minutes": 14,
-          "url": "",
-          "blurb": "In this episode of The PDB Afternoon Bulletin: • First up—Iran has launched a fresh attack targeting American military operations in Kuwait, even as Saudi Arabia is privately urging President Trump to de-escalate the conflict with Tehran. • Later in the show—Russian President…",
           "category": "geopolitics",
           "topics": [
             "geopolitics"
