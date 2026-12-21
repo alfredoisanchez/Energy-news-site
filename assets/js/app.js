@@ -421,7 +421,6 @@
       ["index.html", "Home", "home"],
       ["briefing.html", "Briefing", "briefing"],
       ["news.html", "News", "news"],
-      ["articles.html", "Analysis", "articles"],
       ["world.html", "World", "world"],
       ["podcasts.html", "Podcasts", "podcasts"],
       ["library.html", "Library", "library"],
@@ -449,7 +448,7 @@
     // Phone layout: an iOS-style tab bar along the bottom of the screen.
     const TABS = [
       ["index.html", "Today", ["home", "briefing", "about"], '<path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/>'],
-      ["news.html", "News", ["news", "articles", "world"], '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 12.5h8M8 16h5"/>'],
+      ["news.html", "News", ["news", "world"], '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 12.5h8M8 16h5"/>'],
       ["podcasts.html", "Podcasts", ["podcasts", "show"], '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/>'],
       ["search.html", "Search", ["search"], '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'],
       ["library.html", "Library", ["library"], '<path d="M6 3.5h12v17l-6-4-6 4z"/>'],
@@ -483,7 +482,7 @@
       <div>
         <h4>Explore</h4>
         <a href="news.html?type=news">Latest news</a>
-        <a href="articles.html">Analysis</a>
+        <a href="news.html?type=analysis">Analysis</a>
         <a href="world.html">World</a>
         <a href="podcasts.html">Podcasts</a>
         <a href="library.html">Your library</a>
@@ -1231,11 +1230,10 @@
   if (page === "briefing") Promise.all([loadFeed(), loadPodcasts()]).then(([feed]) => renderBriefing(feed));
   if (page === "search") Promise.all([loadFeed(), loadPodcasts()]).then(([feed]) => renderSearch(feed));
   applySaved();
-  if (["home", "news", "articles", "world", "about"].includes(page)) {
+  if (["home", "news", "world", "about"].includes(page)) {
     Promise.all([loadFeed(), ["home", "about", "world"].includes(page) ? loadPodcasts() : null]).then(([feed]) => {
       if (page === "home") renderHome(feed);
       if (page === "news") renderListing(feed, null);
-      if (page === "articles") renderListing(feed, "analysis");
       if (page === "world") {
         $("#world-episodes").innerHTML = latestEpisodes(isWorldShow).slice(0, 4).map(episodeRow).join("");
         renderListing(feed, "world");

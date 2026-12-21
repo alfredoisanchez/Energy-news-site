@@ -11,7 +11,7 @@ No build step: host it on GitHub Pages / Netlify as-is.
 | `index.html` | Top analysis story, latest news, more analysis, latest podcast episodes, topics |
 | `news.html` | Every story with search, topic chips, a News / Analysis toggle and a source filter (`?cat=solar&type=news&source=Utility%20Dive&q=grid`) |
 | `world.html` | Geopolitics & international development (think tanks and outlets listed under "World" in `SOURCES`) |
-| `articles.html` | Analysis only (Carbon Brief, EIA Today in Energy, CTVC by Sightline Climate, Canary Media) |
+| `articles.html` | Redirects to `news.html?type=analysis` (analysis now lives on the News page) |
 | `podcasts.html` | Latest episodes from the energy podcasts in `assets/data/podcasts.json`, playable through Spotify's embedded player |
 | `show.html?id=…` | One show: details and every episode it has published, searchable by word, year and topic |
 | `briefing.html` | Today in energy: the 5 biggest developments (ranked by how many publications covered them, recency and topic; no AI), with "also covered by", related stories, a matching podcast episode, today's themes and read progress |
