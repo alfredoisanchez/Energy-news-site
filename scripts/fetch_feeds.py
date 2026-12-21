@@ -45,19 +45,11 @@ SOURCES = [
     {"name": "EIA Today in Energy", "site": "https://www.eia.gov/todayinenergy/", "feed": ["https://www.eia.gov/rss/todayinenergy.xml", "https://www.eia.gov/todayinenergy/rss.php"], "kind": "analysis"},
     {"name": "CTVC by Sightline Climate", "site": "https://www.ctvc.co/", "feed": "https://www.ctvc.co/rss/", "kind": "analysis"},
     {"name": "Canary Media", "site": "https://www.canarymedia.com/", "feed": "https://www.canarymedia.com/rss.rss", "kind": "analysis"},
-    # Grid operators, markets and infrastructure
-    {"name": "PJM Inside Lines", "site": "https://insidelines.pjm.com/", "kind": "news",
-     "feed": ["https://insidelines.pjm.com/feed/"]},
-    {"name": "CAISO Energy Matters", "site": "https://energymatters.caiso.com/", "kind": "news",
-     "feed": ["https://energymatters.caiso.com/feed/"]},
-    {"name": "RTO Insider", "site": "https://www.rtoinsider.com/", "kind": "news",
-     "feed": ["https://www.rtoinsider.com/feed/", "https://www.rtoinsider.com/rss"]},
+    # Power, markets and infrastructure
     {"name": "POWER Magazine", "site": "https://www.powermag.com/", "kind": "news",
      "feed": ["https://www.powermag.com/feed/"]},
     {"name": "Latitude Media", "site": "https://www.latitudemedia.com/", "kind": "analysis",
      "feed": ["https://www.latitudemedia.com/feed", "https://www.latitudemedia.com/rss.xml", "https://www.latitudemedia.com/feed.xml"]},
-    {"name": "Heatmap", "site": "https://heatmap.news/", "kind": "analysis",
-     "feed": ["https://heatmap.news/rss", "https://heatmap.news/feed", "https://heatmap.news/rss.xml"]},
     # Data centers and demand
     {"name": "Data Center Dynamics", "site": "https://www.datacenterdynamics.com/", "kind": "news",
      "feed": ["https://www.datacenterdynamics.com/en/rss/", "https://www.datacenterdynamics.com/rss/"],
@@ -66,11 +58,6 @@ SOURCES = [
     {"name": "MINING.COM", "site": "https://www.mining.com/", "kind": "news",
      "feed": ["https://www.mining.com/feed/"],
      "require": r"(?i)lithium|cobalt|nickel|graphite|copper|rare earth|critical mineral|uranium|battery|batteries|manganese|vanadium"},
-    # Latin America
-    {"name": "Energía Estratégica", "site": "https://www.energiaestrategica.com/", "kind": "news",
-     "feed": ["https://www.energiaestrategica.com/feed/"], "tags": ["Latin America"]},
-    {"name": "BNamericas", "site": "https://www.bnamericas.com/", "kind": "news",
-     "feed": ["https://www.bnamericas.com/en/rss/news", "https://www.bnamericas.com/feed/en/news"], "tags": ["Latin America"]},
     # World: geopolitics
     {"name": "Foreign Affairs", "site": "https://www.foreignaffairs.com/", "kind": "world", "category": "geopolitics",
      "feed": ["https://www.foreignaffairs.com/rss.xml"]},

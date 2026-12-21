@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Gridbase">
-  <link rel="stylesheet" href="assets/css/styles.css?v=202612202134">
+  <link rel="stylesheet" href="assets/css/styles.css?v=202612211508">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body data-page="podcasts">
@@ -29,15 +29,22 @@
       <ul class="episodes" id="episodes"></ul>
     </div>
   </section>
-  <section class="section" data-tab="browse" data-tab-label="Browse episodes" id="episode-browser">
+  <section class="section" data-tab="browse" data-tab-label="Search all episodes" id="episode-browser">
     <div class="wrap">
       <div class="toolbar">
         <div class="toolbar-row">
-          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ep-search" type="search" placeholder="Search episodes… e.g. ERCOT battery economics" aria-label="Search episodes"></label>
-          <select id="ep-topic" class="select" aria-label="Topic"></select>
-          <select id="ep-show" class="select" aria-label="Show"></select>
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ep-search" type="search" placeholder="Search every episode… a guest, company, technology or place" aria-label="Search every episode"></label>
         </div>
-        <div class="count"><span id="ep-count" aria-live="polite"></span> from the last 10 episodes of every show</div>
+        <div class="toolbar-row ep-filters">
+          <select id="ep-show" class="select" aria-label="Show"></select>
+          <select id="ep-topic" class="select" aria-label="Topic"></select>
+          <select id="ep-year" class="select" aria-label="Year"></select>
+          <select id="ep-sort" class="select" aria-label="Sort"><option value="relevance">Best match</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select>
+        </div>
+        <div class="chips ep-hints">
+          <button class="chip" data-hint="nuclear">nuclear</button><button class="chip" data-hint="ERCOT">ERCOT</button><button class="chip" data-hint="data center">data centers</button><button class="chip" data-hint="hydrogen">hydrogen</button><button class="chip" data-hint="geothermal">geothermal</button><button class="chip" data-hint="China">China</button><button class="chip" data-hint="transmission">transmission</button>
+        </div>
+        <div class="count"><span id="ep-count" aria-live="polite"></span></div>
       </div>
       <ul class="ep-list" id="ep-results"></ul>
     </div>
@@ -53,7 +60,7 @@
     </div>
   </section>
 </main>
-<script src="assets/js/data.js?v=202612202134"></script>
-<script src="assets/js/app.js?v=202612202134"></script>
+<script src="assets/js/data.js?v=202612211508"></script>
+<script src="assets/js/app.js?v=202612211508"></script>
 </body>
 </html>

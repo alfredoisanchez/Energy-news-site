@@ -6,8 +6,10 @@ For each show:
      (iTunes Search API, no key) by matching the show name, and save it. To pin a feed by hand,
      set "feed" yourself and it will be used as-is.
   2. Read the feed: the newest episode goes in "latest" (title, date, length, cover, show notes) and
-     the last 10 go in "episodes" (title, date, length, link, short blurb, topics and tags) for search.
+     the last 10 go in "episodes" (title, date, length, link, short blurb, topics and tags).
   3. Store the show's cover from Spotify in "artwork" (small, reliable image; used first on the site).
+  4. Every episode in the feed goes into the searchable archive, assets/data/episodes.json. The archive
+     is merged with the previous one, so episodes stay listed after a feed stops carrying them.
 If anything fails for a show, its previous details are kept. Standard library only.
 """
 import html
@@ -23,12 +25,14 @@ from pathlib import Path
 from taxonomy import classify
 
 OUT = Path(__file__).resolve().parent.parent / "assets" / "data" / "podcasts.json"
+ARCHIVE = OUT.with_name("episodes.json")
+TEXT_KEPT = 600  # characters of show notes kept per archived episode, for search
 UA = {"User-Agent": "Mozilla/5.0 (compatible; GridbaseFeedReader/1.0)"}
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
 
 
-def get(url, timeout=30):
+def get(url, timeout=60):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
         return r.read()
 
@@ -86,8 +90,8 @@ def plain(text):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text or ""))).strip()
 
 
-def recent_episodes(feed_url):
-    """The newest episodes in a feed, newest first, plus the show's image."""
+def feed_episodes(feed_url):
+    """Every episode in a feed, newest first, each with its show notes and audio file."""
     root = ET.fromstring(get(feed_url))
     channel = root.find("channel")
     show_img = ""
@@ -107,22 +111,56 @@ def recent_episodes(feed_url):
                       or it.findtext(f"{ITUNES}summary") or "")
         el = it.find(f"{ITUNES}image")
         image = (el.get("href") if el is not None else "") or show_img
+        enc = it.find("enclosure")
+        audio = (enc.get("url") or "").strip() if enc is not None else ""
         link = (it.findtext("link") or "").strip()
         category, topics, tags = classify(title, notes[:1500])
         episodes.append({
             "title": title, "date": d, "minutes": duration_minutes(it.findtext(f"{ITUNES}duration")),
             "url": link if link.startswith("https://") else "",
+            "audio": audio if audio.startswith("https://") else "",
             "blurb": notes if len(notes) <= 280 else notes[:280].rsplit(" ", 1)[0].rstrip(",.;:") + "…",
             "notes": notes[:4000], "image": image if image.startswith("https://") else "",
             "category": category, "topics": topics, "tags": tags,
         })
     episodes.sort(key=lambda e: e["date"], reverse=True)
-    return episodes[:EPISODES_KEPT]
+    return episodes
+
+
+def archive_entry(show_id, ep):
+    """Compact archive record: short keys keep episodes.json small."""
+    text = ep["notes"] if len(ep["notes"]) <= TEXT_KEPT else ep["notes"][:TEXT_KEPT].rsplit(" ", 1)[0] + "…"
+    rec = {"s": show_id, "t": ep["title"], "d": ep["date"]}
+    if ep["minutes"]:
+        rec["m"] = ep["minutes"]
+    if ep["url"]:
+        rec["u"] = ep["url"]
+    if ep["audio"]:
+        rec["a"] = ep["audio"]
+    if text:
+        rec["x"] = text
+    if ep["topics"]:
+        rec["k"] = ep["topics"]
+    if ep["tags"]:
+        rec["g"] = ep["tags"]
+    return rec
+
+
+def merge_archive(old, fresh_by_show):
+    """Fresh feed episodes replace the archived copies; archived episodes a feed no longer carries stay."""
+    key = lambda r: (r["s"], r["t"].casefold(), r["d"])
+    merged = {key(r): r for r in old if r.get("s") and r.get("t") and r.get("d")}
+    for recs in fresh_by_show.values():
+        for r in recs:
+            merged[key(r)] = r
+    return sorted(merged.values(), key=lambda r: (r["d"], r["s"], r["t"]), reverse=True)
 
 
 def main():
     data = json.loads(OUT.read_text())
     before = json.dumps(data["shows"])
+    archive = json.loads(ARCHIVE.read_text()) if ARCHIVE.exists() else {}
+    fresh = {}
     for show in data["shows"]:
         try:
             show["artwork"] = spotify_cover(show["spotifyId"]) or show.get("artwork", "")
@@ -133,8 +171,9 @@ def main():
                 show["feed"] = find_feed(show) or ""
                 print(f"{show['name']}: feed {'found ' + show['feed'] if show['feed'] else 'NOT FOUND'}")
             if show["feed"]:
-                eps = recent_episodes(show["feed"])
+                eps = feed_episodes(show["feed"])
                 if eps:
+                    fresh[show["spotifyId"]] = [archive_entry(show["spotifyId"], e) for e in eps]
                     ep, old = eps[0], show.get("latest", {})
                     new = {k: ep[k] for k in ("title", "date", "minutes", "url", "notes")}
                     new["image"] = ep["image"] or old.get("image", "")
@@ -142,15 +181,27 @@ def main():
                         new.update(summary=old.get("summary", ""), summaryFor=old["summaryFor"])
                     show["latest"] = new
                     # Recent episodes for browsing and search (short blurb, no full notes).
-                    show["episodes"] = [{k: v for k, v in e.items() if k not in ("notes", "image")} for e in eps]
-                    print(f"OK   {show['name']}: {len(eps)} episodes, newest {ep['date']} {ep['title'][:60]}")
+                    show["episodes"] = [{k: v for k, v in e.items() if k not in ("notes", "image")}
+                                        for e in eps[:EPISODES_KEPT]]
+                    print(f"OK   {show['name']}: {len(eps)} episodes in feed, newest {ep['date']} {ep['title'][:60]}")
                 else:
                     print(f"FAIL {show['name']}: no episodes in feed")
         except Exception as exc:
             print(f"FAIL {show['name']}: {type(exc).__name__}: {exc}"[:200])
+    from datetime import datetime
+    now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    ids = {s["spotifyId"] for s in data["shows"]}
+    old_eps = [r for r in archive.get("episodes", []) if r.get("s") in ids]  # drop shows no longer listed
+    episodes = merge_archive(old_eps, fresh)
+    if episodes != archive.get("episodes"):
+        counts = {}
+        for r in episodes:
+            counts[r["s"]] = counts.get(r["s"], 0) + 1
+        ARCHIVE.write_text(json.dumps({"updatedAt": now, "counts": counts, "episodes": episodes},
+                                      ensure_ascii=False, separators=(",", ":")) + "\n")
+        print(f"Saved episodes.json: {len(episodes)} episodes")
     if json.dumps(data["shows"]) != before:
-        from datetime import datetime
-        data["updatedAt"] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+        data["updatedAt"] = now
         OUT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
         print("Saved podcasts.json")
     else:

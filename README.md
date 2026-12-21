@@ -13,6 +13,7 @@ No build step: host it on GitHub Pages / Netlify as-is.
 | `world.html` | Geopolitics & international development (think tanks and outlets listed under "World" in `SOURCES`) |
 | `articles.html` | Analysis only (Carbon Brief, EIA Today in Energy, CTVC by Sightline Climate, Canary Media) |
 | `podcasts.html` | Latest episodes from the energy podcasts in `assets/data/podcasts.json`, playable through Spotify's embedded player |
+| `show.html?id=…` | One show: details and every episode it has published, searchable by word, year and topic |
 | `briefing.html` | Today in energy: the 5 biggest developments (ranked by how many publications covered them, recency and topic; no AI), with "also covered by", related stories, a matching podcast episode, today's themes and read progress |
 | `search.html` | One search box across every story and podcast episode (every word must match, e.g. "ERCOT battery") |
 | `library.html` | Your saved stories and episodes, with notes and Export; saved only in the visitor's browser |
@@ -44,6 +45,15 @@ is summarized once. Needs an `ANTHROPIC_API_KEY` repository secret (Settings →
 without it, episodes show no summary.
 
 **Site name, description, topics** — `SITE` and `CATEGORIES` in `assets/js/data.js`.
+
+## Episode archive
+
+`scripts/fetch_podcasts.py` saves **every** episode in each show's feed to `assets/data/episodes.json`
+(title, date, length, links, audio file, the first 600 characters of the show notes, topics and tags).
+Each run merges with the previous archive, so episodes stay listed after a feed stops carrying them.
+The Podcasts page's "Search all episodes" tab and the site search read this file: every query word must
+appear, title matches rank first, and filters for show, topic and year are kept in the URL so searches
+can be shared. Episodes with an audio file play right on the page.
 
 ## App
 

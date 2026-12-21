@@ -473,3 +473,35 @@ body.is-offline::before { content: "You're offline: showing the stories saved on
 .bt-text span { color: var(--muted); font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bt-go { flex: none; font-weight: 700; color: var(--accent); }
 .brief-teaser-wrap + .podcast-top, .brief-teaser-wrap ~ .tabbar { margin-top: 16px; }
+
+/* ---------- episode database & show pages ---------- */
+.ep-filters { flex-wrap: wrap; }
+.ep-filters .select { flex: 1 1 150px; min-width: 0; }
+.ep-hints { margin-top: 4px; }
+.ep-item mark, .search-group mark { background: color-mix(in srgb, var(--accent) 22%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; }
+.ep-art-link { flex: none; align-self: flex-start; }
+.ep-item .show-link, .episode .show-link { color: inherit; font-weight: 600; text-decoration: none; }
+.ep-item .show-link:hover, .episode .show-link:hover { color: var(--accent); }
+.audio-slot:empty { display: none; }
+.audio-slot audio { width: 100%; max-width: 560px; height: 40px; }
+.more-wrap { list-style: none; padding: 22px 0; text-align: center; }
+.show-page { padding-top: 28px; padding-bottom: 56px; }
+.show-hero { display: flex; gap: 24px; align-items: flex-start; margin-bottom: 28px; }
+.show-hero > .show-mono { width: 132px; height: 132px; font-size: 2rem; border-radius: 18px; flex: none; }
+.show-hero > .show-mono img { width: 100%; height: 100%; }
+.show-hero-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.show-hero h1 { margin: 0; font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.15; }
+.show-hero p { margin: 0; color: var(--muted); max-width: 68ch; }
+.show-hero .meta a { color: inherit; }
+.show-stats { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: .95rem; }
+.show-stats b { color: var(--text); }
+.show-topics .chip span { opacity: .6; margin-left: 4px; font-weight: 500; }
+.band-search { display: flex; gap: 8px; margin: 4px 0 12px; max-width: 420px; }
+.band-search input { flex: 1; min-width: 0; padding: 10px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #fff; font: inherit; }
+.band-search input::placeholder { color: #9fb0aa; }
+@media (max-width: 600px) {
+  .show-hero { flex-direction: column; gap: 16px; }
+  .show-hero > .show-mono { width: 96px; height: 96px; }
+  .ep-item { gap: 12px; }
+}
+.ep-item .row-meta { flex-wrap: wrap; row-gap: 6px; }

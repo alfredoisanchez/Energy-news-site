@@ -92,6 +92,7 @@
 
   /* ---------- podcasts (Spotify) ---------- */
   const spotifyShow = (id) => `https://open.spotify.com/show/${encodeURIComponent(id)}`;
+  const showPage = (s) => `show.html?id=${encodeURIComponent(s.spotifyId)}`;
   const initials = (name) =>
     name.split(/[\s:]+/).filter((w) => w && !/^(the|with|and|of|a)$/i.test(w)).slice(0, 2).map((w) => w[0].toUpperCase()).join("");
   // Play loads Spotify's player for the whole show, which always starts on its newest episode.
@@ -114,7 +115,7 @@
       <div class="show-top">
         ${artwork(s)}
         <div>
-          <h3><a href="${spotifyShow(s.spotifyId)}" ${newTab}>${esc(s.name)}</a></h3>
+          <h3><a href="${showPage(s)}">${esc(s.name)}</a></h3>
           <div class="byline">${esc(s.publisher)}</div>
         </div>
       </div>
@@ -127,7 +128,7 @@
       <div class="embed-slot"></div>
       <div class="show-actions">
         ${playBtn(s)}
-        <a class="btn-ghost btn-sm" href="${spotifyShow(s.spotifyId)}" ${newTab}>Open in Spotify ↗</a>
+        <a class="btn-ghost btn-sm" href="${showPage(s)}">All episodes →</a>
       </div>
     </article>`;
   }
@@ -142,7 +143,7 @@
     return `<li class="episode" data-embed-host style="--c:${cat(s.category).color}">
       ${artwork(s)}
       <div class="episode-info">
-        <div class="meta"><span>${esc(s.name)}</span><span>${fmtDate(s.latest.date)}</span>${s.latest.minutes ? `<span>${mins(s.latest.minutes)}</span>` : ""}${saveBtn(episodeEntry(s, s.latest))}</div>
+        <div class="meta"><a class="show-link" href="${showPage(s)}">${esc(s.name)}</a><span>${fmtDate(s.latest.date)}</span>${s.latest.minutes ? `<span>${mins(s.latest.minutes)}</span>` : ""}${saveBtn(episodeEntry(s, s.latest))}</div>
         <h3>${esc(s.latest.title)}</h3>
         ${epSummary(s)}
         <div class="embed-slot"></div>
@@ -151,17 +152,37 @@
     </li>`;
   }
 
-  // One recent episode of a show, for browsing and search results.
-  function episodeItem(s, ep) {
+  // Highlight query words in plain text (escaped piece by piece, so markup can't sneak in).
+  const reEsc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  function hl(text, words) {
+    if (!words || !words.length || !text) return esc(text);
+    const re = new RegExp(`(${words.map(reEsc).join("|")})`, "gi");
+    return String(text).split(re).map((part, i) => (i % 2 ? `<mark>${esc(part)}</mark>` : esc(part))).join("");
+  }
+  // For a long description, show the passage around the first match instead of the opening.
+  function snippet(ep, words) {
+    const text = ep.text || ep.blurb || "";
+    if (!words || !words.length || text.length <= 280) return ep.blurb || text;
+    const low = text.toLowerCase();
+    const at = Math.min(...words.map((w) => { const i = low.indexOf(w); return i < 0 ? Infinity : i; }));
+    if (!isFinite(at) || at < 200) return ep.blurb || text.slice(0, 280) + "…";
+    const from = text.lastIndexOf(" ", at - 90) + 1;
+    return "…" + text.slice(from, from + 280).replace(/\s+\S*$/, "") + "…";
+  }
+
+  // One episode of a show, for browsing, show pages and search results.
+  function episodeItem(s, ep, words = [], showName = true) {
     return `<li class="ep-item" style="--c:${cat(s.category).color}">
-      ${artwork(s)}
+      ${showName ? `<a href="${showPage(s)}" class="ep-art-link" aria-label="${esc(s.name)}: all episodes">${artwork(s)}</a>` : ""}
       <div>
-        <div class="meta"><span>${esc(s.name)}</span><span>${fmtDate(ep.date)}</span>${ep.minutes ? `<span>${mins(ep.minutes)}</span>` : ""}</div>
-        <h3>${esc(ep.title)}</h3>
-        ${ep.blurb ? `<p class="ep-blurb">${esc(ep.blurb)}</p>` : ""}
-        <div class="row-meta">${ep.category && ep.category !== "general" ? tag(ep.category) : ""}${mtags(ep)}</div>
+        <div class="meta">${showName ? `<a class="show-link" href="${showPage(s)}">${esc(s.name)}</a>` : ""}<span>${fmtDate(ep.date)}</span>${ep.minutes ? `<span>${mins(ep.minutes)}</span>` : ""}</div>
+        <h3>${hl(ep.title, words)}</h3>
+        ${snippet(ep, words) ? `<p class="ep-blurb">${hl(snippet(ep, words), words)}</p>` : ""}
+        <div class="row-meta">${(ep.topics || []).filter((k) => k !== "general").slice(0, 3).map(tag).join("")}${mtags(ep)}</div>
+        <div class="audio-slot"></div>
         <div class="show-actions">
-          <a class="btn btn-sm" href="${esc(ep.url || spotifySearch(s, ep))}">Listen ↗</a>
+          ${ep.audio ? `<button class="btn btn-sm play-audio" data-audio="${esc(ep.audio)}" data-title="${esc(ep.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play</button>` : ""}
+          ${ep.url ? `<a class="${ep.audio ? "btn-ghost" : "btn"} btn-sm" href="${esc(ep.url)}">Episode page ↗</a>` : ""}
           <a class="btn-ghost btn-sm" href="${esc(spotifySearch(s, ep))}">Find on Spotify ↗</a>
           ${saveBtn(episodeEntry(s, ep))}
         </div>
@@ -170,6 +191,61 @@
   }
   const allEpisodes = () => SHOWS.flatMap((s) => (s.episodes && s.episodes.length ? s.episodes : [s.latest]).map((ep) => ({ s, ep })))
     .sort((a, b) => String(b.ep.date).localeCompare(String(a.ep.date)));
+
+  // The full episode archive (assets/data/episodes.json): every episode of every show we list.
+  let ARCHIVE = null;
+  const trimBlurb = (t) => (t.length <= 280 ? t : t.slice(0, 280).replace(/\s+\S*$/, "").replace(/[,.;:]$/, "") + "…");
+  async function loadArchive() {
+    if (ARCHIVE) return ARCHIVE;
+    let recs = [];
+    try {
+      const res = await fetch("assets/data/episodes.json", { cache: "no-cache" });
+      if (res.ok) recs = (await res.json()).episodes || [];
+    } catch (e) {}
+    const byId = new Map(SHOWS.map((s) => [s.spotifyId, s]));
+    const list = recs.length
+      ? recs.filter((r) => byId.has(r.s)).map((r) => {
+          const s = byId.get(r.s), text = r.x || "";
+          return { s, ep: { title: r.t, date: r.d, minutes: r.m || 0, url: r.u || "", audio: r.a || "", text,
+            blurb: trimBlurb(text), topics: r.k || [], tags: r.g || [], category: (r.k || [])[0] || s.category } };
+        })
+      : allEpisodes().map(({ s, ep }) => ({ s, ep: { ...ep, text: ep.blurb || "" } }));
+    list.forEach((e) => {
+      e.titleLow = e.ep.title.toLowerCase();
+      e.hay = [e.ep.title, e.ep.text, e.s.name, e.s.publisher, ...e.ep.topics.map((t) => cat(t).label), ...e.ep.tags].join(" ").toLowerCase();
+    });
+    return (ARCHIVE = list.sort((a, b) => String(b.ep.date).localeCompare(String(a.ep.date))));
+  }
+  const queryWords = (q) => q.toLowerCase().replace(/["“”]/g, " ").split(/\s+/).filter(Boolean);
+  // Every word must appear; titles count more than descriptions, and the whole phrase in a title most.
+  function rankEpisodes(list, q) {
+    const words = queryWords(q);
+    if (!words.length) return list;
+    const phrase = words.join(" ");
+    return list.filter((e) => words.every((w) => e.hay.includes(w)))
+      .map((e) => {
+        let score = words.reduce((n, w) => n + (e.titleLow.includes(w) ? 3 : 1), 0);
+        if (words.length > 1 && e.titleLow.includes(phrase)) score += 5;
+        else if (words.length > 1 && e.hay.includes(phrase)) score += 2;
+        return { e, score };
+      })
+      .sort((a, b) => b.score - a.score || String(b.e.ep.date).localeCompare(String(a.e.ep.date)))
+      .map((x) => x.e);
+  }
+
+  // Play button: an audio player in place; starting one pauses any other.
+  function wireAudio() {
+    document.addEventListener("click", (e) => {
+      const b = e.target.closest(".play-audio");
+      if (!b) return;
+      const slot = b.closest("li, article").querySelector(".audio-slot");
+      slot.innerHTML = `<audio controls autoplay preload="none" src="${esc(b.dataset.audio)}" aria-label="${esc(b.dataset.title)}"></audio>`;
+      b.remove();
+    });
+    document.addEventListener("play", (e) => {
+      document.querySelectorAll("audio").forEach((a) => { if (a !== e.target) a.pause(); });
+    }, true);
+  }
 
   let SHOWS = [];
   async function loadPodcasts() {
@@ -289,7 +365,6 @@
 
   /* ---------- search ---------- */
   const storyText = (i) => [i.title, i.summary, i.author, i.source, ...(i.topics || []).map((t) => cat(t).label), ...(i.tags || [])].join(" ").toLowerCase();
-  const episodeText = (s, ep) => [ep.title, ep.blurb, s.name, s.publisher, ...(ep.topics || []).map((t) => cat(t).label), ...(ep.tags || [])].join(" ").toLowerCase();
   // Every word of the query must appear somewhere (e.g. "ercot battery").
   const matches = (text, q) => q.split(/\s+/).filter(Boolean).every((w) => text.includes(w));
 
@@ -438,25 +513,131 @@
     draw();
   }
 
-  function renderEpisodeBrowser() {
+  // A paged list: draws the first chunk, then "Show more" adds the next.
+  function pagedList(out, items, render, step = 30) {
+    let shown = 0;
+    const more = () => {
+      out.querySelector(".more-wrap")?.remove();
+      out.insertAdjacentHTML("beforeend", items.slice(shown, shown + step).map(render).join(""));
+      shown += step;
+      if (shown < items.length) {
+        out.insertAdjacentHTML("beforeend", `<li class="more-wrap"><button class="btn-ghost more-btn">Show more (${(items.length - shown).toLocaleString()} left)</button></li>`);
+        out.querySelector(".more-btn").addEventListener("click", more);
+      }
+    };
+    out.innerHTML = "";
+    more();
+  }
+  const years = (list) => [...new Set(list.map((e) => String(e.ep.date).slice(0, 4)))].filter(Boolean).sort().reverse();
+  const debounce = (fn, ms = 150) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+
+  // Episode database: search every episode, filter by show, topic and year, sort; state lives in the URL.
+  async function renderEpisodeBrowser() {
     const box = $("#episode-browser");
     if (!box) return;
-    const input = $("#ep-search"), topicSel = $("#ep-topic"), showSel = $("#ep-show"), out = $("#ep-results"), count = $("#ep-count");
-    const eps = allEpisodes();
-    const topicKeys = Object.keys(CATEGORIES).filter((k) => eps.some(({ ep }) => (ep.topics || []).includes(k)));
+    const input = $("#ep-search"), topicSel = $("#ep-topic"), showSel = $("#ep-show"), yearSel = $("#ep-year"),
+      sortSel = $("#ep-sort"), out = $("#ep-results"), count = $("#ep-count");
+    out.innerHTML = `<p class="empty">Loading the episode archive…</p>`;
+    const eps = await loadArchive();
+    const topicKeys = Object.keys(CATEGORIES).filter((k) => k !== "general" && eps.some(({ ep }) => ep.topics.includes(k)));
     topicSel.innerHTML = `<option value="all">All topics</option>` + topicKeys.map((k) => `<option value="${k}">${esc(cat(k).label)}</option>`).join("");
-    showSel.innerHTML = `<option value="all">All shows</option>` + SHOWS.map((s) => `<option value="${esc(s.spotifyId)}">${esc(s.name)}</option>`).join("");
+    const perShow = eps.reduce((m, e) => m.set(e.s.spotifyId, (m.get(e.s.spotifyId) || 0) + 1), new Map());
+    showSel.innerHTML = `<option value="all">All shows</option>` + [...SHOWS].sort((a, b) => a.name.localeCompare(b.name))
+      .map((s) => `<option value="${esc(s.spotifyId)}">${esc(s.name)} (${perShow.get(s.spotifyId) || 0})</option>`).join("");
+    yearSel.innerHTML = `<option value="all">Any year</option>` + years(eps).map((y) => `<option>${y}</option>`).join("");
     const params = new URLSearchParams(location.search);
     input.value = params.get("q") || "";
+    const pick = (sel, v) => { if (v && [...sel.options].some((o) => o.value === v)) sel.value = v; };
+    pick(topicSel, params.get("topic")); pick(showSel, params.get("show")); pick(yearSel, params.get("year")); pick(sortSel, params.get("sort"));
     const draw = () => {
-      const q = input.value.trim().toLowerCase();
-      const list = eps.filter(({ s, ep }) => (topicSel.value === "all" || (ep.topics || []).includes(topicSel.value))
-        && (showSel.value === "all" || s.spotifyId === showSel.value) && (!q || matches(episodeText(s, ep), q)));
-      out.innerHTML = list.slice(0, 120).map(({ s, ep }) => episodeItem(s, ep)).join("")
-        || `<p class="empty">No episodes match. Try fewer words or another topic.</p>`;
-      count.textContent = `${list.length} ${list.length === 1 ? "episode" : "episodes"}`;
+      const q = input.value.trim();
+      let list = eps.filter(({ s, ep }) => (topicSel.value === "all" || ep.topics.includes(topicSel.value))
+        && (showSel.value === "all" || s.spotifyId === showSel.value)
+        && (yearSel.value === "all" || String(ep.date).startsWith(yearSel.value)));
+      list = q && sortSel.value === "relevance" ? rankEpisodes(list, q) : (q ? rankEpisodes(list, q) : list).slice()
+        .sort((a, b) => (sortSel.value === "oldest" ? -1 : 1) * String(b.ep.date).localeCompare(String(a.ep.date)));
+      const words = queryWords(q);
+      if (list.length) pagedList(out, list, ({ s, ep }) => episodeItem(s, ep, words));
+      else out.innerHTML = `<p class="empty">No episodes match. Try fewer words, another spelling, or “All shows”.</p>`;
+      count.textContent = `${list.length.toLocaleString()} of ${eps.length.toLocaleString()} episodes`;
+      const url = new URL(location.href);
+      const set = (k, v, dflt) => (v && v !== dflt ? url.searchParams.set(k, v) : url.searchParams.delete(k));
+      set("q", q); set("topic", topicSel.value, "all"); set("show", showSel.value, "all"); set("year", yearSel.value, "all"); set("sort", sortSel.value, "relevance");
+      history.replaceState(history.state, "", url);
     };
-    [input, topicSel, showSel].forEach((el) => el.addEventListener("input", draw));
+    input.addEventListener("input", debounce(draw));
+    [topicSel, showSel, yearSel, sortSel].forEach((el) => el.addEventListener("change", draw));
+    box.addEventListener("click", (e) => {
+      const h = e.target.closest("[data-hint]");
+      if (h) { input.value = h.dataset.hint; draw(); }
+    });
+    draw();
+  }
+
+  // One show: its details and every episode, searchable.
+  async function renderShow() {
+    const box = $("#show-page");
+    const id = new URLSearchParams(location.search).get("id");
+    const s = SHOWS.find((x) => x.spotifyId === id);
+    if (!s) {
+      box.innerHTML = `<p class="empty">Show not found. <a href="podcasts.html#shows">See all shows</a>.</p>`;
+      return;
+    }
+    document.title = `${s.name} — all episodes — Gridbase`;
+    const eps = (await loadArchive()).filter((e) => e.s === s);
+    const ys = years(eps);
+    const topicCount = {};
+    eps.forEach(({ ep }) => ep.topics.forEach((t) => { if (t !== "general") topicCount[t] = (topicCount[t] || 0) + 1; }));
+    const topTopics = Object.entries(topicCount).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const hours = Math.round(eps.reduce((n, { ep }) => n + (ep.minutes || 0), 0) / 60);
+    box.innerHTML = `
+      <div class="show-hero" data-embed-host style="--c:${cat(s.category).color}">
+        ${artwork(s)}
+        <div class="show-hero-text">
+          <div class="meta"><a href="podcasts.html#${isWorldShow(s) ? "world-shows" : "shows"}">Podcasts</a><span>${esc(cat(s.category).label)}</span></div>
+          <h1>${esc(s.name)}</h1>
+          <div class="byline">${esc(s.publisher)}</div>
+          <p>${esc(s.description)}</p>
+          <div class="show-stats">
+            <span><b>${eps.length.toLocaleString()}</b> episodes</span>
+            ${ys.length ? `<span>${ys[ys.length - 1] === ys[0] ? ys[0] : `${ys[ys.length - 1]}–${ys[0]}`}</span>` : ""}
+            ${hours ? `<span><b>${hours.toLocaleString()}</b> hours</span>` : ""}
+          </div>
+          ${topTopics.length ? `<div class="chips show-topics">${topTopics.map(([k, n]) => `<button class="chip" data-topic="${k}" aria-pressed="false" style="--c:${cat(k).color}">${esc(cat(k).label)} <span>${n}</span></button>`).join("")}</div>` : ""}
+          <div class="embed-slot"></div>
+          <div class="show-actions">${playBtn(s, "Play latest on Spotify")}<a class="btn-ghost btn-sm" href="${spotifyShow(s.spotifyId)}">Follow on Spotify ↗</a></div>
+        </div>
+      </div>
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="show-q" type="search" placeholder="Search ${esc(s.name)}…" aria-label="Search this show's episodes"></label>
+          <select id="show-year" class="select" aria-label="Year"><option value="all">Any year</option>${ys.map((y) => `<option>${y}</option>`).join("")}</select>
+          <select id="show-sort" class="select" aria-label="Sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select>
+        </div>
+        <div class="count"><span id="show-count" aria-live="polite"></span></div>
+      </div>
+      <ul class="ep-list" id="show-episodes"></ul>`;
+    const input = $("#show-q"), yearSel = $("#show-year"), sortSel = $("#show-sort"), out = $("#show-episodes");
+    let topic = "";
+    const draw = () => {
+      const q = input.value.trim();
+      let list = eps.filter(({ ep }) => (yearSel.value === "all" || String(ep.date).startsWith(yearSel.value)) && (!topic || ep.topics.includes(topic)));
+      list = rankEpisodes(list, q);
+      if (!q || sortSel.value === "oldest") list = list.slice().sort((a, b) => (sortSel.value === "oldest" ? -1 : 1) * String(b.ep.date).localeCompare(String(a.ep.date)));
+      const words = queryWords(q);
+      if (list.length) pagedList(out, list, ({ ep }) => episodeItem(s, ep, words, false));
+      else out.innerHTML = `<p class="empty">No episodes match.</p>`;
+      $("#show-count").textContent = `${list.length.toLocaleString()} ${list.length === 1 ? "episode" : "episodes"}${topic ? ` about ${cat(topic).label}` : ""}`;
+    };
+    input.addEventListener("input", debounce(draw));
+    [yearSel, sortSel].forEach((el) => el.addEventListener("change", draw));
+    box.querySelector(".show-topics")?.addEventListener("click", (e) => {
+      const c = e.target.closest("[data-topic]");
+      if (!c) return;
+      topic = topic === c.dataset.topic ? "" : c.dataset.topic;
+      box.querySelectorAll(".show-topics .chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.topic === topic)));
+      draw();
+    });
     draw();
   }
 
@@ -467,8 +648,9 @@
     $("#recommended-world").innerHTML = SHOWS.filter(isWorldShow).map(showCard).join("");
   }
 
-  function renderSearch(feed) {
+  async function renderSearch(feed) {
     const input = $("#q"), out = $("#search-results");
+    const archive = await loadArchive();
     input.value = new URLSearchParams(location.search).get("q") || "";
     const draw = () => {
       const q = input.value.trim().toLowerCase();
@@ -482,7 +664,7 @@
         return;
       }
       const stories = feed.items.filter((i) => matches(storyText(i), q));
-      const eps = allEpisodes().filter(({ s, ep }) => matches(episodeText(s, ep), q));
+      const eps = rankEpisodes(archive, q), words = queryWords(q);
       out.innerHTML = `
         <section class="search-group">
           <div class="section-head"><h2>Stories <span class="count">${stories.length}</span></h2></div>
@@ -490,7 +672,9 @@
         </section>
         <section class="search-group">
           <div class="section-head"><h2>Podcast episodes <span class="count">${eps.length}</span></h2></div>
-          ${eps.length ? `<ul class="ep-list">${eps.slice(0, 30).map(({ s, ep }) => episodeItem(s, ep)).join("")}</ul>` : `<p class="empty">No podcast episodes match “${esc(input.value)}”.</p>`}
+          ${eps.length ? `<ul class="ep-list">${eps.slice(0, 30).map(({ s, ep }) => episodeItem(s, ep, words)).join("")}</ul>
+            ${eps.length > 30 ? `<p><a class="btn-ghost" href="podcasts.html?q=${encodeURIComponent(input.value.trim())}#browse">See all ${eps.length.toLocaleString()} episodes →</a></p>` : ""}`
+            : `<p class="empty">No podcast episodes match “${esc(input.value)}”.</p>`}
         </section>`;
     };
     input.addEventListener("input", draw);
@@ -871,6 +1055,8 @@
   setupApp();
   setupTabs();
   wireEmbeds();
+  wireAudio();
+  if (page === "show") loadPodcasts().then(renderShow);
   if (page === "podcasts") loadPodcasts().then(renderPodcasts);
   if (page === "library") renderLibrary();
   if (page === "briefing") Promise.all([loadFeed(), loadPodcasts()]).then(([feed]) => renderBriefing(feed));

@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Gridbase">
-  <link rel="stylesheet" href="assets/css/styles.css?v=202612202134">
+  <link rel="stylesheet" href="assets/css/styles.css?v=202612211508">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body data-page="home">
@@ -29,7 +29,11 @@
         <div>
           <div class="meta" style="color:#34c58b">Listen</div>
           <h2>The best energy podcasts</h2>
-          <a class="btn" href="podcasts.html">All podcasts</a>
+          <form class="band-search" action="podcasts.html#browse" method="get" role="search">
+            <input type="search" name="q" placeholder="Search every episode…" aria-label="Search every podcast episode">
+            <button class="btn" type="submit">Search</button>
+          </form>
+          <a class="btn-ghost btn-sm" href="podcasts.html">All podcasts</a>
         </div>
         <ul class="episodes" id="latest-episodes"></ul>
       </div>
@@ -75,7 +79,7 @@
     </div>
   </section>
 </main>
-<script src="assets/js/data.js?v=202612202134"></script>
-<script src="assets/js/app.js?v=202612202134"></script>
+<script src="assets/js/data.js?v=202612211508"></script>
+<script src="assets/js/app.js?v=202612211508"></script>
 </body>
 </html>

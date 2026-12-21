@@ -2,9 +2,9 @@
  * Pages and data (headlines, podcasts) come from the network first so they stay fresh, and fall
  * back to the last copy when offline. Styles, scripts and icons are served from cache and refreshed
  * in the background. Bump VERSION to drop old caches. */
-const VERSION = "gridbase-v1";
+const VERSION = "gridbase-v2";
 const SHELL = ["./", "index.html", "briefing.html", "news.html", "articles.html", "world.html", "podcasts.html",
-  "library.html", "search.html", "about.html", "manifest.webmanifest", "assets/icons/icon-192.png"];
+  "library.html", "search.html", "show.html", "about.html", "manifest.webmanifest", "assets/icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

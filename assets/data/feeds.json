@@ -51,30 +51,6 @@
       "count": 12
     },
     {
-      "name": "PJM Inside Lines",
-      "site": "https://insidelines.pjm.com/",
-      "kind": "news",
-      "ok": false,
-      "count": 10,
-      "error": "https://insidelines.pjm.com/feed/: ParseError: mismatched tag: line 1, column 166"
-    },
-    {
-      "name": "CAISO Energy Matters",
-      "site": "https://energymatters.caiso.com/",
-      "kind": "news",
-      "ok": false,
-      "count": 0,
-      "error": "https://energymatters.caiso.com/feed/: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "RTO Insider",
-      "site": "https://www.rtoinsider.com/",
-      "kind": "news",
-      "ok": false,
-      "count": 0,
-      "error": "https://www.rtoinsider.com/feed/: no items | https://www.rtoinsider.com/rss: no items"
-    },
-    {
       "name": "POWER Magazine",
       "site": "https://www.powermag.com/",
       "kind": "news",
@@ -89,14 +65,6 @@
       "count": 10
     },
     {
-      "name": "Heatmap",
-      "site": "https://heatmap.news/",
-      "kind": "analysis",
-      "ok": false,
-      "count": 0,
-      "error": "https://heatmap.news/rss: HTTPError 404 | https://heatmap.news/feed: HTTPError 404 | https://heatmap.news/rss.xml: HTTPError 404"
-    },
-    {
       "name": "Data Center Dynamics",
       "site": "https://www.datacenterdynamics.com/",
       "kind": "news",
@@ -109,22 +77,6 @@
       "kind": "news",
       "ok": true,
       "count": 12
-    },
-    {
-      "name": "Energía Estratégica",
-      "site": "https://www.energiaestrategica.com/",
-      "kind": "news",
-      "ok": false,
-      "count": 0,
-      "error": "https://www.energiaestrategica.com/feed/: HTTPError 404"
-    },
-    {
-      "name": "BNamericas",
-      "site": "https://www.bnamericas.com/",
-      "kind": "news",
-      "ok": false,
-      "count": 0,
-      "error": "https://www.bnamericas.com/en/rss/news: HTTPError 404 | https://www.bnamericas.com/feed/en/news: HTTPError 404"
     },
     {
       "name": "Foreign Affairs",
@@ -1919,22 +1871,6 @@
       "tags": []
     },
     {
-      "title": "PJM’s Adam Keech Outlines Market Reform Road Map",
-      "url": "https://insidelines.pjm.com/pjms-adam-keech-outlines-market-reform-roadmap/",
-      "date": "2026-12-17T14:05:05+00:00",
-      "author": "Jeffrey Shields",
-      "summary": "Adam Keech, PJM Sr. Vice President – Market Services, issued the following statement today on PJM’s proposed road map for market reforms: The electricity market was designed to attract investment, keep the lights on and do so at…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "markets",
-      "topics": [
-        "markets"
-      ],
-      "tags": [
-        "PJM"
-      ]
-    },
-    {
       "title": "Global seaborne diesel exports recovered in October",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "date": "2026-12-17T14:00:00+00:00",
@@ -2334,23 +2270,6 @@
         "renewables"
       ],
       "tags": []
-    },
-    {
-      "title": "We Are at a Reliability Crossroads",
-      "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/",
-      "date": "2026-12-16T19:53:16+00:00",
-      "author": "Jeffrey Shields",
-      "summary": "For nearly a century, PJM Interconnection has fulfilled a singular mission: keep the lights on. That responsibility has guided every decision we make as operator of the electric grid for 67 million people across 13 states and the District…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "markets",
-      "topics": [
-        "markets",
-        "transmission"
-      ],
-      "tags": [
-        "PJM"
-      ]
     },
     {
       "title": "The Trump administration’s $4.8-billion bet on Fervo",
@@ -3034,37 +2953,6 @@
       "tags": []
     },
     {
-      "title": "America Can’t Delay Its Way Out of an Electricity Shortage",
-      "url": "https://insidelines.pjm.com/america-cant-delay-its-way-out-of-an-electricity-shortage/",
-      "date": "2026-12-09T20:53:28+00:00",
-      "author": "Jeffrey Shields",
-      "summary": "A single artificial intelligence data center campus can require a gigawatt of power. Operating at full capacity around the clock, it would consume almost as much electricity in a year as Washington, D.C., including its homes, businesses…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "datacenters",
-      "topics": [
-        "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "PJM Capacity Auction for 2029/2030 Delivery Year Opens",
-      "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
-      "date": "2026-12-09T14:21:21+00:00",
-      "author": "Jason McGovern",
-      "summary": "PJM Interconnection opened the bidding window today, Dec. 9, for its auction to procure capacity for the June 2029 to May 2030 Delivery Year. The bidding window will close on Dec. 15, and results will be reported on Dec. 22 after 4 p.m…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "markets",
-      "topics": [
-        "markets",
-        "transmission"
-      ],
-      "tags": [
-        "PJM"
-      ]
-    },
-    {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "date": "2026-12-09T14:00:00+00:00",
@@ -3244,23 +3132,6 @@
       "tags": []
     },
     {
-      "title": "Regulation Redesign Enters Final Phase",
-      "url": "https://insidelines.pjm.com/regulation-redesign-enters-final-phase/",
-      "date": "2026-12-02T17:06:11+00:00",
-      "author": "Jason McGovern",
-      "summary": "PJM has successfully launched the second and final phase of its Regulation Market Redesign, offering greater flexibility and reliability in operating the changing grid. PJM’s Regulation Redesign Phase 2 implementation went live on Dec. 1…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "policy",
-      "topics": [
-        "policy",
-        "markets"
-      ],
-      "tags": [
-        "PJM"
-      ]
-    },
-    {
       "title": "Nevada relies on neighboring states for its transport fuels",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
       "date": "2026-12-02T14:00:00+00:00",
@@ -3369,24 +3240,6 @@
       "tags": []
     },
     {
-      "title": "PJM Announces Governmental and Member Services Leadership Changes",
-      "url": "https://insidelines.pjm.com/pjm-announces-governmental-and-member-services-leadership-changes/",
-      "date": "2026-11-23T18:31:53+00:00",
-      "author": "Suzanne Herel",
-      "summary": "PJM Interconnection and CEO David Mills today announced leadership changes in Governmental and Member Services under Asim Z. Haque, Executive Vice President, Governmental and Member Services. Jason Stanek, previously Executive Director…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "policy",
-      "topics": [
-        "policy",
-        "transmission",
-        "markets"
-      ],
-      "tags": [
-        "PJM"
-      ]
-    },
-    {
       "title": "On AI Safety and Governance",
       "url": "https://cfrontherecord.podbean.com/e/on-ai-safety-and-governance/",
       "date": "2026-11-20T13:30:00+00:00",
@@ -3413,60 +3266,6 @@
         "fossil"
       ],
       "tags": []
-    },
-    {
-      "title": "PJM Board Approves Transmission Project Changes to Support Grid Reliability",
-      "url": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2/",
-      "date": "2026-11-18T18:56:18+00:00",
-      "author": "Suzanne Herel",
-      "summary": "The PJM Board of Managers has authorized changes in scope and cost to some baseline projects in its Regional Transmission Expansion Plan (RTEP) to help provide the most efficient, economical and reliable supply of power for the 67 million…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "transmission",
-      "topics": [
-        "transmission",
-        "markets"
-      ],
-      "tags": [
-        "PJM"
-      ]
-    },
-    {
-      "title": "PJM Plan Would Cut Interconnection Process Time in Half",
-      "url": "https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/",
-      "date": "2026-11-16T22:24:16+00:00",
-      "author": "Jeffrey Shields",
-      "summary": "PJM has developed a new process designed to cut in half the time it takes to study new power generation and transmission service for large electricity users, including data centers. The Fast Energization process reduces projected timelines…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "transmission",
-      "topics": [
-        "transmission",
-        "datacenters",
-        "markets"
-      ],
-      "tags": [
-        "PJM"
-      ]
-    },
-    {
-      "title": "PJM Proposes New Rules to Protect Grid Reliability as Data Center Demand Grows",
-      "url": "https://insidelines.pjm.com/pjm-proposes-new-rules-to-protect-grid-reliability-as-data-center-demand-grows/",
-      "date": "2026-11-16T21:31:15+00:00",
-      "author": "Suzanne Herel",
-      "summary": "A PJM proposal to FERC aims to ensure that data centers and other large computational loads remain connected to the grid and do not contribute to significant, unexpected load transfer events during transmission disturbances. The proposal…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "datacenters",
-      "topics": [
-        "datacenters",
-        "markets",
-        "transmission",
-        "policy"
-      ],
-      "tags": [
-        "PJM"
-      ]
     },
     {
       "title": "🌎 BAAJA blast off #322",
@@ -3509,24 +3308,6 @@
         "datacenters"
       ],
       "tags": []
-    },
-    {
-      "title": "PJM Accepts Fourth Expedited Interconnection Track Project",
-      "url": "https://insidelines.pjm.com/pjm-accepts-first-expedited-interconnection-track-projects/",
-      "date": "2026-11-10T18:27:23+00:00",
-      "author": "Jeffrey Shields",
-      "summary": "PJM has accepted a fourth project in a new, temporary process designed to get large generation resources online quickly to address the urgent growth in demand for electricity. In October, PJM accepted the first three proposals: two battery…",
-      "source": "PJM Inside Lines",
-      "kind": "news",
-      "category": "transmission",
-      "topics": [
-        "transmission",
-        "storage",
-        "markets"
-      ],
-      "tags": [
-        "PJM"
-      ]
     },
     {
       "title": "🌎 The blue wave lifts (some) climate tech #321",
