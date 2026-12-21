@@ -2,7 +2,7 @@
  * Pages and data (headlines, podcasts) come from the network first so they stay fresh, and fall
  * back to the last copy when offline. Styles, scripts and icons are served from cache and refreshed
  * in the background. Bump VERSION to drop old caches. */
-const VERSION = "gridbase-v2";
+const VERSION = "gridbase-v3";
 const SHELL = ["./", "index.html", "briefing.html", "news.html", "articles.html", "world.html", "podcasts.html",
   "library.html", "search.html", "show.html", "about.html", "manifest.webmanifest", "assets/icons/icon-192.png"];
 

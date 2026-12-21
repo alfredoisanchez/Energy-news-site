@@ -179,9 +179,8 @@
         <h3>${hl(ep.title, words)}</h3>
         ${snippet(ep, words) ? `<p class="ep-blurb">${hl(snippet(ep, words), words)}</p>` : ""}
         <div class="row-meta">${(ep.topics || []).filter((k) => k !== "general").slice(0, 3).map(tag).join("")}${mtags(ep)}</div>
-        <div class="audio-slot"></div>
         <div class="show-actions">
-          ${ep.audio ? `<button class="btn btn-sm play-audio" data-audio="${esc(ep.audio)}" data-title="${esc(ep.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play</button>` : ""}
+          ${ep.audio ? `<button class="btn btn-sm play-audio" data-audio="${esc(ep.audio)}" data-title="${esc(ep.title)}" data-show-name="${esc(s.name)}" data-art="${esc(s.artwork || s.latest?.image || "")}" data-href="${esc(showPage(s))}" data-minutes="${ep.minutes || 0}"><svg viewBox="0 0 24 24" aria-hidden="true" class="i-play"><path d="M8 5v14l11-7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="i-pause"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><span>Play</span></button>` : ""}
           ${ep.url ? `<a class="${ep.audio ? "btn-ghost" : "btn"} btn-sm" href="${esc(ep.url)}">Episode page ↗</a>` : ""}
           <a class="btn-ghost btn-sm" href="${esc(spotifySearch(s, ep))}">Find on Spotify ↗</a>
           ${saveBtn(episodeEntry(s, ep))}
@@ -233,18 +232,142 @@
       .map((x) => x.e);
   }
 
-  // Play button: an audio player in place; starting one pauses any other.
+  /* ---------- mini player (one shared audio element, docked above the tab bar) ---------- */
+  const PLAYER_KEY = "gridbase-player";
+  const clock = (t) => {
+    t = Math.max(0, Math.floor(t || 0));
+    const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), sec = String(t % 60).padStart(2, "0");
+    return h ? `${h}:${String(m).padStart(2, "0")}:${sec}` : `${m}:${sec}`;
+  };
+  const ICON_PLAY = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>`;
+  const ICON_PAUSE = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>`;
   function wireAudio() {
+    const audio = new Audio();
+    audio.preload = "metadata";
+    const el = document.createElement("div");
+    el.className = "miniplayer";
+    el.hidden = true;
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Now playing");
+    el.innerHTML = `
+      <div class="mp-progress" aria-hidden="true"><span></span></div>
+      <div class="mp-row">
+        <a class="mp-art"><img alt="" referrerpolicy="no-referrer" onerror="this.hidden=true"></a>
+        <button class="mp-text" aria-expanded="false" aria-label="Show player controls"><strong></strong><small></small></button>
+        <button class="mp-btn mp-back" aria-label="Back 15 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/><text x="12" y="16.5" text-anchor="middle" font-size="7" font-weight="700">15</text></svg></button>
+        <button class="mp-btn mp-toggle" aria-label="Play">${ICON_PLAY}</button>
+        <button class="mp-btn mp-fwd" aria-label="Forward 30 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2l5 4-5 4V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/><text x="12" y="16.5" text-anchor="middle" font-size="7" font-weight="700">30</text></svg></button>
+        <button class="mp-btn mp-close" aria-label="Close player"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="mp-more">
+        <span class="mp-cur">0:00</span>
+        <input class="mp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+        <span class="mp-left">-0:00</span>
+        <button class="mp-rate" aria-label="Playback speed">1×</button>
+      </div>`;
+    document.body.append(el);
+    const q = (c) => el.querySelector(c);
+    let cur = null, lastSave = 0, seeking = false;
+    const RATES = [1, 1.25, 1.5, 2, 0.8];
+
+    const save = () => {
+      if (!cur) return;
+      try { localStorage.setItem(PLAYER_KEY, JSON.stringify({ ...cur, t: audio.currentTime || cur.t || 0, rate: audio.playbackRate })); } catch (e) {}
+    };
+    const syncButtons = () => {
+      const playing = !audio.paused;
+      if (q(".mp-toggle").getAttribute("aria-label") !== (playing ? "Pause" : "Play")) {
+        q(".mp-toggle").innerHTML = playing ? ICON_PAUSE : ICON_PLAY;
+        q(".mp-toggle").setAttribute("aria-label", playing ? "Pause" : "Play");
+      }
+      document.querySelectorAll(".play-audio").forEach((b) => {
+        const on = cur && b.dataset.audio === cur.src;
+        b.classList.toggle("is-current", !!on);
+        b.classList.toggle("is-playing", !!on && playing);
+        const label = on ? (playing ? "Pause" : "Resume") : "Play", span = b.querySelector("span");
+        if (span.textContent !== label) span.textContent = label; // unchanged text: no DOM change, no observer loop
+      });
+      if ("mediaSession" in navigator) navigator.mediaSession.playbackState = playing ? "playing" : "paused";
+    };
+    const progress = () => {
+      const d = audio.duration || (cur?.minutes || 0) * 60, t = audio.currentTime || cur?.t || 0;
+      q(".mp-progress span").style.width = d ? `${Math.min(100, (t / d) * 100)}%` : "0";
+      q(".mp-cur").textContent = clock(t);
+      q(".mp-left").textContent = d ? "-" + clock(d - t) : "";
+      if (!seeking && d) q(".mp-seek").value = String(Math.round((t / d) * 1000));
+    };
+    function load(info, startAt = 0, autoplay = true) {
+      cur = { src: info.src, title: info.title, show: info.show, art: info.art, href: info.href, minutes: +info.minutes || 0, t: startAt };
+      audio.src = info.src;
+      audio.playbackRate = info.rate || 1;
+      q(".mp-rate").textContent = `${audio.playbackRate}×`;
+      q(".mp-text strong").textContent = info.title;
+      q(".mp-text small").textContent = info.show;
+      q(".mp-art").href = info.href || "podcasts.html";
+      const img = q(".mp-art img");
+      if (info.art) { img.src = info.art; img.hidden = false; } else img.hidden = true;
+      el.hidden = false;
+      document.body.classList.add("has-player");
+      if (startAt) audio.addEventListener("loadedmetadata", () => { audio.currentTime = startAt; progress(); }, { once: true });
+      if ("mediaSession" in navigator) {
+        navigator.mediaSession.metadata = new MediaMetadata({ title: info.title, artist: info.show, album: "Gridbase",
+          artwork: info.art ? [{ src: info.art, sizes: "300x300" }] : [] });
+      }
+      if (autoplay) audio.play().catch(() => {});
+      progress(); syncButtons(); save();
+    }
+    const close = () => {
+      audio.pause(); audio.removeAttribute("src"); audio.load();
+      cur = null; el.hidden = true; el.classList.remove("open");
+      document.body.classList.remove("has-player");
+      try { localStorage.removeItem(PLAYER_KEY); } catch (e) {}
+      syncButtons();
+    };
+    const skip = (n) => { audio.currentTime = Math.max(0, Math.min((audio.duration || Infinity) - 1, audio.currentTime + n)); progress(); };
+
     document.addEventListener("click", (e) => {
       const b = e.target.closest(".play-audio");
       if (!b) return;
-      const slot = b.closest("li, article").querySelector(".audio-slot");
-      slot.innerHTML = `<audio controls autoplay preload="none" src="${esc(b.dataset.audio)}" aria-label="${esc(b.dataset.title)}"></audio>`;
-      b.remove();
+      if (cur && cur.src === b.dataset.audio) { audio.paused ? audio.play().catch(() => {}) : audio.pause(); return; }
+      load({ src: b.dataset.audio, title: b.dataset.title, show: b.dataset.showName, art: b.dataset.art, href: b.dataset.href, minutes: b.dataset.minutes });
     });
-    document.addEventListener("play", (e) => {
-      document.querySelectorAll("audio").forEach((a) => { if (a !== e.target) a.pause(); });
-    }, true);
+    q(".mp-toggle").addEventListener("click", () => (audio.paused ? audio.play().catch(() => {}) : audio.pause()));
+    q(".mp-back").addEventListener("click", () => skip(-15));
+    q(".mp-fwd").addEventListener("click", () => skip(30));
+    q(".mp-close").addEventListener("click", close);
+    q(".mp-text").addEventListener("click", () => {
+      const open = el.classList.toggle("open");
+      q(".mp-text").setAttribute("aria-expanded", String(open));
+    });
+    q(".mp-rate").addEventListener("click", () => {
+      audio.playbackRate = RATES[(RATES.indexOf(audio.playbackRate) + 1) % RATES.length];
+      q(".mp-rate").textContent = `${audio.playbackRate}×`;
+      save();
+    });
+    const seek = q(".mp-seek");
+    seek.addEventListener("input", () => { seeking = true; const d = audio.duration; if (d) q(".mp-cur").textContent = clock((seek.value / 1000) * d); });
+    seek.addEventListener("change", () => { seeking = false; if (audio.duration) audio.currentTime = (seek.value / 1000) * audio.duration; progress(); });
+    ["play", "pause"].forEach((ev) => audio.addEventListener(ev, () => { syncButtons(); save(); }));
+    audio.addEventListener("timeupdate", () => {
+      progress();
+      if (Date.now() - lastSave > 5000) { lastSave = Date.now(); save(); }
+    });
+    audio.addEventListener("ended", () => { audio.currentTime = 0; syncButtons(); save(); });
+    window.addEventListener("pagehide", save);
+    if ("mediaSession" in navigator) {
+      const ms = navigator.mediaSession;
+      const h = (a, fn) => { try { ms.setActionHandler(a, fn); } catch (e) {} };
+      h("play", () => audio.play()); h("pause", () => audio.pause());
+      h("seekbackward", () => skip(-15)); h("seekforward", () => skip(30));
+      h("seekto", (d) => { audio.currentTime = d.seekTime; progress(); });
+    }
+    // New buttons appear as lists render; keep their Play / Pause labels right.
+    new MutationObserver(() => { if (cur) syncButtons(); }).observe(document.body, { childList: true, subtree: true });
+    // Carry on where you left off: the last episode comes back paused at the same spot on every page.
+    try {
+      const saved = JSON.parse(localStorage.getItem(PLAYER_KEY) || "null");
+      if (saved && saved.src) load(saved, saved.t || 0, false);
+    } catch (e) {}
   }
 
   let SHOWS = [];
@@ -312,6 +435,7 @@
       </button>
       <nav id="site-nav" class="site-nav">
         ${nav.map(([href, label, key]) => `<a href="${href}"${key === page ? ' aria-current="page"' : ""}>${label}${key === "library" ? '<span class="lib-count" hidden></span>' : ""}</a>`).join("")}
+        <a class="mobile-only" href="about.html"${page === "about" ? ' aria-current="page"' : ""}>About &amp; sources</a>
         <a class="icon-link" href="search.html" aria-label="Search" title="Search"${page === "search" ? ' aria-current="page"' : ""}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="icon-link-label">Search</span></a>
         <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
@@ -321,6 +445,29 @@
       </nav>
     </div>`;
     document.body.prepend(header);
+
+    // Phone layout: an iOS-style tab bar along the bottom of the screen.
+    const TABS = [
+      ["index.html", "Today", ["home", "briefing", "about"], '<path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/>'],
+      ["news.html", "News", ["news", "articles", "world"], '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 12.5h8M8 16h5"/>'],
+      ["podcasts.html", "Podcasts", ["podcasts", "show"], '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/>'],
+      ["search.html", "Search", ["search"], '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'],
+      ["library.html", "Library", ["library"], '<path d="M6 3.5h12v17l-6-4-6 4z"/>'],
+    ];
+    const tabnav = document.createElement("nav");
+    tabnav.className = "tabnav";
+    tabnav.setAttribute("aria-label", "App sections");
+    tabnav.innerHTML = TABS.map(([href, label, keys, icon]) =>
+      `<a href="${href}"${keys.includes(page) ? ' aria-current="page"' : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg><span>${label}</span>${href === "library.html" ? '<i class="lib-count" hidden></i>' : ""}</a>`).join("");
+    document.body.append(tabnav);
+
+    // Large title on the home screen, as in iOS apps.
+    if (page === "home") {
+      const t = document.createElement("div");
+      t.className = "wrap large-title";
+      t.innerHTML = `<small>${esc(new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" }))}</small><h1>Today</h1>`;
+      $("main").prepend(t);
+    }
 
     const footer = document.createElement("footer");
     footer.className = "site-footer";
@@ -948,8 +1095,10 @@
         b.title = on ? "Remove from your Library" : "Save to your Library";
       }
     });
-    const c = $(".lib-count");
-    if (c) { c.textContent = keys.size; c.hidden = !keys.size; }
+    document.querySelectorAll(".lib-count").forEach((c) => {
+      if (c.textContent !== String(keys.size)) c.textContent = keys.size;
+      c.hidden = !keys.size;
+    });
   }
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".save-btn");
@@ -999,7 +1148,7 @@
         }
       });
       // Keep the tab bar in view when switching from further down the page.
-      const top = bar.getBoundingClientRect().top + window.scrollY - 64;
+      const top = bar.getBoundingClientRect().top + window.scrollY - ($(".site-header")?.offsetHeight || 64);
       if (window.scrollY > top) window.scrollTo({ top });
     };
     bar.addEventListener("click", (e) => {
@@ -1018,6 +1167,26 @@
       show(id, true);
     });
     window.addEventListener("popstate", () => show(location.hash.slice(1)));
+    // Swipe left or right on a section to move to the next or previous tab (phones).
+    let sx = 0, sy = 0, st = 0;
+    const main = $("main");
+    main.addEventListener("touchstart", (e) => {
+      const t = e.touches[0];
+      sx = t.clientX; sy = t.clientY; st = Date.now();
+      if (e.target.closest("input, select, textarea, .tabs, .chips, iframe, audio, .miniplayer, [data-noswipe]")) st = 0;
+    }, { passive: true });
+    main.addEventListener("touchend", (e) => {
+      if (!st || Date.now() - st > 600) return;
+      const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx) * 0.5) return;
+      const i = ids.indexOf(bar.querySelector("[aria-selected=true]").dataset.target);
+      const j = i + (dx < 0 ? 1 : -1);
+      if (j < 0 || j >= ids.length) return;
+      history.replaceState(null, "", `#${ids[j]}`);
+      panels.forEach((p) => p.classList.remove("slide-from-left", "slide-from-right"));
+      show(ids[j]);
+      panels[j].classList.add(dx < 0 ? "slide-from-right" : "slide-from-left");
+    }, { passive: true });
     show(location.hash.slice(1));
     // A link to an anchor on this page (e.g. #world-shows) should not jump past the tabs.
     if (ids.includes(location.hash.slice(1))) window.scrollTo(0, 0);
