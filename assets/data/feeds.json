@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T01:20:31+00:00",
+  "fetchedAt": "2026-12-21T09:02:01+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -54,8 +54,9 @@
       "name": "PJM Inside Lines",
       "site": "https://insidelines.pjm.com/",
       "kind": "news",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 10,
+      "error": "https://insidelines.pjm.com/feed/: ParseError: mismatched tag: line 1, column 166"
     },
     {
       "name": "CAISO Energy Matters",
@@ -192,11 +193,150 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 12,
+      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
     }
   ],
   "items": [
+    {
+      "title": "Türkiye made energy storage the price of grid access: here’s what four years of data since shows",
+      "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows/",
+      "date": "2026-12-21T09:00:46+00:00",
+      "author": "Andy Colthorpe",
+      "summary": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
+      "url": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
+      "date": "2026-12-21T09:00:07+00:00",
+      "author": "Frank Bantell",
+      "summary": "Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder. Jim Rebesco (Striveworks), Brian…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "An Assessment of the U.S. Army’s New Warfighting Blueprint",
+      "url": "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/",
+      "date": "2026-12-21T08:30:36+00:00",
+      "author": "Gian Gentile",
+      "summary": "When I was a boot second lieutenant in a U.S. Army tank battalion in Germany in 1987, I remember reading the Army’s warfighting manual, FM 100-5, Operations, which came to be known as AirLand Battle. Almost 40 years later, I still recall…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "It’s hard to decarbonize factories. These states have blueprints.",
+      "url": "https://www.canarymedia.com/articles/clean-energy-manufacturing/decarbonize-factories-states-blueprints",
+      "date": "2026-12-21T08:30:00+00:00",
+      "author": "Maria Gallucci",
+      "summary": "The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead anyway. About a quarter of the nation’s…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
+      "title": "Could Virginia make data centers pay for their carbon pollution?",
+      "url": "https://www.canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
+      "date": "2026-12-21T08:30:00+00:00",
+      "author": "Charles Paullin",
+      "summary": "Virginia is considering requiring data centers to pay for the carbon emitted by their diesel backup generators and on-site gas and fuel-cell units — a novel approach not yet adopted anywhere in the U.S. The idea is for the payments to be…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "fossil"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Spain loses 33% of available grid capacity for new demand",
+      "url": "https://www.pv-magazine.com/2026/12/21/spain-loses-33-of-available-grid-capacity-for-new-demand/",
+      "date": "2026-12-21T07:30:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Spain's distribution grid had 6,777.6 MW of capacity available for new demand as of Dec. 1, down 33.1% since October 2025. A new analysis found that 86.9% of 6,134 substations have no firm capacity available, while 95.1% have less than 5…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "transmission",
+      "topics": [
+        "transmission"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How American Allies Can Work Together on AI",
+      "url": "https://foreignpolicy.com/2026/12/21/american-allies-ai-middle-powers/",
+      "date": "2026-12-21T06:00:21+00:00",
+      "author": "Wolfgang Ischinger and Anton Leicht",
+      "summary": "They hold critical parts of the supply chain that makes advanced models possible.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "What the Restrainers Miss",
+      "url": "https://foreignpolicy.com/2026/12/21/restrainers-miss-asia-united-states/",
+      "date": "2026-12-21T05:01:54+00:00",
+      "author": "Raymond Kuo",
+      "summary": "A precipitous withdrawal of U.S. power from Asia would leave geostrategic chaos in its wake.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Houthi Attacks Are Fueled by U.S. Software",
+      "url": "https://foreignpolicy.com/2026/12/21/houthi-attacks-ai-software/",
+      "date": "2026-12-21T05:01:46+00:00",
+      "author": "Mohammed Soliman",
+      "summary": "The decisive layer of modern war has shifted away from hardware, but government is yet to catch up.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Sungrow brings the world to China",
+      "url": "https://www.pv-magazine.com/2026/12/21/sungrow-brings-the-world-to-china/",
+      "date": "2026-12-21T05:00:00+00:00",
+      "author": "wpengine",
+      "summary": "One of the first things Sungrow guests saw at the manufacturer’s November summit in Hefei, China, was a 400 kW diesel genset. This was not a mistake, but the big reveal would come later. More than 1,200 guests from 80 countries made the…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
     {
       "title": "The courage to speak out and defend human rights",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
@@ -930,21 +1070,6 @@
       "tags": []
     },
     {
-      "title": "German Bundesrat approves 2027 renewables law and grid package",
-      "url": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/",
-      "date": "2026-12-18T15:27:16+00:00",
-      "author": "Brian Publicover",
-      "summary": "Germany's Bundesrat has approved the 2027 Renewable Energy Sources Act (EEG) and a separate grid connection package without seeking further mediation, clearing the way for both laws to take effect. Key provisions of the renewables law…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "policy"
-      ],
-      "tags": []
-    },
-    {
       "title": "What a China-US Strategic Stalemate Means for the World",
       "url": "https://thediplomat.com/2026/12/what-a-china-us-strategic-stalemate-means-for-the-world/",
       "date": "2026-12-18T15:22:00+00:00",
@@ -1072,20 +1197,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "UK government pauses grid connection offers beyond 2030",
-      "url": "https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030/",
-      "date": "2026-12-18T14:08:53+00:00",
-      "author": "Matthew Lynas",
-      "summary": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "policy",
-      "topics": [
-        "policy"
       ],
       "tags": []
     },
@@ -1490,34 +1601,6 @@
       "tags": []
     },
     {
-      "title": "Will Trump Take Military Action in Cuba?",
-      "url": "https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/",
-      "date": "2026-12-17T23:11:06+00:00",
-      "author": "John Haltiwanger and Rishi Iyengar",
-      "summary": "“Something will probably happen with Cuba over the not too distant future,” Trump recently said.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Lutnick’s Blame Game",
-      "url": "https://foreignpolicy.com/2026/12/17/lutnick-senate-testimony-nvidia-chips-china-megaspeed-bessent-greer/",
-      "date": "2026-12-17T22:37:57+00:00",
-      "author": "Alexandra Sharp",
-      "summary": "The U.S. commerce secretary defends his agency’s decision to delay blacklisting Megaspeed.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Utah backs Great Salt Lake lithium project that could double US output",
       "url": "https://www.mining.com/utah-backs-great-salt-lake-lithium-project-that-could-double-us-output/",
       "date": "2026-12-17T22:29:52+00:00",
@@ -1691,20 +1774,6 @@
       "category": "policy",
       "topics": [
         "policy"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The U.N. Could Soon Be Leaderless",
-      "url": "https://foreignpolicy.com/2026/12/17/un-secretary-general-security-council-deadlock-guterres-espinosa-nusseibeh-grynspan-straw-poll/",
-      "date": "2026-12-17T17:28:14+00:00",
-      "author": "John Haltiwanger",
-      "summary": "A former U.N. General Assembly president breaks down the risks of the deadlock.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -2185,21 +2254,6 @@
       "tags": []
     },
     {
-      "title": "Western Australia picks Preferred Proponent for 500MWh state-supported flow battery",
-      "url": "https://www.energy-storage.news/western-australia-picks-preferred-proponent-for-500mwh-state-supported-flow-battery/",
-      "date": "2026-12-17T05:34:26+00:00",
-      "author": "Andy Colthorpe",
-      "summary": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "policy"
-      ],
-      "tags": []
-    },
-    {
       "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
       "url": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
       "date": "2026-12-17T05:00:07+00:00",
@@ -2512,20 +2566,6 @@
       "tags": []
     },
     {
-      "title": "What Iceland’s embrace of geothermal energy can teach the US",
-      "url": "https://www.canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons",
-      "date": "2026-12-16T08:30:00+00:00",
-      "author": "Sarah Shemkus",
-      "summary": "Proof of the heat trapped in the Icelandic earth is everywhere you go in the Nordic country. Wisps of steam rise constantly from fissures in the volcanic rock around the capital city of Reykjavík. Tourists and locals alike soak in pools…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
       "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
       "date": "2026-12-16T08:00:33+00:00",
@@ -2669,20 +2709,6 @@
       "tags": []
     },
     {
-      "title": "Nation’s only commercial uranium enricher bets big on nuclear comeback",
-      "url": "https://www.canarymedia.com/articles/nuclear/only-us-uranium-enrichment-eyes-expansion",
-      "date": "2026-12-15T08:30:00+00:00",
-      "author": "Chuck McCutcheon",
-      "summary": "EUNICE, N.M. — At the United States’ only commercial plant enriching uranium for use in nuclear reactors, the most distinctive sound in the hallways and rooms is a high-pitched whine that earplugs do little to abate. “That’s the…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "nuclear",
-      "topics": [
-        "nuclear"
-      ],
-      "tags": []
-    },
-    {
       "title": "Restoring Reefs with Sound – A Sustainable First in the Maldives",
       "url": "https://www.ipsnews.net/2026/12/restoring-reefs-with-sound-a-sustainable-first-in-the-maldives/",
       "date": "2026-12-15T07:45:38+00:00",
@@ -2707,6 +2733,20 @@
       "category": "development",
       "topics": [
         "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The End of Lebanon",
+      "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Maha Yahya",
+      "summary": "Iran, Israel, and the assault on sovereignty.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
@@ -2753,20 +2793,6 @@
       "tags": []
     },
     {
-      "title": "The End of Lebanon",
-      "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Maha Yahya",
-      "summary": "Iran, Israel, and the assault on sovereignty.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "After Populist Economics",
       "url": "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing",
       "date": "2026-12-15T05:00:00+00:00",
@@ -2801,20 +2827,6 @@
       "author": "",
       "summary": "Fifty years ago, the U.S.-Chinese relationship was at a turning point. As debate raged in Washington over whether to normalize relations with Beijing, the China scholar Richard Solomon, who helped pave the way for the initial opening while…",
       "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Information Front: Ukraine Looks to Europe as Elections Near",
-      "url": "https://warontherocks.com/the-information-front-ukraine-looks-to-europe-as-elections-near/",
-      "date": "2026-12-14T20:30:34+00:00",
-      "author": "Nicole Wiley",
-      "summary": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media…",
-      "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -2875,20 +2887,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
-      "url": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
-      "date": "2026-12-14T09:00:20+00:00",
-      "author": "Jonathan Panter",
-      "summary": "Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent test and evaluation enterprise. Taken together, they portend a perfect storm of risk, in which the…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
