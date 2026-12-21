@@ -2,7 +2,7 @@
  * Pages and data (headlines, podcasts) come from the network first so they stay fresh, and fall
  * back to the last copy when offline. Styles, scripts and icons are served from cache and refreshed
  * in the background. Bump VERSION to drop old caches. */
-const VERSION = "gridbase-v3";
+const VERSION = "gridbase-v4";
 const SHELL = ["./", "index.html", "briefing.html", "news.html", "articles.html", "world.html", "podcasts.html",
   "library.html", "search.html", "show.html", "about.html", "manifest.webmanifest", "assets/icons/icon-192.png"];
 
@@ -22,7 +22,9 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET" || url.origin !== location.origin) return; // Spotify, fonts, publishers: untouched
   const fresh = req.mode === "navigate" || url.pathname.endsWith(".json") || url.pathname.endsWith(".html");
   if (fresh) {
-    e.respondWith(fetch(req).then((res) => {
+    // "no-cache": always ask GitHub whether the page changed, instead of reusing the browser's
+    // 10-minute copy, so a new version of the site shows up on the next open.
+    e.respondWith(fetch(req.url, { cache: "no-cache", credentials: "same-origin" }).then((res) => {
       if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
       return res;
     }).catch(() => caches.match(req, { ignoreSearch: req.mode === "navigate" })
