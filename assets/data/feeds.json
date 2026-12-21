@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T19:22:14+00:00",
+  "fetchedAt": "2026-12-21T01:20:31+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -33,9 +33,8 @@
       "name": "EIA Today in Energy",
       "site": "https://www.eia.gov/todayinenergy/",
       "kind": "analysis",
-      "ok": false,
-      "count": 12,
-      "error": "https://www.eia.gov/rss/todayinenergy.xml: HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 12
     },
     {
       "name": "CTVC by Sightline Climate",
@@ -50,6 +49,81 @@
       "kind": "analysis",
       "ok": true,
       "count": 12
+    },
+    {
+      "name": "PJM Inside Lines",
+      "site": "https://insidelines.pjm.com/",
+      "kind": "news",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "CAISO Energy Matters",
+      "site": "https://energymatters.caiso.com/",
+      "kind": "news",
+      "ok": false,
+      "count": 0,
+      "error": "https://energymatters.caiso.com/feed/: URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "RTO Insider",
+      "site": "https://www.rtoinsider.com/",
+      "kind": "news",
+      "ok": false,
+      "count": 0,
+      "error": "https://www.rtoinsider.com/feed/: no items | https://www.rtoinsider.com/rss: no items"
+    },
+    {
+      "name": "POWER Magazine",
+      "site": "https://www.powermag.com/",
+      "kind": "news",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "Latitude Media",
+      "site": "https://www.latitudemedia.com/",
+      "kind": "analysis",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "Heatmap",
+      "site": "https://heatmap.news/",
+      "kind": "analysis",
+      "ok": false,
+      "count": 0,
+      "error": "https://heatmap.news/rss: HTTPError 404 | https://heatmap.news/feed: HTTPError 404 | https://heatmap.news/rss.xml: HTTPError 404"
+    },
+    {
+      "name": "Data Center Dynamics",
+      "site": "https://www.datacenterdynamics.com/",
+      "kind": "news",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "MINING.COM",
+      "site": "https://www.mining.com/",
+      "kind": "news",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "name": "Energía Estratégica",
+      "site": "https://www.energiaestrategica.com/",
+      "kind": "news",
+      "ok": false,
+      "count": 0,
+      "error": "https://www.energiaestrategica.com/feed/: HTTPError 404"
+    },
+    {
+      "name": "BNamericas",
+      "site": "https://www.bnamericas.com/",
+      "kind": "news",
+      "ok": false,
+      "count": 0,
+      "error": "https://www.bnamericas.com/en/rss/news: HTTPError 404 | https://www.bnamericas.com/feed/en/news: HTTPError 404"
     },
     {
       "name": "Foreign Affairs",
@@ -134,6 +208,37 @@
       "category": "development",
       "topics": [
         "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
+      "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
+      "date": "2026-12-19T19:35:13+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat and data center…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear",
+        "policy",
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+      "date": "2026-12-19T17:43:55+00:00",
+      "author": "Darrell Proctor",
+      "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear",
+        "policy"
       ],
       "tags": []
     },
@@ -268,6 +373,21 @@
       "tags": []
     },
     {
+      "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+      "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+      "date": "2026-12-18T23:57:07+00:00",
+      "author": "Izzet Bensusan",
+      "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy",
+        "transmission"
+      ],
+      "tags": []
+    },
+    {
       "title": "Who owns the identity layer? Europe’s wallet deadline and the digital sovereignty test.",
       "url": "https://www.atlanticcouncil.org/dispatches/who-owns-the-identity-layer-europes-wallet-deadline-and-the-digital-sovereignty-test/",
       "date": "2026-12-18T22:47:09+00:00",
@@ -306,6 +426,36 @@
       "category": "datacenters",
       "topics": [
         "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore",
+      "url": "https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/",
+      "date": "2026-12-18T21:38:12+00:00",
+      "author": "Rod Walton",
+      "summary": "Digital compute mathematically is all about the ones and zeroes. Some data center power developers want to match that with NH3 . That’s the chemical symbol for ammonia, and ammonia-to-power technology firm Amogy is starting a pilot project…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The year of large load tariffs",
+      "url": "https://www.latitudemedia.com/news/the-year-of-large-load-tariffs/",
+      "date": "2026-12-18T21:12:53+00:00",
+      "author": "Maeve Allsup",
+      "summary": "Pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "policy",
+      "topics": [
+        "policy",
+        "datacenters",
+        "renewables"
       ],
       "tags": []
     },
@@ -510,6 +660,35 @@
       ]
     },
     {
+      "title": "Sprott, Yellow Cake eye $10 billion uranium fund",
+      "url": "https://www.mining.com/sprott-yellow-cake-eye-10-billion-uranium-fund/",
+      "date": "2026-12-18T17:44:05+00:00",
+      "author": "Blair McBride",
+      "summary": "The deal would increase inventories held by Sprott, already the world’s largest physical uranium holder.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Alberta proposes two-year lithium royalty holiday",
+      "url": "https://www.mining.com/alberta-proposes-two-year-lithium-royalty-holiday/",
+      "date": "2026-12-18T17:33:14+00:00",
+      "author": "Henry Lazenby",
+      "summary": "Alberta is trying to attract capital to turn salty water beneath the Prairies into a commercial source of battery metals.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
       "title": "What Is the Future of GOP Foreign Policy?",
       "url": "https://foreignpolicy.com/2026/12/18/trump-vance-rubio-iran-republican-future/",
       "date": "2026-12-18T17:28:45+00:00",
@@ -520,6 +699,21 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Egypt Reaffirms Omterra to Handle Long-Term O&M for 14.4-GW Gas-fired Megaproject Turbines",
+      "url": "https://www.powermag.com/egypt-reaffirms-omterra-to-handle-long-term-om-for-14-4-gw-gas-fired-megaproject-turbines/",
+      "date": "2026-12-18T17:17:44+00:00",
+      "author": "Rod Walton",
+      "summary": "The Egyptian Megaproject was and remains one of Omterra’s biggest power generation orders in history since it was developed in the mid to late 2010s. It also was constructed and commissioned in an almost unprecedented timeframe, reflecting…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "fossil"
       ],
       "tags": []
     },
@@ -577,6 +771,20 @@
       "category": "markets",
       "topics": [
         "markets"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+      "date": "2026-12-18T16:24:50+00:00",
+      "author": "",
+      "summary": "Follows from Bitcoin mining heater announced last year",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
       ],
       "tags": []
     },
@@ -779,6 +987,23 @@
       "tags": []
     },
     {
+      "title": "ERCOT pushes Texas data center grid connection study results back to October 2027",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+      "date": "2026-12-18T15:06:38+00:00",
+      "author": "",
+      "summary": "Expects to undertake the studies from April to October next year",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "markets"
+      ],
+      "tags": [
+        "ERCOT"
+      ]
+    },
+    {
       "title": "How Bangladesh’s Student Movement Won the Street But Lost the State",
       "url": "https://thediplomat.com/2026/12/how-bangladeshs-student-movement-won-the-street-but-lost-the-state/",
       "date": "2026-12-18T14:56:00+00:00",
@@ -793,6 +1018,20 @@
       "tags": []
     },
     {
+      "title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+      "url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+      "date": "2026-12-18T14:38:59+00:00",
+      "author": "",
+      "summary": "Named ‘Titan,’ the project is expected to be constructed in two phases",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
       "title": "North Korea’s Looming Undersea Threat",
       "url": "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/",
       "date": "2026-12-18T14:37:00+00:00",
@@ -803,6 +1042,22 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "What Colorado’s new large load tariff means for its data center pipeline",
+      "url": "https://www.latitudemedia.com/news/what-colorados-new-large-load-tariff-means-for-its-data-center-pipeline/",
+      "date": "2026-12-18T14:34:04+00:00",
+      "author": "Maeve Allsup",
+      "summary": "The state just became the second in the U.S., after Nevada, to adopt a clean transition tariff.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "policy",
+        "fossil"
       ],
       "tags": []
     },
@@ -845,6 +1100,20 @@
       "category": "nuclear",
       "topics": [
         "nuclear"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Radiation near Congo cobalt mines exceeds legal limits",
+      "url": "https://www.mining.com/radiation-near-congo-cobalt-mines-exceeds-legal-limits/",
+      "date": "2026-12-18T13:41:00+00:00",
+      "author": "Staff Writer",
+      "summary": "A journalistic investigation found that several mines exceeded the allowed annual dose limits.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
       ],
       "tags": []
     },
@@ -1077,6 +1346,20 @@
       "tags": []
     },
     {
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "date": "2026-12-18T09:00:00+00:00",
+      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "The Case for Technocommunitarianism",
       "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
@@ -1091,18 +1374,20 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
-      "date": "2026-12-18T09:00:00+00:00",
-      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
+      "title": "Anglo American keeps Chile mine open as spill strains drinking-water supply",
+      "url": "https://www.mining.com/anglo-american-keeps-chile-mine-open-as-spill-strains-drinking-water-supply/",
+      "date": "2026-12-18T08:57:00+00:00",
+      "author": "Cecilia Jamasmie",
+      "summary": "The miner faces up to $13.8 million in fines for river discharges and will assess the effect on copper output and costs.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
       "topics": [
-        "geopolitics"
+        "minerals"
       ],
-      "tags": []
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage",
@@ -1233,6 +1518,20 @@
       "tags": []
     },
     {
+      "title": "Utah backs Great Salt Lake lithium project that could double US output",
+      "url": "https://www.mining.com/utah-backs-great-salt-lake-lithium-project-that-could-double-us-output/",
+      "date": "2026-12-17T22:29:52+00:00",
+      "author": "Staff Writer",
+      "summary": "The state has signed its first royalty agreement for lithium production using non-evaporative direct lithium extraction technology.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
       "title": "Nation’s first carbon-capture gas plant sparks backlash in Illinois",
       "url": "https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash",
       "date": "2026-12-17T22:00:00+00:00",
@@ -1247,6 +1546,20 @@
       "tags": []
     },
     {
+      "title": "Poland’s PGE, Ocean Winds Collaborating to Install Additional 1.3-GW Offshore Wind in Baltic Sea",
+      "url": "https://www.powermag.com/polands-pge-ocean-winds-collaborating-to-install-additional-1-3-gw-offshore-wind-in-baltic-sea/",
+      "date": "2026-12-17T21:28:21+00:00",
+      "author": "Rod Walton",
+      "summary": "Polish state-owned offshore developer PGE Baltica and Ocean Winds are going to jointly develop, construction and operate what could be one of the biggest wind energy sites ever in the Baltic Sea. Baltica 9+ is envisioned as a 1.3-GW…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
       "title": "Outcomes from the G20 Summit",
       "url": "https://warontherocks.com/outcomes-from-the-g20-summit/",
       "date": "2026-12-17T21:05:42+00:00",
@@ -1257,6 +1570,80 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Talon makes second Boulderdash nickel-copper discovery",
+      "url": "https://www.mining.com/talon-makes-second-boulderdash-nickel-copper-discovery/",
+      "date": "2026-12-17T21:00:00+00:00",
+      "author": "Frédéric Tomesco",
+      "summary": "Talon aims to expand domestic supplies of nickel and copper to reduce imported critical minerals used in the US.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
+      "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+      "date": "2026-12-17T20:26:52+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "Six months after its Ward 250 high-temperature gas-cooled reactor (HTGR) achieved criticality in Utah, Valar Atomics has secured Department of Energy (DOE) authorization to conduct unrestricted operations within the reactor’s approved…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear",
+        "policy",
+        "datacenters",
+        "fossil"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Rehlko’s UK Energy Storage Push Closing in on 1 GWh as Europe Intensifies Battery Buildout",
+      "url": "https://www.powermag.com/rehlkos-uk-energy-storage-push-closing-in-on-1-gwh-as-europe-intensifies-battery-buildout/",
+      "date": "2026-12-17T18:44:29+00:00",
+      "author": "Rod Walton",
+      "summary": "Grid-scale battery storage is moving at hyperspace speed in Europe and United Kingdom as they race to embrace new paths to energy resiliency amidst regional and global geopolitical turmoil. For example, power generation provider Rehlko…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender",
+      "url": "https://www.mining.com/ivanhoe-shares-rebound-with-copper-price-despite-congo-order-to-scrap-kamoa-kakula-tender/",
+      "date": "2026-12-17T18:30:51+00:00",
+      "author": "Frik Els",
+      "summary": "Regulator suspects some bidders for open-pit mining contracts used front companies to get around Congolese ownership rules.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals",
+        "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Copper price surges back above $12,000 as short sellers retreat",
+      "url": "https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/",
+      "date": "2026-12-17T18:27:51+00:00",
+      "author": "Frik Els",
+      "summary": "Freeport-McMoRan and Southern Copper led a rebound in miners after a tech-stock rally and a softer dollar squeezed speculators betting against the metal.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
       ],
       "tags": []
     },
@@ -1322,6 +1709,20 @@
       "tags": []
     },
     {
+      "title": "Arevon Closes $566 Million in Financing for 1,000-MWh Cormorant Energy Storage Project",
+      "url": "https://www.powermag.com/arevon-closes-566-million-in-financing-for-1000-mwh-cormorant-energy-storage-project/",
+      "date": "2026-12-17T17:01:02+00:00",
+      "author": "Darrell Proctor",
+      "summary": "Arizona-headquartered Arevon Energy said the company has completed financing for a major energy storage project currently under construction in California. Arevon on December 15 announced the closure of $566 million in funding for the…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
+    {
       "title": "Inklings | The growing data risks behind UNHCR and WFP cyber-attacks",
       "url": "https://www.thenewhumanitarian.org/newsletter/2026/12/17/inklings-growing-data-risks-behind-unhcr-wfp-cyber-attacks",
       "date": "2026-12-17T16:58:00+00:00",
@@ -1346,6 +1747,35 @@
       "category": "development",
       "topics": [
         "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Which battery makers can take advantage of rising Megapack prices?",
+      "url": "https://www.latitudemedia.com/news/teslas-high-megapack-prices-are-a-window-of-opportunity-for-the-market/",
+      "date": "2026-12-17T16:27:45+00:00",
+      "author": "Maeve Allsup",
+      "summary": "Analysts say price hikes could open a window for competitors — but only if they can overcome manufacturing hurdles.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "DOE Offers Fervo $4.8B in Conditional Financing for 1 GW of Enhanced Geothermal Expansion",
+      "url": "https://www.powermag.com/doe-offers-fervo-4-8b-in-conditional-financing-for-1-gw-of-enhanced-geothermal-expansion/",
+      "date": "2026-12-17T16:26:07+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "Less than three months after Fervo Energy achieved its first commercial operation at Cape Station in southwestern Utah, the U.S. Department of Energy (DOE) has extended a conditional loan commitment of up to $4.8 billion, including…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy",
+        "renewables"
       ],
       "tags": []
     },
@@ -1408,6 +1838,34 @@
       "tags": []
     },
     {
+      "title": "2027 trends to watch, with Jesse Jenkins",
+      "url": "https://www.latitudemedia.com/news/catalyst-2027-trends-to-watch-with-jesse-jenkins/",
+      "date": "2026-12-17T14:19:19+00:00",
+      "author": "Shayle Kann",
+      "summary": "The Princeton professor and Firma co-founder delves into his outlook for next year.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
+      "title": "PJM’s Adam Keech Outlines Market Reform Road Map",
+      "url": "https://insidelines.pjm.com/pjms-adam-keech-outlines-market-reform-roadmap/",
+      "date": "2026-12-17T14:05:05+00:00",
+      "author": "Jeffrey Shields",
+      "summary": "Adam Keech, PJM Sr. Vice President – Market Services, issued the following statement today on PJM’s proposed road map for market reforms: The electricity market was designed to attract investment, keep the lights on and do so at…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
       "title": "Global seaborne diesel exports recovered in October",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "date": "2026-12-17T14:00:00+00:00",
@@ -1418,6 +1876,38 @@
       "category": "general",
       "topics": [],
       "tags": []
+    },
+    {
+      "title": "Codelco rules out closing Chuquicamata copper complex",
+      "url": "https://www.mining.com/codelco-rules-out-closing-chuquicamata-copper-complex/",
+      "date": "2026-12-17T13:53:00+00:00",
+      "author": "Cecilia Jamasmie",
+      "summary": "With underground ore output at half the original target, the Chilean miner is weighing open-pit extensions through 2038.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Chile charges Anglo American over Los Bronces discharges",
+      "url": "https://www.mining.com/chile-charges-anglo-american-over-los-bronces-discharges/",
+      "date": "2026-12-17T13:33:00+00:00",
+      "author": "Cecilia Jamasmie",
+      "summary": "The copper miner faces up to $13.8 million in fines, and prosecutors have also opened a separate criminal investigation.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity",
@@ -1464,6 +1954,23 @@
         "renewables"
       ],
       "tags": []
+    },
+    {
+      "title": "Antofagasta nears start-up at $4.4 billion Centinela expansion",
+      "url": "https://www.mining.com/antofagasta-nears-start-up-at-4-4-billion-centinela-expansion/",
+      "date": "2026-12-17T12:10:00+00:00",
+      "author": "Cecilia Jamasmie",
+      "summary": "The plant will add 144,000 tonnes of copper a year as Chile’s government looks to raise mine output to 6 million tonnes.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals",
+        "policy"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
@@ -1707,6 +2214,32 @@
       "tags": []
     },
     {
+      "title": "Ivanhoe Electric hits more high-grade copper-gold-silver at Arizona project",
+      "url": "https://www.mining.com/ivanhoe-electric-hits-more-high-grade-copper-gold-silver-at-arizona-project/",
+      "date": "2026-12-16T23:48:23+00:00",
+      "author": "Staff Writer",
+      "summary": "The high-grade mineralization was intersected 400 metres south of the company's initial discovery hole.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Nscale is pausing its neocloud bid. What does that mean for the market?",
+      "url": "https://www.latitudemedia.com/news/nscale-is-pausing-its-neocloud-bid-what-does-that-mean-for-the-market/",
+      "date": "2026-12-16T23:33:16+00:00",
+      "author": "Jeff Young",
+      "summary": "The construction halt on the company’s West Virginia project may be a bad sign for the 13 gigawatts of neoclouds across the U.S.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
       "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
       "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
       "date": "2026-12-16T23:01:00+00:00",
@@ -1719,12 +2252,59 @@
       "tags": []
     },
     {
+      "title": "A hotly contested auction caps off a messy year at PJM",
+      "url": "https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/",
+      "date": "2026-12-16T20:27:45+00:00",
+      "author": "Rebecca Egan McCarthy",
+      "summary": "The December capacity auction proceeded as normal, in a highly abnormal year for the grid operator.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
       "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
       "url": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
       "date": "2026-12-16T20:00:00+00:00",
       "author": "Sarah Shemkus",
       "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to the city of Springfield’s website last week, Palmer Renewable Energy…",
       "source": "Canary Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "We Are at a Reliability Crossroads",
+      "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/",
+      "date": "2026-12-16T19:53:16+00:00",
+      "author": "Jeffrey Shields",
+      "summary": "For nearly a century, PJM Interconnection has fulfilled a singular mission: keep the lights on. That responsibility has guided every decision we make as operator of the electric grid for 67 million people across 13 states and the District…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets",
+        "transmission"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
+      "title": "The Trump administration’s $4.8-billion bet on Fervo",
+      "url": "https://www.latitudemedia.com/news/the-trump-administrations-4-8-billion-bet-on-fervo/",
+      "date": "2026-12-16T19:53:14+00:00",
+      "author": "Jeff Young",
+      "summary": "The capital is intended to help the advanced geothermal company scale up and bring down costs.",
+      "source": "Latitude Media",
       "kind": "analysis",
       "category": "renewables",
       "topics": [
@@ -1758,6 +2338,23 @@
       "category": "general",
       "topics": [],
       "tags": []
+    },
+    {
+      "title": "Will PJM’s capacity auction be allowed to stand?",
+      "url": "https://www.latitudemedia.com/news/will-pjms-capacity-auction-be-allowed-to-stand/",
+      "date": "2026-12-16T16:35:38+00:00",
+      "author": "Rebecca Egan McCarthy",
+      "summary": "As consumer advocate complaints flood the courts, the grid operator’s auction proceeded as normal.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "markets",
+      "topics": [
+        "markets",
+        "policy"
+      ],
+      "tags": [
+        "PJM"
+      ]
     },
     {
       "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
@@ -1813,6 +2410,20 @@
       "category": "development",
       "topics": [
         "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Modular generator power for the hyperscaler era",
+      "url": "https://www.latitudemedia.com/news/green-blueprint-modular-generator-power-for-the-hyperscaler-era/",
+      "date": "2026-12-16T13:00:00+00:00",
+      "author": "Lara Pierpoint",
+      "summary": "Mainspring Energy President Shannon Miller on fuel-flexible linear generators and solving the data center energy bottleneck.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
       ],
       "tags": []
     },
@@ -1939,6 +2550,21 @@
       "category": "development",
       "topics": [
         "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The AI power outlook for 2027: Can clean energy keep up?",
+      "url": "https://www.latitudemedia.com/news/open-circuit-the-ai-power-outlook-for-2027-can-clean-energy-keep-up/",
+      "date": "2026-12-15T21:48:51+00:00",
+      "author": "Stephen Lacey",
+      "summary": "After the hype and the backlash, a look at the numbers behind the AI buildout.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "renewables"
       ],
       "tags": []
     },
@@ -2410,6 +3036,37 @@
       "tags": []
     },
     {
+      "title": "America Can’t Delay Its Way Out of an Electricity Shortage",
+      "url": "https://insidelines.pjm.com/america-cant-delay-its-way-out-of-an-electricity-shortage/",
+      "date": "2026-12-09T20:53:28+00:00",
+      "author": "Jeffrey Shields",
+      "summary": "A single artificial intelligence data center campus can require a gigawatt of power. Operating at full capacity around the clock, it would consume almost as much electricity in a year as Washington, D.C., including its homes, businesses…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "PJM Capacity Auction for 2029/2030 Delivery Year Opens",
+      "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
+      "date": "2026-12-09T14:21:21+00:00",
+      "author": "Jason McGovern",
+      "summary": "PJM Interconnection opened the bidding window today, Dec. 9, for its auction to procure capacity for the June 2029 to May 2030 Delivery Year. The bidding window will close on Dec. 15, and results will be reported on Dec. 22 after 4 p.m…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets",
+        "transmission"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "date": "2026-12-09T14:00:00+00:00",
@@ -2589,6 +3246,23 @@
       "tags": []
     },
     {
+      "title": "Regulation Redesign Enters Final Phase",
+      "url": "https://insidelines.pjm.com/regulation-redesign-enters-final-phase/",
+      "date": "2026-12-02T17:06:11+00:00",
+      "author": "Jason McGovern",
+      "summary": "PJM has successfully launched the second and final phase of its Regulation Market Redesign, offering greater flexibility and reliability in operating the changing grid. PJM’s Regulation Redesign Phase 2 implementation went live on Dec. 1…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy",
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
       "title": "Nevada relies on neighboring states for its transport fuels",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
       "date": "2026-12-02T14:00:00+00:00",
@@ -2697,6 +3371,24 @@
       "tags": []
     },
     {
+      "title": "PJM Announces Governmental and Member Services Leadership Changes",
+      "url": "https://insidelines.pjm.com/pjm-announces-governmental-and-member-services-leadership-changes/",
+      "date": "2026-11-23T18:31:53+00:00",
+      "author": "Suzanne Herel",
+      "summary": "PJM Interconnection and CEO David Mills today announced leadership changes in Governmental and Member Services under Asim Z. Haque, Executive Vice President, Governmental and Member Services. Jason Stanek, previously Executive Director…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy",
+        "transmission",
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
       "title": "On AI Safety and Governance",
       "url": "https://cfrontherecord.podbean.com/e/on-ai-safety-and-governance/",
       "date": "2026-11-20T13:30:00+00:00",
@@ -2723,6 +3415,60 @@
         "fossil"
       ],
       "tags": []
+    },
+    {
+      "title": "PJM Board Approves Transmission Project Changes to Support Grid Reliability",
+      "url": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2/",
+      "date": "2026-11-18T18:56:18+00:00",
+      "author": "Suzanne Herel",
+      "summary": "The PJM Board of Managers has authorized changes in scope and cost to some baseline projects in its Regional Transmission Expansion Plan (RTEP) to help provide the most efficient, economical and reliable supply of power for the 67 million…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "transmission",
+      "topics": [
+        "transmission",
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
+      "title": "PJM Plan Would Cut Interconnection Process Time in Half",
+      "url": "https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/",
+      "date": "2026-11-16T22:24:16+00:00",
+      "author": "Jeffrey Shields",
+      "summary": "PJM has developed a new process designed to cut in half the time it takes to study new power generation and transmission service for large electricity users, including data centers. The Fast Energization process reduces projected timelines…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "transmission",
+      "topics": [
+        "transmission",
+        "datacenters",
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
+      "title": "PJM Proposes New Rules to Protect Grid Reliability as Data Center Demand Grows",
+      "url": "https://insidelines.pjm.com/pjm-proposes-new-rules-to-protect-grid-reliability-as-data-center-demand-grows/",
+      "date": "2026-11-16T21:31:15+00:00",
+      "author": "Suzanne Herel",
+      "summary": "A PJM proposal to FERC aims to ensure that data centers and other large computational loads remain connected to the grid and do not contribute to significant, unexpected load transfer events during transmission disturbances. The proposal…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "markets",
+        "transmission",
+        "policy"
+      ],
+      "tags": [
+        "PJM"
+      ]
     },
     {
       "title": "🌎 BAAJA blast off #322",
@@ -2765,6 +3511,24 @@
         "datacenters"
       ],
       "tags": []
+    },
+    {
+      "title": "PJM Accepts Fourth Expedited Interconnection Track Project",
+      "url": "https://insidelines.pjm.com/pjm-accepts-first-expedited-interconnection-track-projects/",
+      "date": "2026-11-10T18:27:23+00:00",
+      "author": "Jeffrey Shields",
+      "summary": "PJM has accepted a fourth project in a new, temporary process designed to get large generation resources online quickly to address the urgent growth in demand for electricity. In October, PJM accepted the first three proposals: two battery…",
+      "source": "PJM Inside Lines",
+      "kind": "news",
+      "category": "transmission",
+      "topics": [
+        "transmission",
+        "storage",
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
     },
     {
       "title": "🌎 The blue wave lifts (some) climate tech #321",
