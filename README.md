@@ -48,8 +48,10 @@ without it, episodes show no summary.
 
 ## Episode archive
 
-`scripts/fetch_podcasts.py` saves **every** episode in each show's feed to `assets/data/episodes.json`
-(title, date, length, links, audio file, the first 600 characters of the show notes, topics and tags).
+`scripts/fetch_podcasts.py` saves **every** episode in each show's feed to `assets/data/episodes/`, one
+file per show (`<spotifyId>.json`, one episode per line) plus `index.json` with the counts: title, date,
+length, links, audio file, the first 600 characters of the show notes (enough to include most guest names), topics and tags. A show page loads
+only its own file, and an update rewrites only the shows that changed.
 Each run merges with the previous archive, so episodes stay listed after a feed stops carrying them.
 The Podcasts page's "Search all episodes" tab and the site search read this file: every query word must
 appear, title matches rank first, and filters for show, topic and year are kept in the URL so searches

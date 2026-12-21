@@ -191,29 +191,41 @@
   const allEpisodes = () => SHOWS.flatMap((s) => (s.episodes && s.episodes.length ? s.episodes : [s.latest]).map((ep) => ({ s, ep })))
     .sort((a, b) => String(b.ep.date).localeCompare(String(a.ep.date)));
 
-  // The full episode archive (assets/data/episodes.json): every episode of every show we list.
-  let ARCHIVE = null;
+  // The full episode archive: every episode of every show we list (see fetch_podcasts.py).
+  // Episodes are stored one file per show (assets/data/episodes/<id>.json); a show page loads just its own.
+  const ARCHIVE_CACHE = new Map();
   const trimBlurb = (t) => (t.length <= 280 ? t : t.slice(0, 280).replace(/\s+\S*$/, "").replace(/[,.;:]$/, "") + "…");
+  async function loadShowEpisodes(s) {
+    if (ARCHIVE_CACHE.has(s.spotifyId)) return ARCHIVE_CACHE.get(s.spotifyId);
+    const job = (async () => {
+      let recs = [];
+      try {
+        const res = await fetch(`assets/data/episodes/${encodeURIComponent(s.spotifyId)}.json`, { cache: "no-cache" });
+        if (res.ok) recs = (await res.json()).episodes || [];
+      } catch (e) {}
+      const list = recs.length
+        ? recs.map((r) => {
+            const text = r.x || "";
+            return { s, ep: { title: r.t, date: r.d, minutes: r.m || 0, url: r.u || "", audio: r.a || "", text,
+              blurb: trimBlurb(text), topics: r.k || [], tags: r.g || [], category: (r.k || [])[0] || s.category } };
+          })
+        : (s.episodes && s.episodes.length ? s.episodes : [s.latest]).map((ep) =>
+            ({ s, ep: { ...ep, text: ep.blurb || "", topics: ep.topics || [], tags: ep.tags || [] } }));
+      list.forEach((e) => {
+        e.titleLow = e.ep.title.toLowerCase();
+        e.hay = [e.ep.title, e.ep.text, s.name, s.publisher, ...e.ep.topics.map((t) => cat(t).label), ...e.ep.tags].join(" ").toLowerCase();
+      });
+      return list;
+    })();
+    ARCHIVE_CACHE.set(s.spotifyId, job);
+    return job;
+  }
+  // Every episode of every show (for the episode browser and site search), newest first.
+  let ARCHIVE = null;
   async function loadArchive() {
-    if (ARCHIVE) return ARCHIVE;
-    let recs = [];
-    try {
-      const res = await fetch("assets/data/episodes.json", { cache: "no-cache" });
-      if (res.ok) recs = (await res.json()).episodes || [];
-    } catch (e) {}
-    const byId = new Map(SHOWS.map((s) => [s.spotifyId, s]));
-    const list = recs.length
-      ? recs.filter((r) => byId.has(r.s)).map((r) => {
-          const s = byId.get(r.s), text = r.x || "";
-          return { s, ep: { title: r.t, date: r.d, minutes: r.m || 0, url: r.u || "", audio: r.a || "", text,
-            blurb: trimBlurb(text), topics: r.k || [], tags: r.g || [], category: (r.k || [])[0] || s.category } };
-        })
-      : allEpisodes().map(({ s, ep }) => ({ s, ep: { ...ep, text: ep.blurb || "" } }));
-    list.forEach((e) => {
-      e.titleLow = e.ep.title.toLowerCase();
-      e.hay = [e.ep.title, e.ep.text, e.s.name, e.s.publisher, ...e.ep.topics.map((t) => cat(t).label), ...e.ep.tags].join(" ").toLowerCase();
-    });
-    return (ARCHIVE = list.sort((a, b) => String(b.ep.date).localeCompare(String(a.ep.date))));
+    if (!ARCHIVE) ARCHIVE = Promise.all(SHOWS.map(loadShowEpisodes))
+      .then((lists) => lists.flat().sort((a, b) => String(b.ep.date).localeCompare(String(a.ep.date))));
+    return ARCHIVE;
   }
   const queryWords = (q) => q.toLowerCase().replace(/["“”]/g, " ").split(/\s+/).filter(Boolean);
   // Every word must appear; titles count more than descriptions, and the whole phrase in a title most.
@@ -730,7 +742,7 @@
       return;
     }
     document.title = `${s.name} — all episodes — Gridbase`;
-    const eps = (await loadArchive()).filter((e) => e.s === s);
+    const eps = await loadShowEpisodes(s);
     const ys = years(eps);
     const topicCount = {};
     eps.forEach(({ ep }) => ep.topics.forEach((t) => { if (t !== "general") topicCount[t] = (topicCount[t] || 0) + 1; }));

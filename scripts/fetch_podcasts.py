@@ -8,7 +8,8 @@ For each show:
   2. Read the feed: the newest episode goes in "latest" (title, date, length, cover, show notes) and
      the last 10 go in "episodes" (title, date, length, link, short blurb, topics and tags).
   3. Store the show's cover from Spotify in "artwork" (small, reliable image; used first on the site).
-  4. Every episode in the feed goes into the searchable archive, assets/data/episodes.json. The archive
+  4. Every episode in the feed goes into the searchable archive, one file per show in
+     assets/data/episodes/<spotifyId>.json (plus index.json with the counts). The archive
      is merged with the previous one, so episodes stay listed after a feed stops carrying them.
 If anything fails for a show, its previous details are kept. Standard library only.
 """
@@ -25,7 +26,8 @@ from pathlib import Path
 from taxonomy import classify
 
 OUT = Path(__file__).resolve().parent.parent / "assets" / "data" / "podcasts.json"
-ARCHIVE = OUT.with_name("episodes.json")
+ARCHIVE_DIR = OUT.parent / "episodes"     # one file per show: a show page loads only its own episodes,
+LEGACY_ARCHIVE = OUT.with_name("episodes.json")  # and an update rewrites only the shows that changed
 TEXT_KEPT = 600  # characters of show notes kept per archived episode, for search
 UA = {"User-Agent": "Mozilla/5.0 (compatible; GridbaseFeedReader/1.0)"}
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
@@ -142,8 +144,8 @@ def feed_episodes(feed_url, show):
 
 
 def archive_entry(show_id, ep):
-    """Compact archive record: short keys keep episodes.json small."""
-    text = ep["notes"] if len(ep["notes"]) <= TEXT_KEPT else ep["notes"][:TEXT_KEPT].rsplit(" ", 1)[0] + "…"
+    """Compact archive record: short keys keep the archive small."""
+    text = trim_text(ep["notes"])
     rec = {"s": show_id, "t": ep["title"], "d": ep["date"]}
     if ep["minutes"]:
         rec["m"] = ep["minutes"]
@@ -160,6 +162,28 @@ def archive_entry(show_id, ep):
     return rec
 
 
+def trim_text(text):
+    text = text or ""
+    return text if len(text) <= TEXT_KEPT else text[:TEXT_KEPT].rsplit(" ", 1)[0].rstrip("…") + "…"
+
+
+def load_archive():
+    """Every archived episode: the per-show files, plus the old single-file archive if it is still there."""
+    recs = []
+    if LEGACY_ARCHIVE.exists():
+        recs += json.loads(LEGACY_ARCHIVE.read_text()).get("episodes", [])
+    for f in sorted(ARCHIVE_DIR.glob("*.json")) if ARCHIVE_DIR.exists() else []:
+        if f.name != "index.json":
+            recs += json.loads(f.read_text()).get("episodes", [])
+    return recs
+
+
+def write_show_file(path, show_id, recs):
+    """One episode per line, so a new episode shows up in git as a one-line change."""
+    body = ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in recs)
+    path.write_text(f'{{"show":{json.dumps(show_id)},"episodes":[\n{body}\n]}}\n')
+
+
 def merge_archive(old, fresh_by_show):
     """Fresh feed episodes replace the archived copies; archived episodes a feed no longer carries stay."""
     key = lambda r: (r["s"], r["t"].casefold(), r["d"])
@@ -173,7 +197,7 @@ def merge_archive(old, fresh_by_show):
 def main():
     data = json.loads(OUT.read_text())
     before = json.dumps(data["shows"])
-    archive = json.loads(ARCHIVE.read_text()) if ARCHIVE.exists() else {}
+    archive_old = load_archive()
     fresh = {}
     for show in data["shows"]:
         try:
@@ -205,24 +229,41 @@ def main():
     from datetime import datetime
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     ids = {s["spotifyId"] for s in data["shows"]}
-    old_eps = [r for r in archive.get("episodes", []) if r.get("s") in ids]  # drop shows no longer listed
+    old_eps = [r for r in archive_old if r.get("s") in ids]  # drop shows no longer listed
     episodes = merge_archive(old_eps, fresh)
-    # Re-tag every archived episode, so changes to the taxonomy apply to old episodes too.
+    # Re-tag (and re-trim) every archived episode, so taxonomy changes apply to old episodes too.
     by_id = {s["spotifyId"]: s for s in data["shows"]}
     for r in episodes:
+        if r.get("x"):
+            r["x"] = trim_text(r["x"])
         _, topics, tags = topics_for(r["t"], r.get("x", ""), by_id[r["s"]])
         r.pop("k", None); r.pop("g", None)
         if topics:
             r["k"] = topics
         if tags:
             r["g"] = tags
-    if episodes != archive.get("episodes"):
-        counts = {}
-        for r in episodes:
-            counts[r["s"]] = counts.get(r["s"], 0) + 1
-        ARCHIVE.write_text(json.dumps({"updatedAt": now, "counts": counts, "episodes": episodes},
-                                      ensure_ascii=False, separators=(",", ":")) + "\n")
-        print(f"Saved episodes.json: {len(episodes)} episodes")
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    per_show = {i: [] for i in ids}
+    for r in episodes:
+        per_show[r["s"]].append(r)
+    changed = 0
+    for show_id, recs in per_show.items():
+        path = ARCHIVE_DIR / f"{show_id}.json"
+        old_recs = json.loads(path.read_text()).get("episodes") if path.exists() else None
+        if recs != old_recs:
+            write_show_file(path, show_id, recs)
+            changed += 1
+    for f in ARCHIVE_DIR.glob("*.json"):  # shows no longer listed
+        if f.name != "index.json" and f.stem not in ids:
+            f.unlink()
+    if LEGACY_ARCHIVE.exists():
+        LEGACY_ARCHIVE.unlink()
+    index_path = ARCHIVE_DIR / "index.json"
+    counts = {i: len(per_show[i]) for i in sorted(ids)}
+    old_index = json.loads(index_path.read_text()) if index_path.exists() else {}
+    if changed or old_index.get("counts") != counts:
+        index_path.write_text(json.dumps({"updatedAt": now, "counts": counts}, indent=1) + "\n")
+    print(f"Archive: {len(episodes)} episodes, {changed} show files updated")
     if json.dumps(data["shows"]) != before:
         data["updatedAt"] = now
         OUT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
