@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T19:06:35+00:00",
+  "fetchedAt": "2026-12-22T01:00:14+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,6 +151,166 @@
   ],
   "items": [
     {
+      "title": "Trump DOE reinstates $189M award for clean cement startup",
+      "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
+      "date": "2026-12-21T23:00:00+00:00",
+      "author": "Maria Gallucci",
+      "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial decarbonization…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "policy",
+      "topics": [
+        "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs",
+      "url": "https://www.powermag.com/the-power-interview-newcleo-ceo-discusses-design-deployment-of-smrs/",
+      "date": "2026-12-21T22:15:47+00:00",
+      "author": "Darrell Proctor",
+      "summary": "Recent innovations in the nuclear power sector have increasingly focused on small modular reactors (SMRs). Like conventional nuclear plants, SMRs generate heat from nuclear fission to produce electricity, industrial steam, or district…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Brazil court rulings divide rare earth developers",
+      "url": "https://www.mining.com/brazil-court-rulings-divide-rare-earth-developers/",
+      "date": "2026-12-21T21:53:00+00:00",
+      "author": "Blair McBride",
+      "summary": "Separate judges at the Minas Gerais Court of Justice ruled on challenges to the suspension of licence assessments for the projects.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Europe’s phase-out of Russian gas enters its final and toughest phase",
+      "url": "https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/",
+      "date": "2026-12-21T21:34:32+00:00",
+      "author": "Elena Benaim",
+      "summary": "Brussels has a plan to end EU gas imports from Russia in 2027. But to succeed, the bloc will need to do two things.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Ero Copper faces extended Brazil mine shutdown",
+      "url": "https://www.mining.com/ero-copper-faces-extended-brazil-mine-shutdown/",
+      "date": "2026-12-21T21:26:00+00:00",
+      "author": "Frédéric Tomesco",
+      "summary": "The shutdown, now approaching four weeks, threatens to derail production growth at one of Ero’s key assets.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Ukraine Takes Down Putin’s Bridge",
+      "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+      "date": "2026-12-21T21:23:10+00:00",
+      "author": "Sam Skove",
+      "summary": "It was the second strike on the bridge linking Crimea to Russia in a month.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "COP31: ‘Indigenous Peoples Too Often Remain Confined to the Role of Observers’",
+      "url": "https://www.ipsnews.net/2026/12/cop31-indigenous-peoples-too-often-remain-confined-to-the-role-of-observers/",
+      "date": "2026-12-21T20:04:58+00:00",
+      "author": "CIVICUS",
+      "summary": "CIVICUS discusses the failure of negotiations at the COP31 climate summit with Hindou Oumarou Ibrahim, founder and president of the Association for Indigenous Peul Women and Peoples of Chad, an organisation that promotes climate change…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Trump keeps Minnesota coal plant open amid its clean energy transition",
+      "url": "https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open",
+      "date": "2026-12-21T20:00:00+00:00",
+      "author": "Jeff St. John",
+      "summary": "For a decade, the utility Xcel Energy has been working on plans to shut down a Minnesota coal plant and replace it with clean energy and batteries. Now, days before that coal-fired facility was set to shutter, the Trump administration has…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "fossil",
+      "topics": [
+        "fossil",
+        "renewables",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "At Year’s End, How Much Ukrainian Endurance Is Left?",
+      "url": "https://warontherocks.com/at-years-end-how-much-ukrainian-endurance-is-left/",
+      "date": "2026-12-21T19:15:18+00:00",
+      "author": "Nicole Wiley",
+      "summary": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Fix UN Pay to Reward Service, Not Lifestyle: A Blueprint for Skilled, Service-Driven Workforce",
+      "url": "https://www.ipsnews.net/2026/12/fix-un-pay-to-reward-service-not-lifestyle-a-blueprint-for-skilled-service-driven-workforce/",
+      "date": "2026-12-21T19:11:45+00:00",
+      "author": "Shihana Mohamed",
+      "summary": "For more than a century, international civil service compensation has relied on the Noblemaire Principle, which originated in the League of Nations in 1921 and was subsequently adopted by the United Nations. Today, it is implemented…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The road back to democracy in Hungary",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-road-back-to-democracy-in-hungary/",
+      "date": "2026-12-21T19:07:30+00:00",
+      "author": "Laszlo Bruszt",
+      "summary": "Viktor Orbán was democratically ousted in April 2026 after sixteen years of authoritarian consolidation. Reestablishing democracy will depend on whether the groups that defeated Orbán consolidate, or whether a strong multiparty system…",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "A Conversation with Cameron Stanley on AI and the Next Generation of War",
       "url": "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war/",
       "date": "2026-12-21T18:23:33+00:00",
@@ -194,7 +354,7 @@
       "tags": []
     },
     {
-      "title": "New Data Center Load Saving All Customers Rates? CenterPoint Energy Sees $5B Possible in South Texas",
+      "title": "New Data Center Load Saving All Customers’ Rates? CenterPoint Energy Sees $5B Possible in South Texas",
       "url": "https://www.powermag.com/new-data-center-load-saving-all-customers-rates-centerpoint-energy-sees-5b-possible-in-south-texas/",
       "date": "2026-12-21T17:53:07+00:00",
       "author": "Rod Walton",
@@ -213,7 +373,7 @@
       "url": "https://foreignpolicy.com/2026/12/21/putin-russia-ukraine-war-imaginary-peace/",
       "date": "2026-12-21T17:46:40+00:00",
       "author": "Alexander Baunov",
-      "summary": "Fake war maps and sheer bluffing aim to shape Western perceptions and avoid negotiations.",
+      "summary": "Fake war maps and bluffing aim to shape Western perceptions and avoid negotiations.",
       "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics",
@@ -599,6 +759,62 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "date": "2026-12-21T12:00:00+00:00",
+      "author": "",
+      "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "date": "2026-12-21T12:00:00+00:00",
+      "author": "",
+      "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "date": "2026-12-21T12:00:00+00:00",
+      "author": "",
+      "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Famine projected in three areas of South Sudan by March",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "date": "2026-12-21T12:00:00+00:00",
+      "author": "",
+      "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -1257,20 +1473,6 @@
       ]
     },
     {
-      "title": "What in the World?",
-      "url": "https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/",
-      "date": "2026-12-18T19:03:28+00:00",
-      "author": "Drew Gorman",
-      "summary": "Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics",
       "url": "https://thediplomat.com/2026/12/uzbekistans-nuclear-gamble-money-water-and-geopolitics/",
       "date": "2026-12-18T18:57:00+00:00",
@@ -1541,34 +1743,6 @@
       "tags": []
     },
     {
-      "title": "Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance",
-      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-joined-bfm-89-9-on-the-proposed-changes-in-the-g20-joint-declaration-on-trade-ai-and-dollar-dominance/",
-      "date": "2026-12-18T15:29:43+00:00",
-      "author": "dghadiali",
-      "summary": "Listen to the full interview here",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Chhangani quoted in Valor International on the G20 surviving despite considerable tensions",
-      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-valor-international-on-the-g20-surviving-despite-considerable-tensions/",
-      "date": "2026-12-18T15:28:40+00:00",
-      "author": "dghadiali",
-      "summary": "Read the full article here",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "What a China-US Strategic Stalemate Means for the World",
       "url": "https://thediplomat.com/2026/12/what-a-china-us-strategic-stalemate-means-for-the-world/",
       "date": "2026-12-18T15:22:00+00:00",
@@ -1699,48 +1873,6 @@
       "date": "2026-12-18T12:00:00+00:00",
       "author": "",
       "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-      "date": "2026-12-18T12:00:00+00:00",
-      "author": "",
-      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-      "date": "2026-12-18T12:00:00+00:00",
-      "author": "",
-      "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-      "date": "2026-12-18T12:00:00+00:00",
-      "author": "",
-      "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
@@ -2064,21 +2196,6 @@
       "tags": []
     },
     {
-      "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
-      "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
-      "date": "2026-12-17T20:26:52+00:00",
-      "author": "Sonal C. Patel",
-      "summary": "Six months after its Ward 250 high-temperature gas-cooled reactor (HTGR) achieved criticality in Utah, Valar Atomics has secured Department of Energy (DOE) authorization to conduct unrestricted operations within the reactor’s approved…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear",
-        "policy"
-      ],
-      "tags": []
-    },
-    {
       "title": "Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender",
       "url": "https://www.mining.com/ivanhoe-shares-rebound-with-copper-price-despite-congo-order-to-scrap-kamoa-kakula-tender/",
       "date": "2026-12-17T18:30:51+00:00",
@@ -2294,22 +2411,6 @@
       ]
     },
     {
-      "title": "Chile charges Anglo American over Los Bronces discharges",
-      "url": "https://www.mining.com/chile-charges-anglo-american-over-los-bronces-discharges/",
-      "date": "2026-12-17T13:33:00+00:00",
-      "author": "Cecilia Jamasmie",
-      "summary": "The copper miner faces up to $13.8 million in fines, and prosecutors have also opened a separate criminal investigation.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity",
       "url": "https://www.energy-storage.news/statkraft-verano-advance-chile-solar-plus-storage-projects-1gwh-bess-capacity/",
       "date": "2026-12-17T13:12:04+00:00",
@@ -2327,42 +2428,12 @@
       ]
     },
     {
-      "title": "Antofagasta nears start-up at $4.4 billion Centinela expansion",
-      "url": "https://www.mining.com/antofagasta-nears-start-up-at-4-4-billion-centinela-expansion/",
-      "date": "2026-12-17T12:10:00+00:00",
-      "author": "Cecilia Jamasmie",
-      "summary": "The plant will add 144,000 tonnes of copper a year as Chile’s government looks to raise mine output to 6 million tonnes.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
       "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
       "date": "2026-12-17T12:00:38+00:00",
       "author": "Luba Kassova",
       "summary": "My analysis of the president’s words reveals a shocking picture of racist sexism that has set back women’s public standing President Trump loves geniuses. In recent weeks, as the Nvidia scandal exploded, Trump protectively hailed its CEO…",
       "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-      "date": "2026-12-17T12:00:00+00:00",
-      "author": "",
-      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months…",
-      "source": "UN News",
       "kind": "world",
       "category": "development",
       "topics": [
@@ -2469,20 +2540,6 @@
       "tags": []
     },
     {
-      "title": "Could wind and solar reinvigorate this rural Indiana county?",
-      "url": "https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county",
-      "date": "2026-12-17T08:30:00+00:00",
-      "author": "Kari Lydersen",
-      "summary": "NEWTON COUNTY, Ind. — Mike Blanding could easily have left Newton County behind. His family’s roots in this part of northwest Indiana trace back to the 1860s. He still farms the land, but has also built a lucrative career as a private…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "Nscale is pausing its neocloud bid. What does that mean for the market?",
       "url": "https://www.latitudemedia.com/news/nscale-is-pausing-its-neocloud-bid-what-does-that-mean-for-the-market/",
       "date": "2026-12-16T23:33:16+00:00",
@@ -2521,20 +2578,6 @@
       "tags": [
         "PJM"
       ]
-    },
-    {
-      "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
-      "url": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
-      "date": "2026-12-16T20:00:00+00:00",
-      "author": "Sarah Shemkus",
-      "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to the city of Springfield’s website last week, Palmer Renewable Energy…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
     },
     {
       "title": "The Trump administration’s $4.8-billion bet on Fervo",
@@ -2653,34 +2696,6 @@
       "tags": []
     },
     {
-      "title": "MADAGASCAR: ‘The New President Is Continuing the Practices the Old Regime Was Criticised For’",
-      "url": "https://www.ipsnews.net/2026/12/madagascar-the-new-president-is-continuing-the-practices-the-old-regime-was-criticised-for/",
-      "date": "2026-12-16T08:50:51+00:00",
-      "author": "CIVICUS",
-      "summary": "CIVICUS discusses the prospects for political transition in Madagascar, where last year the army seized power following Gen Z-led protests, with Elliot Randriamandrato, spokesperson for Gen Z Madagasikara, a citizens’ movement of young…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Nuclear Justice Activist, Mountaineer Puts Community at Forefront of Her Advocacy",
-      "url": "https://www.ipsnews.net/2026/12/nuclear-justice-activist-mountaineer-puts-community-at-forefront-of-her-advocacy/",
-      "date": "2026-12-16T08:47:23+00:00",
-      "author": "Oritro Karim",
-      "summary": "In an exclusive interview, Indira Weaver – a Reclaim Community Fellow with the Nuclear Truth Project and a mountaineer from Kazakhstan’s nuclear-affected community – tells IPS about her work to bring community-centred approaches to the…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "How Sudan’s Conflict Explains the World",
       "url": "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
       "date": "2026-12-16T08:30:46+00:00",
@@ -2714,20 +2729,6 @@
       "date": "2026-12-15T21:05:50+00:00",
       "author": "Rebecca Lissner",
       "summary": "Realism is one of the richest intellectual traditions in international affairs, but its meaning has become increasingly contested. What does it mean to be a realist today? And what, if anything, does realism actually prescribe for American…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
-      "url": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
-      "date": "2026-12-15T18:30:31+00:00",
-      "author": "Noel Williams",
-      "summary": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,” where he argued that U.S. military planners have not tested whether they could actually move, sustain, and reinforce large…",
       "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:06:56+00:00",
+  "updatedAt": "2026-12-22T01:00:44+00:00",
   "shows": [
     {
       "spotifyId": "0GT5BuD33AiPnqOzQE7YAE",
@@ -650,11 +650,12 @@
           "date": "2026-12-18",
           "minutes": 64,
           "url": "https://www.volts.wtf/p/catching-up-with-us-green-banks",
+          "audio": "https://api.substack.com/feed/podcast/223282934/99e5cee59afb5e98108a2598a8a9ee8e.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe Green banks are one of the cleverest tools in clean energy policy: put public money in once, lend it out, get it back, lend it again. The…",
-          "category": "renewables",
+          "category": "policy",
           "topics": [
-            "renewables",
-            "policy"
+            "policy",
+            "renewables"
           ],
           "tags": []
         },
@@ -663,9 +664,12 @@
           "date": "2026-12-16",
           "minutes": 55,
           "url": "https://www.volts.wtf/p/decarbonizing-a-blue-city-in-a-red",
+          "audio": "https://api.substack.com/feed/podcast/225306945/bbf6110811d2bece63bfdbdb1a4963ab.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe What can a city do about climate when the state writes its building codes, a private utility controls its power, a county highway…",
-          "category": "general",
-          "topics": [],
+          "category": "renewables",
+          "topics": [
+            "renewables"
+          ],
           "tags": []
         },
         {
@@ -673,12 +677,14 @@
           "date": "2026-12-14",
           "minutes": 12,
           "url": "https://www.volts.wtf/p/best-of-november-2026",
+          "audio": "https://api.substack.com/feed/podcast/229160019/885d9e6d7a4571a86a30e2321b43aab6.mp3",
           "blurb": "This is a free preview of a paid episode. To hear more, visit www.volts.wtf Volts published seven conversations in November — with an electoral analyst, a permitting reform expert, two Brattle Group analysts, a solar repowering executive, the co-founder of Enphase, a data center…",
-          "category": "renewables",
+          "category": "policy",
           "topics": [
+            "policy",
+            "markets",
             "renewables",
-            "datacenters",
-            "policy"
+            "datacenters"
           ],
           "tags": []
         },
@@ -687,9 +693,12 @@
           "date": "2026-12-11",
           "minutes": 83,
           "url": "https://www.volts.wtf/p/the-converging-revolutions-in-energy",
+          "audio": "https://api.substack.com/feed/podcast/216246103/ccd8d9168eac1a4ce61658f0b9ed3295.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe We tend to treat the energy transition and the infotech revolution (including AI) as separate stories, but Ember’s recent report argues…",
-          "category": "general",
-          "topics": [],
+          "category": "renewables",
+          "topics": [
+            "renewables"
+          ],
           "tags": []
         },
         {
@@ -697,6 +706,7 @@
           "date": "2026-12-09",
           "minutes": 163,
           "url": "https://www.volts.wtf/p/the-permitting-bill-passed-now-what",
+          "audio": "https://api.substack.com/feed/podcast/228062104/f72db4e96221e292513813f6b1c124c7.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe The permitting bill is law, but its meaning isn't settled. BAAJA throws open many doors. What walks through them depends on what comes…",
           "category": "policy",
           "topics": [
@@ -709,10 +719,12 @@
           "date": "2026-12-02",
           "minutes": 71,
           "url": "https://www.volts.wtf/p/at-least-for-now-ai-is-making-climate",
+          "audio": "https://api.substack.com/feed/podcast/225084322/1963606032a963265584e1026c98820c.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe The tech giants behind AI data centers also build custom AI tools that help oil companies pump more oil, faster and cheaper. A new paper…",
           "category": "fossil",
           "topics": [
             "fossil",
+            "renewables",
             "datacenters"
           ],
           "tags": []
@@ -722,6 +734,7 @@
           "date": "2026-11-27",
           "minutes": 67,
           "url": "https://www.volts.wtf/p/whats-up-with-agrivoltaics",
+          "audio": "https://api.substack.com/feed/podcast/222993776/f9c08505ab390e8554940b1d366826c0.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe One of solar's biggest political problems is land: more and more rural counties are banning it to protect farmland. Agrivoltaics —…",
           "category": "renewables",
           "topics": [
@@ -734,11 +747,13 @@
           "date": "2026-11-25",
           "minutes": 70,
           "url": "https://www.volts.wtf/p/the-truth-about-data-centers-and",
+          "audio": "https://api.substack.com/feed/podcast/222718244/8fca9dfe21c2aa1abd506c3d77a5d503.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe Are data centers raising everyone else’s electricity rates? The extremely unsatisfying answer is, it depends. A new report puts numbers…",
           "category": "markets",
           "topics": [
             "markets",
-            "datacenters"
+            "datacenters",
+            "policy"
           ],
           "tags": []
         },
@@ -747,6 +762,7 @@
           "date": "2026-11-20",
           "minutes": 66,
           "url": "https://www.volts.wtf/p/can-a-developer-turn-data-centers",
+          "audio": "https://api.substack.com/feed/podcast/221269760/13487908b0fc3cb78c9e2557b3e46cf8.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe When people push for better data centers, they picture hyperscalers — Amazon, say, or Meta. But the company that buys the land, lines up…",
           "category": "datacenters",
           "topics": [
@@ -759,10 +775,12 @@
           "date": "2026-11-18",
           "minutes": 78,
           "url": "https://www.volts.wtf/p/repowering-worn-out-solar-fields",
+          "audio": "https://api.substack.com/feed/podcast/221735644/f574123add626e9fa3015bbe2bf33959.mp3",
           "blurb": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe America’s first big wave of solar power installations, built between 15 and 20 years ago, is hitting middle age. With failing inverters…",
           "category": "renewables",
           "topics": [
-            "renewables"
+            "renewables",
+            "storage"
           ],
           "tags": []
         }
@@ -1102,7 +1120,7 @@
         "notes": "New host Caitlin Connelly looks back at conversations from across 2026 to examine how the power and energy sector is responding to fast-growing demand. From data center interconnection queues to the technologies that could bring new capacity online, the episode revisits the year’s big questions: which projects are real, how quickly can new power be delivered, and what can the grid do with the infrastructure it already has? Tom Falcone, CEO of the Large Public Power Council, explains how utilities are using financial commitments and milestones to test whether large-load requests are real. About two-thirds of requested demand can fall away once customers put money on the table. Caitlin points out Wood Mackenzie’s tracking shows a similar divide: just over 300 GW of large-load capacity is classed as high confidence, alongside another 689 GW of uncommitted pipeline. New cost-recovery rules are raising the bar for projects and changing who bears the risk if a customer walks away. The episode then looks at what can come online faster. Tim Montague, clean-power consultant and host of the Clean Power Hour, makes the case for distributed solar and storage to help customers manage energy costs and provide capacity near load. But smaller projects cannot replace the need for large, firm supply. Jennifer Shafer of Colorado School of Mines and Anna Littlefield of the Payne Institute for Public Policy discuss the progress to watch in nuclear and geothermal, from permits and contracts to plants that actually operate, alongside near-term options such as existing nuclear plants and oil-and-gas drilling expertise. Finally, the conversation turns to advanced conductors and reconductoring. JD Sitton and Theodore Paradise of CTC Global explain how upgrading existing transmission routes could increase capacity, ease congestion, and expand where new loads can connect without waiting for entirely new lines. Taken together, these conversations show why the response to rising demand will depend on separating credible projects from speculative ones, building a mix of new supply, and making better use of the grid already in place. See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
         "image": "https://content.production.cdn.art19.com/images/b6/56/1c/53/b6561c53-206c-4247-a10b-24ba827509b0/c2860f4a864766abfde003250fb48d283b0bd02e55fd77f8d26e983ada7d82f5ccf8d280d42ff7eadf18b30e0ac0b9005c949c6efcc5f5c4f73f1d69c44a3e15.jpeg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fa028ee82fcccb4d5577a5cd4",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fa028ee82fcccb4d5577a5cd4",
       "episodes": [
         {
           "title": "The grid’s 2026 reality check",
@@ -1557,7 +1575,7 @@
         "notes": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027 https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html China’s Floating Stockpile of Iranian Oil Comes to an End https://www.rigzone.com/news/wire/chinas_floating_stockpile_of_iranian_oil_comes_to_an_end-04-dec-2026-185245-article/ Oil Ends Week Lower Amid Market Slump https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/ Microsoft Explores Mexico for Energy to Power Data Centers https://www.rigzone.com/news/wire/microsoft_explores_mexico_for_energy_to_power_data_centers-02-dec-2026-185223-article/ US Overhauls Permitting as Gas Executives Bet on New Pipeline Projects https://energynews.pro/en/us-overhauls-permitting-as-gas-executives-bet-on-new-pipeline-projects 181-mile Trinity CO2 pipeline system: Ozona CCS agrees to acquire Permian network https://pgjonline.com/news/2026/december/181-mile-trinity-co2-pipeline-system-ozona-ccs-agrees-to-acquire-permian-network Petrobras increases production capacity at São Paulo refinery https://www.hydrocarbonprocessing.com/news/2026/12/petrobras-increases-production-capacity-at-sao-paulo-refinery/ Fire at petrochemical plant in Argentina’s Chubut contained, no injuries https://www.hydrocarbonprocessing.com/news/2026/12/fire-at-petrochemical-plant-in-argentinas-chubut-contained-no-injuries/ Direct Lithium Extraction Market Set for Solid Growth Through 2035 https://finance.yahoo.com/energy/articles/direct-lithium-extraction-market-set-150000502.html Chevron presents check for $25,000 for 2026 Day of Giving and Children’s Miracle Network https://www.yahoo.com/news/videos/chevron-presents-check-25-000-000047551.html CITGO Sparks STEM Curiosity with $686,000 in New Grants for Schools in Louisiana, Illinois and Texas https://www.bicmagazine.com/industry/philanthropy-community/citgo-sparks-stem-curiosity-with-new-grants/ Brought to you on OGGN , the largest and most listened to podcast network for the oil and energy industry. Don’t forget to ask a question for our next First Friday Q&A . You ask the questions and we answer them. Enjoying the show? Leave us a review here . Sign up for OGGN newsletters here . Visit the OGGN Merch store here . Curious about podcast advertising? Learn more here . The Weekly Rig Count by Baker Hughes https://rigcount.bakerhughes.com/rig-count-overview More from OGGN … Podcasts LinkedIn Group LinkedIn Company Page",
         "image": "https://feeds.oggn.com/wp-content/uploads/2026/04/ogtw-2026.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f11a11c1bdb4e15150fc09c44",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f11a11c1bdb4e15150fc09c44",
       "episodes": [
         {
           "title": "Oil and Gas This Week | Dec 9 2026 | Ep 414",
@@ -2006,7 +2024,7 @@
         "notes": "Israel has a new prime minister: Gadi Eisenkot. In a speech last week, he announced that his government’s purpose was change. But what will that look like, and how will he get there? Daniel Levy, the president of the U.S./Middle East Project and a former peace negotiator for Israel, joins FP Live to argue that real change will only come from pressuring the new prime minister from within and outside Israel. Plus, Ravi shares his read on the G-20 “Trump show.” White House: The Doral Declaration Sarang Shidore: An Overcorrection in Miami Alexandra Sharp: Empty Chairs Foster Divisions at G-20 Fareed Zakaria: Israel Has a Chance to Turn the Page on Netanyahu John Haltiwanger and Rishi Iyengar: Gaza Remains in Limbo as Eisenkot Takes Over Daniel C. Kurtzer and Aaron David Miller: What Eisenkot Must Do to Repair Relations With the United States Anchal Vohra: Israel’s Abandonment by the World’s Center-Left Is Nearly Complete Learn more about your ad choices. Visit megaphone.fm/adchoices",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/68929e6a-fa54-11f1-9fff-4ff07d19b017/image/291f480df233494bc1666bd79e8641b9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be5785f570d5678fca12bfd6e4",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab000015be5785f570d5678fca12bfd6e4",
       "episodes": [
         {
           "title": "A New Era for Israel?",
@@ -2157,7 +2175,7 @@
         "notes": "Adam and Cameron discuss Evgeny Morozov’s recent essay “ ⁠Max Weber in Silicon Valley?⁠ ” Published this month in the Ideas Letter⁠ , the essay diagnoses at some length—it runs more than 400 pages—what contemporary capitalism has become. Also, a reminder that Adam and Cameron will be recording a live episode of Ones and Tooze at the Festaal Kreuzberg in Berlin on March 15. Tickets are available here . Learn more about your ad choices. Visit megaphone.fm/adchoices",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/a47bf0a0-fa60-11f1-a743-4b046ff2c5ad/image/c9c7d8725955895c6b5ca812e857b58e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f2e4ea4669769f7cea4d20ab6",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f2e4ea4669769f7cea4d20ab6",
       "episodes": [
         {
           "title": "Max Weber in Silicon Valley?",
@@ -2307,7 +2325,7 @@
         "notes": "Spanish voters have firmly ousted Socialist leader Pedro Sánchez after eight years in power. The conservative People’s Party (PP) is preparing to assume power alongside Vox, the far-right party that has proven popular with younger Spanish voters. How will PP leader Alberto Nuñez Feijóo get on with Santiago Abascal, Vox’s charismatic frontman? How far right will Spain move on immigration? And, as Europe’s rightwing politicians gain momentum, how will they change the political mainstream? Gideon speaks to José María de Areilza, a professor at Esade business school and one-time adviser to former Spanish prime minister José María Aznar, and Barney Jopson, the FT’s Madrid bureau chief. Clip: ABC_ES The Rachman Review is presented by Gideon Rachman and produced by Mischa Frankl-Duval. Manuela Saragosa is the executive producer. Sound design by Breen Turner. Flo Phillips is the FT’s head of audio. Read a transcript of this episode on FT.com Hosted on Acast. See acast.com/privacy for more information.",
         "image": "https://assets.pippa.io/shows/62874923a6361b2c768dddbf/1763129187815-1d9f2d07-12ed-47ce-9374-06b5266f2113.jpeg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f783ff1f2abaabf8cd0269708",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f783ff1f2abaabf8cd0269708",
       "episodes": [
         {
           "title": "Spain, Vox and the rise of the European right",
@@ -2456,7 +2474,7 @@
         "notes": "The inaugural Global Summit for Eye Health secured 200 commitments from governments, NGOs, and the private sector. But as the global health community moves on to the next big event, the harder question is what comes next. In this special edition of This Week in Global Development, sponsored by the OneSight EssilorLuxottica Foundation, Devex’s Kate Warren speaks with professor Kovin Naidoo, global head of advocacy and partnerships at the OneSight EssilorLuxottica Foundation, and Dr. Stuart Keel, technical officer for vision and eye care at the World Health Organization. Using eye health as a case study, they ask what it takes to turn global pledges into funded, government-owned, and sustained action. The conversation explores why integrating eye health into primary care and building the evidence base for sustainable financing matter as much as short-term catalytic funding.",
         "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/f4a88a9aa98c0f7f7e79ada84a29e1d6.jpg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f55fd5ca96d90446dba1cf6f8",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f55fd5ca96d90446dba1cf6f8",
       "episodes": [
         {
           "title": "Special edition: Delivering lasting systems change",
@@ -2605,7 +2623,7 @@
         "notes": "For decades, the international campaign to ban landmines was heralded as one of the great successes of humanitarian diplomacy. But that progress is now under threat. The latest Landmine Monitor report documents a rise in deaths from landmines, while several countries are withdrawing from the landmark 1997 treaty that bans anti-personnel mines. Joining me to discuss what is driving these troubling trends is Retired GeneralJames Cowan, CEO of The HALO Trust, one of the world's largest humanitarian mine clearance organizations. We discuss how the changing nature of warfare and the shifting geopolitical landscape are undermining decades of progress against landmines, and what can be done to protect civilians from weapons that continue to kill long after wars have ended",
         "image": "https://static.libsyn.com/p/assets/c/9/a/7/c9a7a5a9fa3f6a5227a2322813b393ee/gloaaldispath.jpg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fe3d1aa0e4ba896deafbe45fe",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fe3d1aa0e4ba896deafbe45fe",
       "episodes": [
         {
           "title": "Why Landmines Are Making a Deadly Comeback",
@@ -2896,15 +2914,28 @@
       "description": "A daily rundown of national security and world events, modelled on the intelligence briefing prepared for the president.",
       "feed": "https://feeds.speakeasystudio.ai/feeds/IJjonugk7iAsLucB/feed.xml",
       "latest": {
-        "title": "December 21st, 2026: Did Putin Just Attack One of His Closest Allies? & Ukraine’s Operation Griffin’s Claws",
+        "title": "PDB Afternoon Bulletin | December 21st, 2026: Ukraine’s Ties to al-Qaeda-Linked Rebels & Russian Sabotage in Europe",
         "date": "2026-12-21",
-        "minutes": 26,
+        "minutes": 17,
         "url": "",
-        "notes": "In this episode of The President’s Daily Brief: • American intelligence officials suspect Russian military intelligence was behind the catastrophic explosions at a Serbian explosives factory. We examine why Moscow may have targeted one of its closest European partners and how the incident fits into Russia’s broader sabotage campaign across Europe. • Ukraine launches another massive assault on the Kerch Bridge as Kyiv reveals details of Operation Griffin’s Claws, an ambitious military campaign to isolate Russian-occupied Crimea. • President Trump prepares for his first meeting with newly installed Israeli Prime Minister Gadi Eisenkot as the White House considers resuming major combat operations against Iran in the new year. • And in today’s Back of the Brief, former Israeli Prime Minister Benjamin Netanyahu is calling for the downfall of his successor’s government as anti-government demonstrations in Tel Aviv turn violent. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. UnderDog: Download Underdog today and get in on the action. New users can score $50 in bonus entries when you play $10. Underdog. Unleash your dog. #ad Trading involves risk, including total loss on positions. Terms apply. Promotion issued by affiliate. For Fantasy contests: Must be 18+ (19+ in AL, NE; 19+ in CO for some games; 21+ in AZ and VA). Concerned with your play? Call 1-800-MY-RESET or 1-800-GAMBLER. NY: Call the 24/7 HOPEline at 1-877-8-HOPENY or Text HOPENY Rugiet: Rugiet is offering our listeners 15% off your first order at https://rugiet.com/PDB Goldbelly: Impress your family and friends - get free shipping and 20% off your first order at https://GOLDBELLY.com with code PDB. YouTube: youtube.com/@presidentsdailybrief For advertising inquiries, please email Advertising@redseatventures.com",
+        "notes": "In this episode of The PDB Afternoon Bulletin: Troubling new revelations shed light on Ukraine’s relationship with al-Qaeda-linked rebels in West Africa as Kyiv expands its war against Russia. Moscow continues its campaign of sabotage and intimidation across Europe, targeting companies that supply the Ukrainian military. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. YouTube: youtube.com/@presidentsdailybrief UnderDog: Download Underdog today and get in on the action. New users can score $50 in bonus entries when you play $10. Underdog. Unleash your dog. #ad Trading involves risk, including total loss on positions. Terms apply. Promotion issued by affiliate. For Fantasy contests: Must be 18+ (19+ in AL, NE; 19+ in CO for some games; 21+ in AZ and VA). Concerned with your play? Call 1-800-MY-RESET or 1-800-GAMBLER. NY: Call the 24/7 HOPEline at 1-877-8-HOPENY or Text HOPENY Rugiet: Rugiet is offering our listeners 15% off your first order at https://rugiet.com/PDB Goldbelly: Impress your family and friends - get free shipping and 20% off your first order at https://GOLDBELLY.com with code PDB. For advertising inquiries, please email Advertising@redseatventures.com",
         "image": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01f88-f140-7740-aecd-eb99550c84f1/main.jpg?1787235464136"
       },
       "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1ff7858a55a8ca07f98fb48d5a",
       "episodes": [
+        {
+          "title": "PDB Afternoon Bulletin | December 21st, 2026: Ukraine’s Ties to al-Qaeda-Linked Rebels & Russian Sabotage in Europe",
+          "date": "2026-12-21",
+          "minutes": 17,
+          "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/siddotNo67GYkWcL.mp3?u=1797891553",
+          "blurb": "In this episode of The PDB Afternoon Bulletin: Troubling new revelations shed light on Ukraine’s relationship with al-Qaeda-linked rebels in West Africa as Kyiv expands its war against Russia. Moscow continues its campaign of sabotage and intimidation across Europe, targeting…",
+          "category": "geopolitics",
+          "topics": [
+            "geopolitics"
+          ],
+          "tags": []
+        },
         {
           "title": "December 21st, 2026: Did Putin Just Attack One of His Closest Allies? & Ukraine’s Operation Griffin’s Claws",
           "date": "2026-12-21",
@@ -3018,19 +3049,6 @@
           "url": "",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/l63uGP0qOv1LLopS.mp3?u=1797391260",
           "blurb": "In this episode of The PDB Evening Bulletin: • First up—Iran says it has authorized its military to attack American warships in an effort to break the U.S. naval blockade, raising the prospect of a direct confrontation with the U.S. Navy. • Later in the show—Israel has launched…",
-          "category": "geopolitics",
-          "topics": [
-            "geopolitics"
-          ],
-          "tags": []
-        },
-        {
-          "title": "December 15th, 2026: Iran’s Secret War Against America Is Spreading to Europe & Hackers Target NASA",
-          "date": "2026-12-15",
-          "minutes": 23,
-          "url": "",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/nGrg6R6G2ZFF4EPX.mp3?u=1797332837",
-          "blurb": "In this episode of The President’s Daily Brief: • First up—new reporting on a foiled Iranian-backed plot targeting a British air base used by American forces reveals how Tehran is expanding its covert war beyond the Middle East, prompting heightened security measures at U.S…",
           "category": "geopolitics",
           "topics": [
             "geopolitics"
