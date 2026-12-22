@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T16:09:56+00:00",
+  "fetchedAt": "2026-12-22T16:53:43+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -69,7 +69,7 @@
       "site": "https://www.datacenterdynamics.com/",
       "kind": "news",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "MINING.COM",
@@ -151,6 +151,52 @@
   ],
   "items": [
     {
+      "title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+      "url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+      "date": "2026-12-22T16:28:24+00:00",
+      "author": "",
+      "summary": "Firm is building data center for neocloud Nebius",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Texas approves Amazon-Vistra nuclear co-location deal",
+      "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+      "date": "2026-12-22T16:17:09+00:00",
+      "author": "Charles Paullin",
+      "summary": "Conditions on the deal require the data center to reduce load and Vistra to make its plant available to the Electric Reliability Council of Texas system during emergencies.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear",
+        "datacenters",
+        "markets"
+      ],
+      "tags": [
+        "ERCOT"
+      ]
+    },
+    {
+      "title": "Germany awards 2.23 GW in oversubscribed solar auction",
+      "url": "https://www.pv-magazine.com/2026/12/22/germany-awards-2-23-gw-in-oversubscribed-solar-auction/",
+      "date": "2026-12-22T16:15:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Germany's Federal Network Agency (Bundesnetzagentur) awarded 247 ground-mounted solar projects in its final 2026 tender, with a volume-weighted average award price of €0.0448 ($0.048)/kWh, down from €0.0479/kWh in the previous round.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
       "title": "Global database tracks nearly 5,000 battery storage projects",
       "url": "https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects/",
       "date": "2026-12-22T15:30:00+00:00",
@@ -161,6 +207,20 @@
       "category": "storage",
       "topics": [
         "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Congo clears eight miners to resume copper shipments",
+      "url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/",
+      "date": "2026-12-22T15:23:00+00:00",
+      "author": "Felix Njini",
+      "summary": "A fuel-use review initially affected 45 companies, while a separate nationwide suspension of cobalt exports is in force.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
       ],
       "tags": []
     },
@@ -218,6 +278,21 @@
       "topics": [
         "nuclear",
         "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "New DOE equipment rules could stymie grid buildout",
+      "url": "https://www.utilitydive.com/news/one-step-forward-two-steps-back-faster-permitting-with-no-hardware-doesn/886011/",
+      "date": "2026-12-22T14:32:44+00:00",
+      "author": "Andy Klump",
+      "summary": "Restricting the use of foreign-made grid equipment could delay critical energy projects and drive power costs even higher, writes Andy Klump, executive in residence at Engine Ventures.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy",
+        "markets"
       ],
       "tags": []
     },
@@ -614,18 +689,6 @@
       "tags": []
     },
     {
-      "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
-      "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3/",
-      "date": "2026-12-22T08:08:07+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "general",
-      "topics": [],
-      "tags": []
-    },
-    {
       "title": "Sponsored: Getting 800VDC-ready",
       "url": "https://www.datacenterdynamics.com/en/marketwatch/getting-800vdc-ready/",
       "date": "2026-12-22T08:00:00+00:00",
@@ -960,7 +1023,7 @@
       "url": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
       "date": "2026-12-21T17:23:47+00:00",
       "author": "Joe Burns",
-      "summary": "The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps when they need to replace central air conditioning.",
+      "summary": "The new provisions go into effect in May. This is the second state to create code-based incentives for building owners to transition to heat pumps when they need to replace central air conditioning.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "general",
@@ -1034,6 +1097,21 @@
       "category": "datacenters",
       "topics": [
         "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Texas to require large loads to pay transmission costs based on 85% of peak demand",
+      "url": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
+      "date": "2026-12-21T15:42:09+00:00",
+      "author": "Diana DiGangi",
+      "summary": "The billing commences “upon energization of any of the facilities or upgrades” needed to serve the large load customer, irrespective of whether that customer “has energized, is capable of energizing, or is fully using available capacity,”…",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "markets"
       ],
       "tags": []
     },
@@ -2394,20 +2472,6 @@
       "tags": []
     },
     {
-      "title": "Copper price surges back above $12,000 as short sellers retreat",
-      "url": "https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/",
-      "date": "2026-12-17T18:27:51+00:00",
-      "author": "Frik Els",
-      "summary": "Freeport-McMoRan and Southern Copper led a rebound in miners after a tech-stock rally and a softer dollar squeezed speculators betting against the metal.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
-      "tags": []
-    },
-    {
       "title": "States file FERC complaint over PJM governance, citing permitting reform law",
       "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
       "date": "2026-12-17T18:00:00+00:00",
@@ -2490,21 +2554,6 @@
       "category": "transmission",
       "topics": [
         "transmission",
-        "policy"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
-      "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
-      "date": "2026-12-17T15:35:00+00:00",
-      "author": "Diana DiGangi",
-      "summary": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "fossil",
-      "topics": [
-        "fossil",
         "policy"
       ],
       "tags": []
@@ -2674,21 +2723,6 @@
       "tags": []
     },
     {
-      "title": "Highland Electric Fleets adding edge compute to school bus yards",
-      "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
-      "date": "2026-12-16T18:20:43+00:00",
-      "author": "Brian Martucci",
-      "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring on-site generation or local grid upgrades, the company says.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "ev",
-      "topics": [
-        "ev",
-        "transmission"
-      ],
-      "tags": []
-    },
-    {
       "title": "Will PJM’s capacity auction be allowed to stand?",
       "url": "https://www.latitudemedia.com/news/will-pjms-capacity-auction-be-allowed-to-stand/",
       "date": "2026-12-16T16:35:38+00:00",
@@ -2703,21 +2737,6 @@
       "tags": [
         "PJM"
       ]
-    },
-    {
-      "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
-      "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/",
-      "date": "2026-12-16T16:21:23+00:00",
-      "author": "Badar Khan",
-      "summary": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "ev",
-      "topics": [
-        "ev",
-        "datacenters"
-      ],
-      "tags": []
     },
     {
       "title": "What we’ve been reading at The New Humanitarian in 2026, part 2",
