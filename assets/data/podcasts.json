@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:02:38+00:00",
+  "updatedAt": "2026-12-22T16:10:17+00:00",
   "shows": [
     {
       "spotifyId": "0GT5BuD33AiPnqOzQE7YAE",
@@ -9,15 +9,26 @@
       "description": "A weekly roundtable on the biggest stories in energy, from oil and gas to power, renewables and climate policy.",
       "feed": "https://rss.art19.com/the-energy-gang",
       "latest": {
-        "title": "Can LNG have low emissions? Coastal Bend LNG’s bet on carbon capture",
-        "date": "2026-12-15",
-        "minutes": 36,
+        "title": "The Energy Gang Review of the Year 2026",
+        "date": "2026-12-22",
+        "minutes": 61,
         "url": "",
-        "notes": "The US LNG industry is booming, its export capacity growing fast to meet global demand for gas. And that is inevitably raising questions about the consequences for carbon emissions. Coastal Bend LNG is betting that with carbon capture at its plant, and certified low-emissions feed gas, it can supply low-carbon LNG at a price that will still be competitive in world markets. Host Ed Crooks is joined by Keith Shoemaker, Chief Commercial Officer at Coastal Bend LNG. Keith outlines the company’s plans for its proposed 19.2 million tons per year project near Corpus Christi, Texas. The plant would capture dioxide both from its gas processing and from the combustion emissions from its liquefaction and power generation. Keith says the design could reduce CO₂ emissions from liquefaction and eneration by 90–95%, capturing 3.1 million tons a year for each 9.6-million-tonne phase. He puts the project’s emissions intensity at about 9 grams of CO₂-equivalent per megajoule, against an industry benchmark of 18–20 grams. Carbon capture is expensive, but Keith says Coastal Bend’s economics can be made to work by Enbridge’s existing maritime facilities at the site. The Plant will also benefit from US 45Q tax credits, currently worth $85 per ton of stored CO₂ for 12 years. Keith argues that combination can keep the project competitive with other Gulf Coast LNG developments. For European sales, the other piece is methane. New European regulations on the methane emissions intensity of its gas imports have raised concerns among US suppliers. Keith says Coastal Bend can succeed in the European market using certified low-methane gas. He advocates for a book-and-claim system: rather than tracing specific molecules through the integrated gas network, the buyer would acquire the verified environmental attributes for an equivalent volume and retire them in a registry. The conversation also covers Keith’s proposal that European governments should create credits for avoided emissions. Verified emissions reductions from gas and LNG could be used to help offset fees charged under the European Carbon Border Adjustment Mechanism (CBAM) on products such as steel, cement, fertilizer and electricity. Coastal Bend has not yet signed contracts with LNG buyers. Keith says it is in advanced discussions with about half a dozen potential offtakers, and is targeting a final investment decision in early 2028, with operations expected around 2031. The project will whether buyers and policy can reward verified emissions cuts enough to make carbon capture a competitive design choice for LNG. Learn more about the organization behind Coastal Bend LNG, the principles guiding its work, its role in advancing the proposed development, and its commitment to responsible stewardship, regulatory coordination, and clear stakeholder communication. Find out more See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+        "notes": "It has been a momentous year in energy, delivering what have been some of the biggest changes to the industry for decades. In this final show of the year, the Energy Gang crew break down the dramatic events of 2026, explain what they mean, and look ahead to how they might continue to change the world in the years to come. Host Ed Crooks is joined by regular contributors Amy Myers Jaffe, Director of NYU’s Energy, Global Climate Justice and Sustainability Lab, and Dr Melissa Lott, Partner for Energy Technologies at Microsoft. Together they discuss the people, places and technologies that defined the world of energy in 2026, and highlight some of the most important trends that were not given as much attention as they deserved. On the agenda: battery storage, innovation in oil and gas production, the global spread of electric vehicles, the impact of AI, the failure of the COP31 climate talks, and more. Melissa talks about how booming deployment of battery energy storage systems is changing power grids. Amy highlights a bump in the road for autonomous vehicles. This has been a year when climate change and decarbonization have slipped further down the ranking of priorities for governments and businesses around the world. Energy security and affordability, and providing the power needed for AI, have come first. Those imperatives are driving fundamental shifts in the global energy system. But as Ed reminds us, the global climate is still changing, and impacts from that warming have been visible this year. As we look to the future, balancing the world’s need for energy against the threat from climate change is a issue that we will continue to talk about in 2027 and beyond. The World Future Energy Summit, hosted by Masdar and part of Abu Dhabi Sustainability Week, is the leading global platform for clean energy, sustainability, and technological innovation. Bringing together industry leaders, policymakers, investors, innovators, and AI experts, the Summit drives collaboration on renewable energy deployment, decarbonisation strategies, climate technologies, and the infrastructure needed to power a sustainable future. Join the conversation in Abu Dhabi from 12 to 14 January 2027 and be part of the discussions shaping the future of energy. What happens next, happens here. Register now at worldfutureenergysummit.com See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
         "image": "https://content.production.cdn.art19.com/images/eb/77/cd/8a/eb77cd8a-67ce-411b-bf0e-c526711bc1aa/3c13de2a603359e3c72edb66785394ca3cd8d31691034f741cce62e4014c8c528ce94e6791256bba4882574c2084270cc5b6d84e7d332025e5434515d4927872.jpeg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fa309acf7647e36db84d1053b",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fa309acf7647e36db84d1053b",
       "episodes": [
+        {
+          "title": "The Energy Gang Review of the Year 2026",
+          "date": "2026-12-22",
+          "minutes": 61,
+          "url": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/c0985a98-c8f5-40a0-b6aa-86c2e6d15a4a.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+          "blurb": "It has been a momentous year in energy, delivering what have been some of the biggest changes to the industry for decades. In this final show of the year, the Energy Gang crew break down the dramatic events of 2026, explain what they mean, and look ahead to how they might…",
+          "category": "general",
+          "topics": [],
+          "tags": []
+        },
         {
           "title": "Can LNG have low emissions? Coastal Bend LNG’s bet on carbon capture",
           "date": "2026-12-15",
@@ -133,21 +144,6 @@
           "blurb": "As the ADIPEC 2026 conference gets under way, energy security and resilience are the central themes. Technological advances and international conflicts are creating new physical and cyber threats to energy supplies and infrastructure. The energy industry is being called on to…",
           "category": "general",
           "topics": [],
-          "tags": []
-        },
-        {
-          "title": "The future of the grid: Can new technologies deliver more electricity without building more infrastructure?",
-          "date": "2026-10-29",
-          "minutes": 78,
-          "url": "",
-          "audio": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/35145628-0407-48aa-bb53-ecad703c7385.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
-          "blurb": "America needs more electricity, but building new power lines takes time. Some transmission projects in the US have taken more than 20 years to complete. Many others have been blocked completely. With power demand rising rapidly, driven by AI data centres, electrification and…",
-          "category": "datacenters",
-          "topics": [
-            "datacenters",
-            "transmission",
-            "markets"
-          ],
           "tags": []
         }
       ]
@@ -485,7 +481,7 @@
         "notes": "Demand response, where homes and businesses shift or cut their electricity use when the grid needs it, can be an important tool for the energy transition. But the International Energy Agency sums up the worldwide picture in its Electricity 2026 report, showing around 100 gigawatts of demand response in use as of 2024. That’s about one-sixth of what home air conditioning alone adds to peak demand. There’s certainly room to do more on this front. Over the years on the Energy Transition Show, we’ve been able to follow some innovative projects on the customer’s side of the meter, from their start as pilots to the programs they grew into. One example is from Episode #8 in 2015, when our host Chris Nelder spoke with Jason Burwen, then policy and advocacy director of the Energy Storage Association, about Con Edison’s Brooklyn-Queens Demand Management program, which paid for cuts in peak demand to defer about $1 billion in planned grid work, including a new substation. This year, Con Edison reported the program has achieved 69 megawatts of peak load relief against an original goal of 52, and the substation it says the program helped put off is set to arrive about eleven years later than initially planned. On today’s episode, we survey how far demand response has come, and where it could contribute more to the energy transition, by starting in Britain, where the Clean Power 2030 plan aims for at least 95% of electricity generation from low-carbon sources by 2030, and says homes and businesses could provide 10 to 12 gigawatts of flexibility. On regulator Ofgem’s Inside Energy podcast, we hear its case for making participation as easy as possible for households, and then listen in on a House of Commons session from September 2026, where MPs and witnesses discuss ways to go beyond pilots. We’ll follow the New York Public Service Commission as it approves the Brooklyn-Queens program in 2014 and extends it a few years later. And we’ll return to Episode #232 from 2024, where Michael Murray, president of the Mission:data Coalition, looks at how few US customers are on rates that vary with time, and how their devices could do the work for them. Featured in this episode , with titles as they were at the time of each recording: Public recordings , excerpts from official proceedings: British House of Commons Energy Security and Net Zero Committee , “Reviewing the electricity market,” September 2, 2026: Jack Presley Abbott, Director for Energy Systems Management and Security at Ofgem, Andy Manning, Head of Energy System Transformation at Citizens Advice, and Laura Sandys, for the Energy Geeks, giving evidence, with Bill Esterson MP, the committee’s Chair, and Graeme Downie MP The committee recording is by the UK Parliamentary Recording Unit, used under license, with our thanks. Recordings used with permission , excerpts in the order we hear them: Inside Energy, an Ofgem podcast , episode 7, “Flexibility and How Consumers Will Shape the Future,” December 19, 2025: Marzia Zafar, Deputy Director, and Ashley Malster, Senior Flexibility Strategist, both at Ofgem, and Tom Luff of Energy Systems Catapult, with presenter Clare Nasir New York State Public Service Commission , session of December 11, 2014, on Brooklyn-Queens Demand Management: Chair Audrey Zibelman New York State Public Service Commission , session of July 13, 2017, on extending Brooklyn-Queens Demand Management: Chair John B. Rhodes, Commissioner Gregg Sayre and Marco Padula, Deputy Director for Market Structure at the Department of Public Service Our thanks to Ofgem and to the New York State Department of Public Service for permission to use these recordings. Energy Transition Show episodes , excerpts in the order we hear them: Jason Burwen , then Policy and Advocacy Director of the Energy Storage Association, now part of the American Clean Power Association (currently VP of Policy and Strategy at GridStor), on Episode #8 (2015) Michael Murray , co-founder and President of the Mission:dat",
         "image": "https://cdn.xenetwork.org/ets/wp-content/uploads/sites/2/powerpress/ETS-PodcastArtwork-full.png"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f21bb9da473d0d1a97a3f6090",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f21bb9da473d0d1a97a3f6090",
       "episodes": [
         {
           "title": "[Episode #289] – Beyond the Pilot",
@@ -801,7 +797,7 @@
         "notes": "Instead of reflecting on the past year in the energy sector, Catalyst wraps up 2026 with a look to the future. Shayle sits down with industry expert Jesse Jenkins, co-founder and CTO of Firma Power and founder of Princeton University's ZERO Lab , to dig into the biggest trends to watch in 2027. Together, they consider the finer points of BAAJA implementation, explore whether political backlash against AI data centers is reaching a boiling point and discuss how cutting-edge technologies like high-temperature heat batteries could transform the U.S. power grid in the years to come. They also cover: - The biggest risks to grid outages, from cyber attacks to data center voltage trips to extreme weather events - How rising electricity bills and affordability concerns are forcing Democrats to rethink their energy agenda - The rising data center backlash, including potential moratoria and subsidizing residential bills - How flat data center loads, utility-scale batteries, and advanced EV charging could help optimize grid utilization and lower residential electricity rates Resources: - Catalyst : Can the fossil gas supply handle the AI boom? - Catalyst : Do data centers really increase electricity prices? - Catalyst : What comes after the data center backlash? - Open Circuit : Was the permitting bill a start of a new political era? - Open Circuit : Why everyone is talking about grid utilization Credits: Hosted by Shayle Kann. Produced and edited by Max Savage Levenson. Original music and engineering by Sean Marquand. Stephen Lacey is our executive editor. Catalyst is brought to you by EnergyHub. Peak season puts every grid to the test — and the utilities that pass are the ones that built flexible capacity before they needed it. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com . Catalyst is brought to you by GridBeyond. GridBeyond is the world’s leading technology platform for managing distributed and flexible energy resources. Learn more by visiting GridBeyond.com . Catalyst is brought to you by Antenna Group, the strategic communications and marketing partner behind the biggest names in energy, climate, and infrastructure. For three decades, Antenna has helped breakout companies amplify their stories, build reputation, differentiate from the competition, define new categories and accelerate growth. Learn more at antennagroup.com .",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/d2f3b172-3bc3-11ec-a455-6f999fef6a5d/image/fbec5c0a5554c2cf93735bd48e4c42a1.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f98a4b7551e425291e700098a",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f98a4b7551e425291e700098a",
       "episodes": [
         {
           "title": "2027 trends to watch, with Jesse Jenkins",
@@ -955,15 +951,30 @@
       "description": "A weekly panel breaking down the business and economics of the energy transition.",
       "feed": "https://feeds.megaphone.fm/opencircuit",
       "latest": {
-        "title": "The AI power outlook for 2027: What's real, what's not?",
-        "date": "2026-12-15",
-        "minutes": 64,
+        "title": "The wildest year in energy",
+        "date": "2026-12-22",
+        "minutes": 45,
         "url": "",
-        "notes": "For the last few years, data centers have set the terms of development. Now everyone else is setting the terms for them. Utilities are writing a whole new class of tariffs. Washington passed a permitting law that makes data centers pay for grid upgrades. And voters across the country are rejecting development. This has enormous implications for how we build power: how much, how fast, what kind, and who pays for it. In this episode, Stephen sits down with Latitude Media senior reporter Maeve Allsup and Latitude Intelligence research director Nick Zenkin for a conversation on the new terms of power. This discussion was recorded live as part of the Latitude Dispatch series. We’ll dig into the gap between signed and reported data center load, how much of the supply gap clean energy can fill, why so few data centers want to be flexible, and how market reforms are shaping up around the country. Want to see what’s real in the data center pipeline? Explore Latitude Intelligence , our platform tracking data center load and tariff terms, utility by utility. And catch our next Latitude Dispatch live at latitudemedia.com/events . Open Circuit is brought to you by EnergyHub. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com . Open Circuit is brought to you by Giving Green. Giving Green researches the climate nonprofits best positioned for the next big climate win, and sends 100% of every dollar donated to the Giving Green Fund to them. Make your first gift before 2027, and it’s matched up to $500. Go to GivingGreen.earth/Circuit or select Open Circuit at checkout. Open Circuit is brought to you by Everyday Electric. Everyday Electric simplifies savings at home, helping support a more reliable, affordable grid. Operating the country’s largest residential VPP, it coordinates 6+ GW of capacity across connected products. Learn more at everydayelectric.com .",
+        "notes": "In 2026, energy stopped being a sector story and became central to many of the world’s biggest events: a war with Iran that upended the global oil market; a historic U.S. election that turned on electricity prices and data centers; and an AI buildout that shook up markets, geopolitics, and the utility compact. In this year-end episode, we dive into some of the biggest storylines of 2026, from global energy investments, to the gas bonanza, to the extreme backlash to AI infrastructure. We start with a rundown of the top numbers that defined the year. Then we pick the words of the year, and trends that we would keep or kill. Finally, we’ll end with our most and least confident predictions for 2027. Open Circuit is brought to you by EnergyHub. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com . Open Circuit is brought to you by Giving Green. Giving Green researches the climate nonprofits best positioned for the next big climate win, and sends 100% of every dollar donated to the Giving Green Fund to them. Make your first gift before 2027, and it’s matched up to $500. Go to GivingGreen.earth/Circuit or select Open Circuit at checkout. Open Circuit is brought to you by Everyday Electric. Everyday Electric simplifies savings at home, helping support a more reliable, affordable grid. Operating the country’s largest residential VPP, it coordinates 6+ GW of capacity across connected products. Learn more at everydayelectric.com .",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/7ec68a0c-e24b-11ef-b277-7b3d3c3c73b9/image/796dd136afa5782eae8ad683dd946957.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
       "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f82393edffecf4fe4af073720",
       "episodes": [
+        {
+          "title": "The wildest year in energy",
+          "date": "2026-12-22",
+          "minutes": 45,
+          "url": "",
+          "audio": "https://traffic.megaphone.fm/PSMI5548598028.mp3",
+          "blurb": "In 2026, energy stopped being a sector story and became central to many of the world’s biggest events: a war with Iran that upended the global oil market; a historic U.S. election that turned on electricity prices and data centers; and an AI buildout that shook up markets…",
+          "category": "datacenters",
+          "topics": [
+            "datacenters",
+            "markets",
+            "fossil"
+          ],
+          "tags": []
+        },
         {
           "title": "The AI power outlook for 2027: What's real, what's not?",
           "date": "2026-12-15",
@@ -1086,20 +1097,6 @@
           "topics": [
             "renewables",
             "nuclear"
-          ],
-          "tags": []
-        },
-        {
-          "title": "Live: A new era for grid flexibility?",
-          "date": "2026-10-20",
-          "minutes": 58,
-          "url": "",
-          "audio": "https://traffic.megaphone.fm/PSMI9340386859.mp3",
-          "blurb": "The last few months have brought more momentum for grid flexibility than the last decade. All across the country, load growth is pushing policymakers to leverage DERs and other flexibility tech to get more out of the grid we’ve already built. But can utilities count on it? This…",
-          "category": "storage",
-          "topics": [
-            "storage",
-            "datacenters"
           ],
           "tags": []
         }
@@ -1575,7 +1572,7 @@
         "notes": "Sponsored by NavVis – Laser Scanning Solutions & Digital Twin Technology Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027 https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html China’s Floating Stockpile of Iranian Oil Comes to an End https://www.rigzone.com/news/wire/chinas_floating_stockpile_of_iranian_oil_comes_to_an_end-04-dec-2026-185245-article/ Oil Ends Week Lower Amid Market Slump https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/ Microsoft Explores Mexico for Energy to Power Data Centers https://www.rigzone.com/news/wire/microsoft_explores_mexico_for_energy_to_power_data_centers-02-dec-2026-185223-article/ US Overhauls Permitting as Gas Executives Bet on New Pipeline Projects https://energynews.pro/en/us-overhauls-permitting-as-gas-executives-bet-on-new-pipeline-projects 181-mile Trinity CO2 pipeline system: Ozona CCS agrees to acquire Permian network https://pgjonline.com/news/2026/december/181-mile-trinity-co2-pipeline-system-ozona-ccs-agrees-to-acquire-permian-network Petrobras increases production capacity at São Paulo refinery https://www.hydrocarbonprocessing.com/news/2026/12/petrobras-increases-production-capacity-at-sao-paulo-refinery/ Fire at petrochemical plant in Argentina’s Chubut contained, no injuries https://www.hydrocarbonprocessing.com/news/2026/12/fire-at-petrochemical-plant-in-argentinas-chubut-contained-no-injuries/ Direct Lithium Extraction Market Set for Solid Growth Through 2035 https://finance.yahoo.com/energy/articles/direct-lithium-extraction-market-set-150000502.html Chevron presents check for $25,000 for 2026 Day of Giving and Children’s Miracle Network https://www.yahoo.com/news/videos/chevron-presents-check-25-000-000047551.html CITGO Sparks STEM Curiosity with $686,000 in New Grants for Schools in Louisiana, Illinois and Texas https://www.bicmagazine.com/industry/philanthropy-community/citgo-sparks-stem-curiosity-with-new-grants/ Brought to you on OGGN , the largest and most listened to podcast network for the oil and energy industry. Don’t forget to ask a question for our next First Friday Q&A . You ask the questions and we answer them. Enjoying the show? Leave us a review here . Sign up for OGGN newsletters here . Visit the OGGN Merch store here . Curious about podcast advertising? Learn more here . The Weekly Rig Count by Baker Hughes https://rigcount.bakerhughes.com/rig-count-overview More from OGGN … Podcasts LinkedIn Group LinkedIn Company Page",
         "image": "https://feeds.oggn.com/wp-content/uploads/2026/04/ogtw-2026.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f11a11c1bdb4e15150fc09c44",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f11a11c1bdb4e15150fc09c44",
       "episodes": [
         {
           "title": "Oil and Gas This Week | Dec 9 2026 | Ep 414",
@@ -2017,15 +2014,29 @@
       "description": "Foreign Policy's editors and guests on the week's biggest global stories.",
       "feed": "https://feeds.megaphone.fm/FGP8797000077",
       "latest": {
-        "title": "A New Era for Israel?",
-        "date": "2026-12-17",
-        "minutes": 46,
+        "title": "A Bright Spot in the Energy Market",
+        "date": "2026-12-22",
+        "minutes": 43,
         "url": "",
-        "notes": "Israel has a new prime minister: Gadi Eisenkot. In a speech last week, he announced that his government’s purpose was change. But what will that look like, and how will he get there? Daniel Levy, the president of the U.S./Middle East Project and a former peace negotiator for Israel, joins FP Live to argue that real change will only come from pressuring the new prime minister from within and outside Israel. Plus, Ravi shares his read on the G-20 “Trump show.” White House: The Doral Declaration Sarang Shidore: An Overcorrection in Miami Alexandra Sharp: Empty Chairs Foster Divisions at G-20 Fareed Zakaria: Israel Has a Chance to Turn the Page on Netanyahu John Haltiwanger and Rishi Iyengar: Gaza Remains in Limbo as Eisenkot Takes Over Daniel C. Kurtzer and Aaron David Miller: What Eisenkot Must Do to Repair Relations With the United States Anchal Vohra: Israel’s Abandonment by the World’s Center-Left Is Nearly Complete Learn more about your ad choices. Visit megaphone.fm/adchoices",
-        "image": "https://megaphone-images.spotifycdn.com/podcasts/68929e6a-fa54-11f1-9fff-4ff07d19b017/image/291f480df233494bc1666bd79e8641b9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        "notes": "This year, we learned just how important energy is. When war with Iran all but shut the Strait of Hormuz, the whole world felt it. Even today, Brent crude is up more than 40 percent from a year ago. And countries looked for substitutes. So here’s the good news: The alternative to oil and gas already exists. And at the heart of it all is China, which is building renewables cheaply and at a staggering pace. Environmentalist Bill McKibben says solar power offers a reason to hope in an otherwise gloomy energy and climate crisis. McKibben is the author of the new book Here Comes the Sun: A Last Chance for the Climate and a Fresh Chance for Civilization . This episode is a rerun. The conversation first aired on Nov. 20, 2025. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "image": "https://megaphone-images.spotifycdn.com/podcasts/cba4d3b8-fe16-11f1-a4d2-3b8cf44c8dc4/image/82201dc3340ebaa15f18327f09104730.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be5785f570d5678fca12bfd6e4",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015bef13d861076b9f6de59793a60",
       "episodes": [
+        {
+          "title": "A Bright Spot in the Energy Market",
+          "date": "2026-12-22",
+          "minutes": 43,
+          "url": "",
+          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP5183112600.mp3",
+          "blurb": "This year, we learned just how important energy is. When war with Iran all but shut the Strait of Hormuz, the whole world felt it. Even today, Brent crude is up more than 40 percent from a year ago. And countries looked for substitutes. So here’s the good news: The alternative…",
+          "category": "geopolitics",
+          "topics": [
+            "geopolitics",
+            "markets"
+          ],
+          "tags": []
+        },
         {
           "title": "A New Era for Israel?",
           "date": "2026-12-17",
@@ -2139,19 +2150,6 @@
           "url": "",
           "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP4124717080.mp3",
           "blurb": "Relations between Kyiv and Washington have become particularly rocky this month. U.S. President Donald Trump is making political and diplomatic moves that seem to benefit Moscow. But why, and to what end? How should Kyiv adjust its strategy? Andrea Kendall-Taylor, a former CIA…",
-          "category": "geopolitics",
-          "topics": [
-            "geopolitics"
-          ],
-          "tags": []
-        },
-        {
-          "title": "Why Spain Stands Up to Trump",
-          "date": "2026-10-15",
-          "minutes": 35,
-          "url": "",
-          "audio": "https://mgln.ai/e/211/traffic.megaphone.fm/FGP9550487365.mp3",
-          "blurb": "What’s the best way to navigate the Trump White House? Some countries employ flattery; others look to keep a low profile. Spain is a rare country that openly disagrees with several U.S. positions. On issue after issue, from the war in Iran to immigration policy, Prime Minister…",
           "category": "geopolitics",
           "topics": [
             "geopolitics"
@@ -2914,15 +2912,28 @@
       "description": "A daily rundown of national security and world events, modelled on the intelligence briefing prepared for the president.",
       "feed": "https://feeds.speakeasystudio.ai/feeds/IJjonugk7iAsLucB/feed.xml",
       "latest": {
-        "title": "PDB Afternoon Bulletin | December 21st, 2026: Ukraine’s Ties to al-Qaeda-Linked Rebels & Russian Sabotage in Europe",
-        "date": "2026-12-21",
-        "minutes": 17,
+        "title": "December 22nd, 2026: Iran’s Deepening Energy Crisis & Netanyahu’s Strike Plans",
+        "date": "2026-12-22",
+        "minutes": 25,
         "url": "",
-        "notes": "In this episode of The PDB Afternoon Bulletin: Troubling new revelations shed light on Ukraine’s relationship with al-Qaeda-linked rebels in West Africa as Kyiv expands its war against Russia. Moscow continues its campaign of sabotage and intimidation across Europe, targeting companies that supply the Ukrainian military. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. YouTube: youtube.com/@presidentsdailybrief UnderDog: Download Underdog today and get in on the action. New users can score $50 in bonus entries when you play $10. Underdog. Unleash your dog. #ad Trading involves risk, including total loss on positions. Terms apply. Promotion issued by affiliate. For Fantasy contests: Must be 18+ (19+ in AL, NE; 19+ in CO for some games; 21+ in AZ and VA). Concerned with your play? Call 1-800-MY-RESET or 1-800-GAMBLER. NY: Call the 24/7 HOPEline at 1-877-8-HOPENY or Text HOPENY Rugiet: Rugiet is offering our listeners 15% off your first order at https://rugiet.com/PDB Goldbelly: Impress your family and friends - get free shipping and 20% off your first order at https://GOLDBELLY.com with code PDB. For advertising inquiries, please email Advertising@redseatventures.com",
+        "notes": "In this episode of The President’s Daily Brief: Iran orders its third nationwide shutdown this month as crippling energy shortages, a shrinking economy and growing divisions within the ruling establishment put mounting pressure on the Islamic Republic. Former Israeli Prime Minister Benjamin Netanyahu claims he ordered preparations for a massive attack on Iran just one day before leaving office, raising questions about how close Israel came to launching another major military operation. Ukrainian President Volodymyr Zelensky faces a potential political challenge as his former military commander prepares to return home after reportedly refusing to rule out a presidential run. And in today’s Back of the Brief, a tip from the FBI helps French intelligence uncover a suspected terrorist plot involving two teenagers with apparent sympathies for both white supremacists and the Islamic State. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. Fi Tracking: Get peace of mind. Fi is offering up to 30% off and free shipping when you visit https://Fitracking.com and enter promo code PDB Aura Frames: Aura is the #1 digital frame loved by millions of families. Visit https://AuraFrames.com/PDB and get up to $40 off select frames plus an additional $5 off your order with the promo code PDB Rugiet: Rugiet is offering our listeners 15% off your first order at https://rugiet.com/PDB YouTube: youtube.com/@presidentsdailybrief For advertising inquiries, please email Advertising@redseatventures.com",
         "image": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01f88-f140-7740-aecd-eb99550c84f1/main.jpg?1787235464136"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1ff7858a55a8ca07f98fb48d5a",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1ff7858a55a8ca07f98fb48d5a",
       "episodes": [
+        {
+          "title": "December 22nd, 2026: Iran’s Deepening Energy Crisis & Netanyahu’s Strike Plans",
+          "date": "2026-12-22",
+          "minutes": 25,
+          "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/uc3L2EaF2OKyrzjB.mp3?u=1797936350",
+          "blurb": "In this episode of The President’s Daily Brief: Iran orders its third nationwide shutdown this month as crippling energy shortages, a shrinking economy and growing divisions within the ruling establishment put mounting pressure on the Islamic Republic. Former Israeli Prime…",
+          "category": "geopolitics",
+          "topics": [
+            "geopolitics"
+          ],
+          "tags": []
+        },
         {
           "title": "PDB Afternoon Bulletin | December 21st, 2026: Ukraine’s Ties to al-Qaeda-Linked Rebels & Russian Sabotage in Europe",
           "date": "2026-12-21",
@@ -3036,19 +3047,6 @@
           "url": "",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/U3rc118fD0xgiByj.mp3?u=1797418780",
           "blurb": "In this episode of The President’s Daily Brief: • First up—Iran’s deepening economic crisis is fueling a fresh wave of domestic unrest, with workers, pensioners and students taking to the streets as the country grapples with soaring inflation, energy shortages and deteriorating…",
-          "category": "geopolitics",
-          "topics": [
-            "geopolitics"
-          ],
-          "tags": []
-        },
-        {
-          "title": "PDB Evening Bulletin | December 15th, 2026: Iran Orders Military to Target U.S. Navy & Eisenkot’s First Military Operation",
-          "date": "2026-12-16",
-          "minutes": 14,
-          "url": "",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/l63uGP0qOv1LLopS.mp3?u=1797391260",
-          "blurb": "In this episode of The PDB Evening Bulletin: • First up—Iran says it has authorized its military to attack American warships in an effort to break the U.S. naval blockade, raising the prospect of a direct confrontation with the U.S. Navy. • Later in the show—Israel has launched…",
           "category": "geopolitics",
           "topics": [
             "geopolitics"
