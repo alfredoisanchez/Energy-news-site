@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T21:41:14+00:00",
+  "fetchedAt": "2026-12-22T22:04:53+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,12 +151,40 @@
   ],
   "items": [
     {
+      "title": "As Russia probes NATO airspace, Europe debates defending Ukraine’s skies",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/",
+      "date": "2026-12-22T21:50:41+00:00",
+      "author": "Maksym Beznosiuk, Zahar Hryniv",
+      "summary": "With Russian aerial incursions increasing along NATO’s eastern flank, European countries are once again debating whether the time has come to begin defending the skies over Ukraine, write Maksym Beznosiuk and Zahar Hryniv.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Braw in Foreign Policy on a near sabotage attempt by the Russian shadow fleet",
       "url": "https://www.atlanticcouncil.org/commentary/braw-in-foreign-policy-on-a-near-sabotage-attempt-by-the-russian-shadow-fleet/",
       "date": "2026-12-22T21:11:04+00:00",
       "author": "Elisabeth Braw",
       "summary": "On December 22, Elisabeth Braw was published in Foreign Policy discussing how Finnish authorities stopped an attempted sabotage attack by Russia’s shadow fleet in the Baltic Sea.",
       "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "China’s Year on Edge",
+      "url": "https://foreignpolicy.com/2026/12/22/china-year-review-2026-ccp-military-purge-huang-nvidia-ai-trump-economy/",
+      "date": "2026-12-22T21:07:16+00:00",
+      "author": "James Palmer",
+      "summary": "Facing struggles on the home front, Beijing has done well for itself on the world stage.",
+      "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -1702,20 +1730,6 @@
       "tags": []
     },
     {
-      "title": "The Last Time a President Testified Before Congress",
-      "url": "https://foreignpolicy.com/2026/12/21/ford-nixon-pardon-congress-investigation/",
-      "date": "2026-12-21T11:00:58+00:00",
-      "author": "Julian E. Zelizer",
-      "summary": "Will Democratic lawmakers once again meet the anti-establishment mood as they did in 1974?",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Tom Brown’s special recipe: the porridge saving lives in Nigeria",
       "url": "https://www.theguardian.com/global-development/2026/dec/21/health-tom-brown-porridge-maiduguri-borno-nigeria-us-aid-cuts-malnutrition",
       "date": "2026-12-21T10:00:33+00:00",
@@ -2128,22 +2142,6 @@
       "tags": []
     },
     {
-      "title": "US-Brazil trade has more potential than tariffs suggest",
-      "url": "https://www.atlanticcouncil.org/dispatches/us-brazil-trade-has-more-potential-than-tariffs-suggest/",
-      "date": "2026-12-18T19:05:39+00:00",
-      "author": "Valentina Sader and Ignacio Albe",
-      "summary": "Despite recent trade tensions and longstanding commercial barriers, opportunities to strengthen bilateral economic ties remain strong.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "Sprott, Yellow Cake eye $10 billion uranium fund",
       "url": "https://www.mining.com/sprott-yellow-cake-eye-10-billion-uranium-fund/",
       "date": "2026-12-18T17:44:05+00:00",
@@ -2399,11 +2397,11 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2413,11 +2411,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
