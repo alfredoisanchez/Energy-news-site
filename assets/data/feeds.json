@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T01:00:14+00:00",
+  "fetchedAt": "2026-12-22T07:57:03+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,104 @@
     }
   ],
   "items": [
+    {
+      "title": "More accurate AI models do not always deliver better heat pump control",
+      "url": "https://www.pv-magazine.com/2026/12/22/more-accurate-ai-models-do-not-always-deliver-better-heat-pump-control/",
+      "date": "2026-12-22T07:45:00+00:00",
+      "author": "Lior Kahana",
+      "summary": "Researchers have compared three predictive heat pump control approaches under varying weather conditions and electricity prices. They found that the most accurate predictive model did not consistently deliver the lowest operating costs.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": []
+    },
+    {
+      "title": "80 Years of UNICEF Progress at Risk of Reversal Amid Intensifying Climate Risks",
+      "url": "https://www.ipsnews.net/2026/12/80-years-of-unicef-progress-at-risk-of-reversal-amid-intensifying-climate-risks/",
+      "date": "2026-12-22T07:15:50+00:00",
+      "author": "Oritro Karim",
+      "summary": "While UNICEF has helped reduce infant mortality rates and delivered safe drinking water, among other successes, its work is far from over, with 45 million children forcibly displaced by conflict or violence and roughly half of the world’s…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Australian utilities take online portals offline amid cyber risks",
+      "url": "https://www.pv-magazine.com/2026/12/22/australian-utilities-take-online-portals-offline-amid-cyber-risks/",
+      "date": "2026-12-22T07:15:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Australian electricity distributors Energex and Ergon Energy Network have temporarily shut down customer, retailer and contractor portals as a precaution amid heightened global cybersecurity risks. The companies say the electricity network…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
+      "title": "Middle Class under Siege",
+      "url": "https://www.ipsnews.net/2026/12/middle-class-under-siege/",
+      "date": "2026-12-22T07:04:14+00:00",
+      "author": "Jomo Kwame Sundaram",
+      "summary": "Socio-political stability in the 20th century was long attributed to postwar middle-class growth. More recently, the spread of ethno-populism in the West is also blamed on economic liberalisation and middle-class decline. Who is middle…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Can Argentina’s Sanctions Disrupt the Muslim Brotherhood’s Operations in Sudan?",
+      "url": "https://www.ipsnews.net/2026/12/can-argentinas-sanctions-disrupt-the-muslim-brotherhoods-operations-in-sudan/",
+      "date": "2026-12-22T06:57:22+00:00",
+      "author": "Farai Shawn Matiashe",
+      "summary": "Argentina’s decision to blacklist Sudan’s Muslim Brotherhood as a terrorist organisation could complicate its financial and organisational activities, opening the door to closer scrutiny of suspicious transactions and greater cooperation…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "A smaller, stronger solar pipeline",
+      "url": "https://www.pv-magazine.com/2026/12/22/a-smaller-stronger-solar-pipeline/",
+      "date": "2026-12-22T05:00:00+00:00",
+      "author": "wpengine",
+      "summary": "Great Britain has overhauled its grid connection process, replacing a congested first-come, first-served queue with one based on project readiness and system needs. For solar developers, investors and suppliers, the reforms provide greater…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "CATL sues Pentagon over ‘Chinese military company’ designation",
+      "url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation/",
+      "date": "2026-12-22T04:23:18+00:00",
+      "author": "April Bonner",
+      "summary": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
     {
       "title": "Trump DOE reinstates $189M award for clean cement startup",
       "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
@@ -861,22 +959,6 @@
       "tags": []
     },
     {
-      "title": "AI data centers to drive new global storage demand in 2035",
-      "url": "https://www.pv-magazine.com/2026/12/21/ai-data-centers-to-drive-new-global-storage-demand-in-2035/",
-      "date": "2026-12-21T11:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. As AI computing…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "datacenters",
-        "storage"
-      ],
-      "tags": []
-    },
-    {
       "title": "The Last Time a President Testified Before Congress",
       "url": "https://foreignpolicy.com/2026/12/21/ford-nixon-pardon-congress-investigation/",
       "date": "2026-12-21T11:00:58+00:00",
@@ -901,34 +983,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Pakistan’s solar capacity to nearly double by 2035",
-      "url": "https://www.pv-magazine.com/2026/12/21/pakistans-solar-capacity-to-nearly-double-by-2035/",
-      "date": "2026-12-21T11:00:00+00:00",
-      "author": "Patrick Jowett",
-      "summary": "GlobalData finds that Pakistan’s rapid build out of distributed solar has pushed grid demand below 2021 levels, adding to financial challenges facing the power sector.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Genex secures extra funding for 250 MW Australian pumped hydro project",
-      "url": "https://www.pv-magazine.com/2026/12/21/genex-secures-extra-funding-for-250-mw-australian-pumped-hydro-project/",
-      "date": "2026-12-21T10:30:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Genex Power has secured an additional AUD 100 million ($64.7 million) in financing for its 250 MW/2 GWh Kidston pumped hydro project in Australia, bringing total project funding from the federal government to AUD 710 million. Commercial…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage"
       ],
       "tags": []
     },
@@ -1996,11 +2050,11 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2010,11 +2064,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2283,20 +2337,6 @@
       "tags": []
     },
     {
-      "title": "Climate Finance Must Protect Reproductive Rights in Bangladesh",
-      "url": "https://www.ipsnews.net/2026/12/climate-finance-must-protect-reproductive-rights-in-bangladesh/",
-      "date": "2026-12-17T16:46:39+00:00",
-      "author": "Maniza Habib and Jannatul Munia",
-      "summary": "At COP31, Bangladeshi Prime Minister Tarique Rahman called out global climate finance for failing developing countries and urged world leaders to provide climate adaptation grants rather than saddling them with more loans and a greater…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "Which battery makers can take advantage of rising Megapack prices?",
       "url": "https://www.latitudemedia.com/news/teslas-high-megapack-prices-are-a-window-of-opportunity-for-the-market/",
       "date": "2026-12-17T16:27:45+00:00",
@@ -2411,23 +2451,6 @@
       ]
     },
     {
-      "title": "Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity",
-      "url": "https://www.energy-storage.news/statkraft-verano-advance-chile-solar-plus-storage-projects-1gwh-bess-capacity/",
-      "date": "2026-12-17T13:12:04+00:00",
-      "author": "JP Casey",
-      "summary": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
       "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
       "date": "2026-12-17T12:00:38+00:00",
@@ -2462,34 +2485,6 @@
       "author": "Samuel Okiror in Kampala",
       "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the…",
       "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "‘Big Polluters Have the Responsibility of Paying for the Damage That Is Caused’",
-      "url": "https://www.ipsnews.net/2026/12/big-polluters-have-the-responsibility-of-paying-for-the-damage-that-is-caused/",
-      "date": "2026-12-17T09:41:50+00:00",
-      "author": "Umar Manzoor Shah",
-      "summary": "At a time when Pacific Island nations are demanding greater climate finance and urgent action to keep the 1.5°C warming target within reach, Samoan climate activist Brianna Fruean says the world must move beyond promises and deliver…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Africa’s Urban Future Hinges on Better Jobs in Bigger Cities",
-      "url": "https://www.ipsnews.net/2026/12/africas-urban-future-hinges-on-better-jobs-in-bigger-cities/",
-      "date": "2026-12-17T09:32:12+00:00",
-      "author": "Kizito Makoye",
-      "summary": "On a humid afternoon in Dar es Salaam’s Kariakoo market, porters ride three-wheeled carts known as guta, piled high with goods, while motorcyclists weave between shoppers and roadside stalls. Behind a wooden table stacked with tomatoes…",
-      "source": "Inter Press Service",
       "kind": "world",
       "category": "development",
       "topics": [
@@ -2796,11 +2791,11 @@
       "tags": []
     },
     {
-      "title": "The End of Lebanon",
-      "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
+      "title": "China’s New World Order",
+      "url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
       "date": "2026-12-15T05:00:00+00:00",
-      "author": "Maha Yahya",
-      "summary": "Iran, Israel, and the assault on sovereignty.",
+      "author": "Kevin Rudd",
+      "summary": "Policymakers around the world have spent the past decade wondering what a future Pax Sinica might look like, should the Pax Americana that has defined the postwar world order continue to fragment. More recently, this thinking has taken on…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2815,6 +2810,20 @@
       "date": "2026-12-15T05:00:00+00:00",
       "author": "Hal Brands",
       "summary": "What will follow the American order.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The End of Lebanon",
+      "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
+      "date": "2026-12-15T05:00:00+00:00",
+      "author": "Maha Yahya",
+      "summary": "Iran, Israel, and the assault on sovereignty.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2857,20 +2866,6 @@
       "date": "2026-12-15T05:00:00+00:00",
       "author": "Kimberly Clausing",
       "summary": "The case for a new consensus.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "China’s New World Order",
-      "url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Kevin Rudd",
-      "summary": "Policymakers around the world have spent the past decade wondering what a future Pax Sinica might look like, should the Pax Americana that has defined the postwar world order continue to fragment. More recently, this thinking has taken on…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
