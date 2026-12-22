@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T07:57:03+00:00",
+  "fetchedAt": "2026-12-22T09:02:21+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -69,7 +69,7 @@
       "site": "https://www.datacenterdynamics.com/",
       "kind": "news",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "name": "MINING.COM",
@@ -150,6 +150,60 @@
     }
   ],
   "items": [
+    {
+      "title": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029",
+      "url": "https://www.pv-magazine.com/2026/12/22/brazil-solar-curtailment-forecast-ranges-from-14-to-29-in-2029/",
+      "date": "2026-12-22T08:30:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Aurora Energy Research forecasts solar curtailment of 14% to 29% and wind curtailment of 6% to 13% in northeastern Brazil in 2029, highlighting revenue uncertainty that could undermine renewable energy investment.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Clean power is growing fast in the US. So are local bans on development.",
+      "url": "https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural",
+      "date": "2026-12-22T08:30:00+00:00",
+      "author": "Julia Tilton",
+      "summary": "Solar and wind energy have grown rapidly in the U.S. over the last decade. So, too, has opposition to these large-scale projects in the rural areas where most renewable energy is generated — and there’s little sign it’s going away as…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
+      "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3/",
+      "date": "2026-12-22T08:08:07+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
+      "title": "Sponsored: Getting 800VDC-ready",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/getting-800vdc-ready/",
+      "date": "2026-12-22T08:00:00+00:00",
+      "author": "",
+      "summary": "Five steps to success when higher power equals higher stakes",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
     {
       "title": "More accurate AI models do not always deliver better heat pump control",
       "url": "https://www.pv-magazine.com/2026/12/22/more-accurate-ai-models-do-not-always-deliver-better-heat-pump-control/",
@@ -775,21 +829,6 @@
       ]
     },
     {
-      "title": "How a 350 MW solar farm in China powered its own maintenance",
-      "url": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance/",
-      "date": "2026-12-21T13:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Sungrow says a single 3.2 MW array and 20 MWh of batteries formed an islanded microgrid that powered crews at CHN Energy's Puxi plant for nearly a month.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage"
-      ],
-      "tags": []
-    },
-    {
       "title": "Energy companies will need to ‘speak Democrat’ in 2027",
       "url": "https://www.latitudemedia.com/news/energy-companies-will-need-to-speak-democrat-in-2027/",
       "date": "2026-12-21T13:00:00+00:00",
@@ -815,20 +854,6 @@
       "category": "nuclear",
       "topics": [
         "nuclear"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
-      "url": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms/",
-      "date": "2026-12-21T12:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "The Polish government says a Russian intelligence unit carried out the December 2025 attacks on at least 30 wind and solar farms, as renewable operators work toward new cybersecurity obligations under the country's NIS2 law.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -2362,20 +2387,6 @@
       "topics": [
         "transmission",
         "policy"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The long, slow boil of California’s rooftop solar market",
-      "url": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
-      "date": "2026-12-17T16:00:00+00:00",
-      "author": "Jeff St. John",
-      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome back to California Wire! I’m sure you’re familiar with the metaphor of the boiling…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
