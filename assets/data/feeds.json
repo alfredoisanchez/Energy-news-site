@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T22:04:53+00:00",
+  "fetchedAt": "2026-12-23T01:45:17+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -278,11 +278,11 @@
       "tags": []
     },
     {
-      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
+      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
       "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
       "date": "2026-12-22T17:51:27+00:00",
       "author": "Brian Martucci",
-      "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, the report said.",
+      "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according to researchers at the Lawrence Berkeley National Laboratory.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "markets",
@@ -297,13 +297,11 @@
       "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
       "date": "2026-12-22T17:21:21+00:00",
       "author": "Charles Paullin",
-      "summary": "The study focused on the critical mineral supply chain and found that the U.S. will run short of copper in 2027. Steel and nickel emerge as the next-tightest constraints, it said.",
+      "summary": "Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {
@@ -686,6 +684,48 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "date": "2026-12-22T12:00:00+00:00",
+      "author": "",
+      "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "date": "2026-12-22T12:00:00+00:00",
+      "author": "",
+      "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "date": "2026-12-22T12:00:00+00:00",
+      "author": "",
+      "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -1942,20 +1982,6 @@
       "tags": []
     },
     {
-      "title": "The courage to speak out and defend human rights",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-      "date": "2026-12-20T12:00:00+00:00",
-      "author": "",
-      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
       "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
       "date": "2026-12-19T19:35:13+00:00",
@@ -1992,20 +2018,6 @@
       "author": "Ashley Judd",
       "summary": "The actor Ashley Judd has spent a decade as an ambassador with the UNFPA, and has seen the devastating effect of cuts to gender-based violence services in crisis zones War, displacement and natural disasters do not create misogyny. They…",
       "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "date": "2026-12-19T12:00:00+00:00",
-      "author": "",
-      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the…",
-      "source": "UN News",
       "kind": "world",
       "category": "development",
       "topics": [
@@ -2308,20 +2320,6 @@
       "kind": "analysis",
       "category": "general",
       "topics": [],
-      "tags": []
-    },
-    {
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "date": "2026-12-18T12:00:00+00:00",
-      "author": "",
-      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
       "tags": []
     },
     {
