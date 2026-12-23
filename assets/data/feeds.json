@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T01:45:17+00:00",
+  "fetchedAt": "2026-12-23T02:30:14+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -278,11 +278,11 @@
       "tags": []
     },
     {
-      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
+      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
       "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
       "date": "2026-12-22T17:51:27+00:00",
       "author": "Brian Martucci",
-      "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according to researchers at the Lawrence Berkeley National Laboratory.",
+      "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, the report said.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "markets",
@@ -297,11 +297,13 @@
       "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
       "date": "2026-12-22T17:21:21+00:00",
       "author": "Charles Paullin",
-      "summary": "Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
+      "summary": "The study focused on the critical mineral supply chain and found that the U.S. will run short of copper in 2027. Steel and nickel emerge as the next-tightest constraints, it said.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "general",
-      "topics": [],
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
       "tags": []
     },
     {
