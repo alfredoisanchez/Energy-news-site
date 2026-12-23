@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T07:52:31+00:00",
+  "fetchedAt": "2026-12-23T10:16:24+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,203 @@
     }
   ],
   "items": [
+    {
+      "title": "Hithium announces new BESS for LDES era: an analysis and comparison",
+      "url": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison/",
+      "date": "2026-12-23T10:08:44+00:00",
+      "author": "Liam Critchley",
+      "summary": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
+      "url": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
+      "date": "2026-12-23T09:45:00+00:00",
+      "author": "Lior Kahana",
+      "summary": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys. Under optimized conditions, the process removed 95.49% of the silver from the solar cell…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says",
+      "url": "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
+      "date": "2026-12-23T09:27:41+00:00",
+      "author": "Andy Colthorpe",
+      "summary": "Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage",
+        "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
+      "url": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
+      "date": "2026-12-23T09:00:31+00:00",
+      "author": "James Schmitt",
+      "summary": "A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Australia revives AUD 24.7 million solar recycling pilot",
+      "url": "https://www.pv-magazine.com/2026/12/23/australia-revives-aud-24-7-million-solar-recycling-pilot/",
+      "date": "2026-12-23T09:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Australia's federal government will relaunch its national solar panel recycling pilot in 2027, offering AUD 24.7 million ($16.05 million) in competitive grants to support collection and recycling of nearly 250,000 end-of-life PV modules.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Myth of Chinese Tech Imperialism",
+      "url": "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism",
+      "date": "2026-12-23T09:00:00+00:00",
+      "author": "John Minnich",
+      "summary": "Why a powerful China will likely share innovations.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How Iran Made America Pay",
+      "url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
+      "date": "2026-12-23T09:00:00+00:00",
+      "author": "Nate Swanson",
+      "summary": "A war that ended decades of cost-free U.S. pressure.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Bosch launches developer portal for heat pump integration",
+      "url": "https://www.pv-magazine.com/2026/12/23/bosch-launches-developer-portal-for-heat-pump-integration/",
+      "date": "2026-12-23T08:59:37+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Bosch Home Comfort Group has introduced a developer portal offering cloud-based and local interfaces for heating systems. The platform supports PV self-consumption optimization, home energy management and building automation.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Italy awards 5 GW of solar and wind capacity in FerX auction",
+      "url": "https://www.pv-magazine.com/2026/12/23/italy-awards-5-gw-of-solar-and-wind-capacity-in-ferx-auction/",
+      "date": "2026-12-23T08:48:02+00:00",
+      "author": "Brian Publicover",
+      "summary": "Italy has awarded 3.65 GW of solar capacity and 1.42 GW of wind power in the first competitive procedures under its final FerX scheme, with weighted average award prices of €61.39 ($65.54)/MWh for standard solar PV and €71.418/MWh for…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
+      "url": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
+      "date": "2026-12-23T08:30:41+00:00",
+      "author": "WOTR Staff",
+      "summary": "What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evolving role of AI in…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Five North Carolina towns get federal grant for clean energy microgrids",
+      "url": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids",
+      "date": "2026-12-23T08:30:00+00:00",
+      "author": "Elizabeth Ouzts",
+      "summary": "When it comes to household electricity, the people of Farmville, North Carolina, are especially plagued by the two major problems confronting so many across the country: cost and reliability. The town of about 4,600 runs its own grid. But…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "What to read, watch, and play this holiday if you’re into clean energy",
+      "url": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
+      "date": "2026-12-23T08:30:00+00:00",
+      "author": "Canary Staff",
+      "summary": "2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media team (aka a clean energy nerd), you might be in search of something…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The First U.S. Army Christmas: Washington and the Hessians",
+      "url": "https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/",
+      "date": "2026-12-23T08:00:06+00:00",
+      "author": "Alexander Burns",
+      "summary": "Editor’s Note: This article was originally published in 2023.It is a story so well known it has become a meme. “Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.” George Washington’s Continental Army…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Shell sells US solar developer stake to investment funds",
+      "url": "https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds/",
+      "date": "2026-12-23T08:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Shell has agreed to exit a US solar and storage developer it first backed in 2018, selling its stake to funds managed by US investment firm Apollo for $1.46 billion.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
     {
       "title": "Silfab Solar seeks buyer under creditor protection",
       "url": "https://www.pv-magazine.com/2026/12/23/silfab-solar-seeks-buyer-under-creditor-protection/",
@@ -747,20 +944,6 @@
       "tags": []
     },
     {
-      "title": "Who pays to protect a battery project’s revenue start date?",
-      "url": "https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date/",
-      "date": "2026-12-22T12:16:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage"
-      ],
-      "tags": []
-    },
-    {
       "title": "The Year That Latin America Turned Toward Trump",
       "url": "https://foreignpolicy.com/2026/12/22/latin-america-top-reads-venezuela-mexico-cuba-brazil/",
       "date": "2026-12-22T12:00:38+00:00",
@@ -873,20 +1056,6 @@
       "tags": []
     },
     {
-      "title": "Laos weighs 3.28 GW solar project with 6.56 GWh of storage",
-      "url": "https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage/",
-      "date": "2026-12-22T11:30:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "A Vietnamese hydropower developer has signed a feasibility study agreement for a $3 billion project in southern Laos that could supply power to Vietnam.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "5 Times Tooze in 2026",
       "url": "https://foreignpolicy.com/2026/12/22/tooze-top-podcast-episodes-economics-iran-war-us-nvidia-2026/",
       "date": "2026-12-22T11:00:34+00:00",
@@ -911,21 +1080,6 @@
       "category": "storage",
       "topics": [
         "storage"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Spanish solar capture price reaches €121.11/MWh in November",
-      "url": "https://www.pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november/",
-      "date": "2026-12-22T10:45:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Spain's solar fleet captured an average price of €121.11 ($129.44)/MWh in November 2026, equivalent to 72% of the wholesale market average. Scheduled solar generation fell from 3.70 TWh to 3.15 TWh between the base and final operating…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "markets"
       ],
       "tags": []
     },
@@ -972,20 +1126,6 @@
       "tags": []
     },
     {
-      "title": "Urea-based solvent strips EVA from end-of-life PV modules in 10 minutes",
-      "url": "https://www.pv-magazine.com/2026/12/22/urea-based-solvent-strips-eva-from-end-of-life-pv-modules-in-10-minutes/",
-      "date": "2026-12-22T10:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Researchers say a urea–lauric acid deep eutectic solvent can separate EVA encapsulant from crystalline silicon modules at 62.3 C in 10 minutes, though at more than four times the processing cost of a slower urea-based alternative.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "Europe Has Plans for a Security Deal With Russia",
       "url": "https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-peace/",
       "date": "2026-12-22T09:51:07+00:00",
@@ -1025,21 +1165,6 @@
       "topics": [
         "storage",
         "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Ofgem cyberattack creates solar payment uncertainty for UK households",
-      "url": "https://www.pv-magazine.com/2026/12/22/ofgem-cyberattack-creates-solar-payment-uncertainty-for-uk-households/",
-      "date": "2026-12-22T09:22:38+00:00",
-      "author": "Matthew Lynas",
-      "summary": "Latest attack on UK energy sector sees Ofgem take feed-in tariff register offline. It follows Prime Minister Andy Burnham’s claim that Russia’s federal security services carried out a cyberattack on UK energy infrastructure in June 2026.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "policy"
       ],
       "tags": []
     },
@@ -1855,21 +1980,6 @@
       "tags": []
     },
     {
-      "title": "Türkiye made energy storage the price of grid access: here’s what four years of data since shows",
-      "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows/",
-      "date": "2026-12-21T09:00:46+00:00",
-      "author": "Andy Colthorpe",
-      "summary": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
       "url": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
       "date": "2026-12-21T09:00:07+00:00",
@@ -2340,20 +2450,6 @@
       "tags": []
     },
     {
-      "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
-      "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
-      "date": "2026-12-18T12:36:36+00:00",
-      "author": "Cameron Murray",
-      "summary": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage"
-      ],
-      "tags": []
-    },
-    {
       "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
       "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
       "date": "2026-12-18T12:10:52+00:00",
@@ -2483,21 +2579,6 @@
       "tags": []
     },
     {
-      "title": "Data centers are fueling a boom in off-grid gas plants. Here’s where.",
-      "url": "https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us",
-      "date": "2026-12-18T08:30:00+00:00",
-      "author": "Ysabelle Kempe",
-      "summary": "See more from Canary Media’s ​“Chart of the Week” column . Patience is a virtue — one that data center developers in the U.S. don’t seem to have. In their hurry to satiate the AI boom’s computing needs, many companies are looking to skip…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "datacenters",
-      "topics": [
-        "datacenters",
-        "fossil"
-      ],
-      "tags": []
-    },
-    {
       "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
       "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
       "date": "2026-12-18T07:00:00+00:00",
@@ -2520,20 +2601,6 @@
       "category": "minerals",
       "topics": [
         "minerals"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Nation’s first carbon-capture gas plant sparks backlash in Illinois",
-      "url": "https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash",
-      "date": "2026-12-17T22:00:00+00:00",
-      "author": "Kari Lydersen",
-      "summary": "Construction started last week on the nation’s first natural gas power plant that aims to capture and sequester its carbon dioxide emissions. It’s in the central Illinois city of Decatur, on the site of a massive Archer Daniels Midland…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "fossil",
-      "topics": [
-        "fossil"
       ],
       "tags": []
     },
@@ -2688,20 +2755,6 @@
       "tags": []
     },
     {
-      "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
-      "url": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
-      "date": "2026-12-17T08:30:43+00:00",
-      "author": "Luis Simón",
-      "summary": "Uncertainty about the second Trump administration’s commitment to European security has triggered an intense debate about how a Europeanized NATO should fight with limited or no American support. If Europeans can retain access to or…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Nscale is pausing its neocloud bid. What does that mean for the market?",
       "url": "https://www.latitudemedia.com/news/nscale-is-pausing-its-neocloud-bid-what-does-that-mean-for-the-market/",
       "date": "2026-12-16T23:33:16+00:00",
@@ -2770,40 +2823,12 @@
       "tags": []
     },
     {
-      "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
-      "url": "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/",
-      "date": "2026-12-16T09:00:06+00:00",
-      "author": "Michael Gilroy",
-      "summary": "On March 20, the Navy secretary, in a former railcar plant in Cherokee, Alabama, said the Hadrian software and operating platform that ran the factory behind him “allows a workforce to reach productivity in 30 days, not years.” In Nov…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Only AI Can Govern AI",
       "url": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
       "date": "2026-12-16T09:00:00+00:00",
       "author": "Craig Mundie, Andrew Burt",
       "summary": "Why existing tech regulations fall short.",
       "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "How Sudan’s Conflict Explains the World",
-      "url": "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
-      "date": "2026-12-16T08:30:46+00:00",
-      "author": "Jonas Horner",
-      "summary": "A casual observer may be taken aback by the geopolitical contradictions at play in Sudan. A world that many in the global north see organized into somewhat blurred yet still visible geopolitical blocs of power is turned on its head when it…",
-      "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -2917,34 +2942,6 @@
       "date": "2026-12-15T05:00:00+00:00",
       "author": "Maha Yahya",
       "summary": "Iran, Israel, and the assault on sovereignty.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "India After America",
-      "url": "https://www.foreignaffairs.com/india/india-after-america-rao",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Nirupama Rao",
-      "summary": "Can New Delhi carve Its own path to power?",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The World Is Re-Risking",
-      "url": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Brad Setser",
-      "summary": "America, China, and the new interdependence.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",

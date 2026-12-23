@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:52:46+00:00",
+  "updatedAt": "2026-12-23T10:16:40+00:00",
   "shows": [
     {
       "spotifyId": "0GT5BuD33AiPnqOzQE7YAE",
@@ -799,7 +799,7 @@
         "notes": "Instead of reflecting on the past year in the energy sector, Catalyst wraps up 2026 with a look to the future. Shayle sits down with industry expert Jesse Jenkins, co-founder and CTO of Firma Power and founder of Princeton University's ZERO Lab , to dig into the biggest trends to watch in 2027. Together, they consider the finer points of BAAJA implementation, explore whether political backlash against AI data centers is reaching a boiling point and discuss how cutting-edge technologies like high-temperature heat batteries could transform the U.S. power grid in the years to come. They also cover: - The biggest risks to grid outages, from cyber attacks to data center voltage trips to extreme weather events - How rising electricity bills and affordability concerns are forcing Democrats to rethink their energy agenda - The rising data center backlash, including potential moratoria and subsidizing residential bills - How flat data center loads, utility-scale batteries, and advanced EV charging could help optimize grid utilization and lower residential electricity rates Resources: - Catalyst : Can the fossil gas supply handle the AI boom? - Catalyst : Do data centers really increase electricity prices? - Catalyst : What comes after the data center backlash? - Open Circuit : Was the permitting bill a start of a new political era? - Open Circuit : Why everyone is talking about grid utilization Credits: Hosted by Shayle Kann. Produced and edited by Max Savage Levenson. Original music and engineering by Sean Marquand. Stephen Lacey is our executive editor. Catalyst is brought to you by EnergyHub. Peak season puts every grid to the test — and the utilities that pass are the ones that built flexible capacity before they needed it. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com . Catalyst is brought to you by GridBeyond. GridBeyond is the world’s leading technology platform for managing distributed and flexible energy resources. Learn more by visiting GridBeyond.com . Catalyst is brought to you by Antenna Group, the strategic communications and marketing partner behind the biggest names in energy, climate, and infrastructure. For three decades, Antenna has helped breakout companies amplify their stories, build reputation, differentiate from the competition, define new categories and accelerate growth. Learn more at antennagroup.com .",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/d2f3b172-3bc3-11ec-a455-6f999fef6a5d/image/fbec5c0a5554c2cf93735bd48e4c42a1.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f98a4b7551e425291e700098a",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f98a4b7551e425291e700098a",
       "episodes": [
         {
           "title": "2027 trends to watch, with Jesse Jenkins",
@@ -1280,7 +1280,7 @@
         "notes": "2026 has been a year of extraordinary progress for the energy transition. In this final episode of the year, Laurent and Gerard look back at the developments reshaping the industry, from record-breaking battery deployment and gigawatt-scale renewable projects to the electrification of transport, heating and industry. The big takeaway? Clean energy is no longer an alternative to the traditional energy system. It is becoming the infrastructure on which the global economy increasingly depends. Battery storage emerged as one of the year's biggest success stories, with global installations reaching 230 GWh in the first ten months of 2026, up 42% year-on-year. Falling costs, expanding manufacturing and new chemistries are transforming batteries into essential energy infrastructure. We explore multi-day and thermal storage, growing integration with data centres and households, and emerging market dynamics as manufacturing capacity begins to outpace installations. Renewable projects are also reaching unprecedented scale, driving a parallel revolution in electricity grids. From China's mega solar parks to major developments across India, Africa and North America, clean power generation continues to expand. Yet generation is only part of the story: transmission, flexibility, storage and new technologies are becoming critical to connecting renewable resources with demand. Renewables have now overtaken coal as the world's largest source of electricity generation, marking a major milestone. Another defining story of 2026 is the convergence of artificial intelligence and energy infrastructure. AI is driving enormous investment in data centres , dedicated power generation, storage and transmission. Technology companies, infrastructure investors and utilities are increasingly joining forces, with hundreds of billions flowing into the ecosystem. We examine how this new electricity demand is reshaping investment priorities and creating opportunities across the energy value chain. Finally, we explore accelerating electrification across transport, heating and industry . Global EV sales are approaching 23 million in 2026, electric trucks are gaining market share, charging infrastructure is expanding and heat pumps are making rapid progress. From battery supply-chain investments in Europe and the US to off-grid solar reaching millions of African households, electrification is spreading across markets and sectors. These developments made 2026 a remarkable year for energy and offer important clues about what comes next. Join us on 4 January 2027 alongside Michael Barnard for our predictions for 2027.",
         "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fa1c63cafe4125f965be053136455eca.jpg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fb0d067b94164ba6fdb871390",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fb0d067b94164ba6fdb871390",
       "episodes": [
         {
           "title": "260. What Went RIGHT in 2026",
@@ -1429,15 +1429,28 @@
       "description": "Business leaders and researchers on how companies and investors are responding to climate change.",
       "feed": "https://feeds.megaphone.fm/TPG7476737324",
       "latest": {
-        "title": "GEF Capital Partners: Investing in Profitable Climate Solutions",
-        "date": "2026-12-09",
-        "minutes": 52,
+        "title": "Bridging the Commercialization Gap for Climate Tech and Deep Tech",
+        "date": "2026-12-23",
+        "minutes": 37,
         "url": "",
-        "notes": "Climate investors often fund either new technologies that may take years to reach the market or large projects such as solar and wind farms. Daniel Prawda explains a different approach: investing in smaller, already profitable businesses whose products and services help other companies save energy, use resources more efficiently, or reduce waste. Daniel, Co-Founder and Managing Partner at GEF Capital Partners, joins guest host John Mulliken to discuss how the firm helps founder-owned businesses grow. GEF invests in companies working in energy transition, energy efficiency, waste, and water. Beyond providing capital, it helps founders build management teams, improve financial reporting and operations, and expand into new markets and customers. Daniel shares examples from GEF’s investments, including GrowWell Brands, which turns organic waste into mulch and soil products; EnviroMix, whose wastewater treatment technology reduces energy use; and Blue Source, a carbon-credit developer that GEF helped grow before selling it to TPG Rise Climate. He also explains why GEF seeks businesses that are profitable when it invests, how it assesses whether founders are ready to share management responsibilities, and how it looks for companies that can succeed commercially without depending on government subsidies or favorable regulations.",
+        "notes": "For startups, building technologies that interact with the physical world, developing a promising technology is just the beginning. Commercialization requires specialized equipment, manufacturing capabilities, regulatory approvals, pilot sites, corporate customers, and access to specialized equipment & workspaces that money alone cannot buy. For startups building technologies that interact with the physical world, developing a promising technology is only the beginning. Commercialization requires expensive tools, manufacturing capabilities, regulatory approvals, pilot sites, corporate customers, and access to infrastructure that money alone may not easily provide. Brandon Corts of Newlab joins Climate Rising to explain how the company is building a commercialization platform for startups working across climate, energy, manufacturing, mobility, and other critical industries. Newlab offers two critical elements: first they offer physical workspaces, labs and tooling in cities which are focused on rapid industrialization. The pair that with corporate and public-sector partnerships with firms and governments facing truly hard-to-solve challenges with real financial opportunities for the firms that solve them. The Newlab platform helps startups test technologies in real-world environments and develop the momentum and networks they need to land their first customers. Brandon discusses why hardware startups face particularly difficult paths from lab to market, how Newlab’s locations in Brooklyn, Michigan, Louisiana, Riyadh, and beyond are designed around the needs of different industries. He shares how companies such as It’s Electric and Lamarr.AI have used the platform to move from prototypes toward commercial deployment. He also explains Newlab’s evolving investment strategy and why commercialization—not simply access to capital—remains one of the central challenges facing climate and deep-tech startups.",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/f929b798-02aa-11ed-8cfe-cf30d33bdedf/image/Climate_Rising_podcast_artwork.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
       "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f6fbf2f7d38e7d431da685334",
       "episodes": [
+        {
+          "title": "Bridging the Commercialization Gap for Climate Tech and Deep Tech",
+          "date": "2026-12-23",
+          "minutes": 37,
+          "url": "",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG8007476443.mp3",
+          "blurb": "For startups, building technologies that interact with the physical world, developing a promising technology is just the beginning. Commercialization requires specialized equipment, manufacturing capabilities, regulatory approvals, pilot sites, corporate customers, and access to…",
+          "category": "policy",
+          "topics": [
+            "policy"
+          ],
+          "tags": []
+        },
         {
           "title": "GEF Capital Partners: Investing in Profitable Climate Solutions",
           "date": "2026-12-09",
@@ -1542,17 +1555,6 @@
           "url": "",
           "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG5030172864.mp3",
           "blurb": "Carbon labeling has become one of the most visible ways climate actions enter everyday consumer decisions. In this episode of Climate Rising, Julia Nicoara, Marketing and Communications Director at the Carbon Trust, explains how carbon labeling systems, certification standards…",
-          "category": "general",
-          "topics": [],
-          "tags": []
-        },
-        {
-          "title": "Potential Energy Coalition: Why Climate Messaging Fails - and How to Fix It",
-          "date": "2026-08-05",
-          "minutes": 46,
-          "url": "",
-          "audio": "https://pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/traffic.megaphone.fm/TPG2385542581.mp3",
-          "blurb": "Addressing climate change isn’t just a technology or policy challenge - it’s a communication challenge. John Marshall, founder of Potential Energy Coalition, joins Climate Rising to discuss how marketing techniques can accelerate climate action. Drawing on decades of experience…",
           "category": "general",
           "topics": [],
           "tags": []
@@ -1724,7 +1726,7 @@
         "notes": "For years, both policymakers and analysts have debated what China wants to achieve with its growing power. In a new essay in Foreign Affairs , Kevin Rudd argues that there is a new answer to that question. Xi Jinping’s global ambitions are today becoming both more expansive and more urgent in response to what Xi sees as a unique moment of opportunity since Donald Trump returned to the White House. Rudd brings exceptional credibility to this question. A longtime China hand who served as a diplomat in Beijing, Rudd went on to become Australia’s prime minister and then, until June of this year, its ambassador to Washington. He has been a close observer of China’s rise and the world’s response and has frequently been in the room with Trump, Xi, and other world leaders as they set the terms of competition. The question now, Rudd argues, is whether Beijing can succeed in its aims of “deploying that power in support of a new, more China-centric global order.” You can find sources, transcripts, and more episodes of The Foreign Affairs Interview at https://www.foreignaffairs.com/podcasts/foreign-affairs-interview .",
         "image": "https://pbcdn1.podbean.com/imglogo/image-logo/13951093/FAI_Logo_2023.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9ed6c133cba9b15fbc0e23ab",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f9ed6c133cba9b15fbc0e23ab",
       "episodes": [
         {
           "title": "The World Xi Wants: A Conversation with Kevin Rudd",
@@ -2023,7 +2025,7 @@
         "notes": "This year, we learned just how important energy is. When war with Iran all but shut the Strait of Hormuz, the whole world felt it. Even today, Brent crude is up more than 40 percent from a year ago. And countries looked for substitutes. So here’s the good news: The alternative to oil and gas already exists. And at the heart of it all is China, which is building renewables cheaply and at a staggering pace. Environmentalist Bill McKibben says solar power offers a reason to hope in an otherwise gloomy energy and climate crisis. McKibben is the author of the new book Here Comes the Sun: A Last Chance for the Climate and a Fresh Chance for Civilization . This episode is a rerun. The conversation first aired on Nov. 20, 2025. Learn more about your ad choices. Visit megaphone.fm/adchoices",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/cba4d3b8-fe16-11f1-a4d2-3b8cf44c8dc4/image/82201dc3340ebaa15f18327f09104730.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab000015bef13d861076b9f6de59793a60",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015bef13d861076b9f6de59793a60",
       "episodes": [
         {
           "title": "A Bright Spot in the Energy Market",
