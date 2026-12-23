@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T15:59:43+00:00",
+  "fetchedAt": "2026-12-23T17:27:09+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,6 +151,106 @@
   ],
   "items": [
     {
+      "title": "Venezuela Reform Tracker",
+      "url": "https://www.atlanticcouncil.org/commentary/trackers-and-data-visualizations/venezuela-reform-tracker/",
+      "date": "2026-12-23T17:20:35+00:00",
+      "author": "Adrienne Arsht Latin America Center",
+      "summary": "Since Nicolás Maduro’s capture in January 2026, Venezuela has reopened its economy to foreign investment and begun negotiations over political and judicial reforms. This project tracks political and economic developments as Venezuela's…",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
+      "url": "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant/",
+      "date": "2026-12-23T17:17:39+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "The advanced nuclear developer’s reservation of a steam turbine-generator manufacturing slot comes as its first power-producing reactor takes shape in Tennessee and is bolstered by a decade of hardware development and investments in…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
+    },
+    {
+      "title": "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
+      "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
+      "date": "2026-12-23T16:52:05+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "BWX Technologies (BWXT) will nearly quadruple production capacity at its tri-structural isotopic (TRISO) nuclear fuel manufacturing facility in Lynchburg, Virginia, as the company prepares to meet growing demand from advanced reactor…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders",
+      "url": "https://www.powermag.com/viva-litalia-ansaldo-energia-celebrating-global-rally-after-german-turbine-orders/",
+      "date": "2026-12-23T16:45:26+00:00",
+      "author": "Rod Walton",
+      "summary": "“Storia di ritorno” is Italian for “comeback story.” It’s a rallying narrative that Milan-based turbine manufacturer Ansaldo Energia can certainly celebrate in truest “evviva!” fashion. The company not only lives, but also is re-emerging…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
+      "title": "The 100-hour threshold",
+      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+      "date": "2026-12-23T16:42:25+00:00",
+      "author": "",
+      "summary": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage",
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+      "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+      "date": "2026-12-23T16:01:45+00:00",
+      "author": "Brian Martucci",
+      "summary": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "transmission"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Stories That Stood Out in South Asia This Year",
+      "url": "https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/",
+      "date": "2026-12-23T15:45:09+00:00",
+      "author": "Michael Kugelman",
+      "summary": "The year in review, from India’s protests to Nepal’s floods.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Humain signs deals for AI data center power infrastructure",
       "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
       "date": "2026-12-23T15:06:54+00:00",
@@ -180,11 +280,11 @@
       "tags": []
     },
     {
-      "title": "Russia, China, and the Iran War",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/",
+      "title": "Q&A with Turkish Aerospace Industries’ CEO Mehmet Demiroğlu",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/qa-with-turkish-aerospace-industries-ceo-mehmet-demiroglu/",
       "date": "2026-12-23T15:00:00+00:00",
-      "author": "Barry Pavel",
-      "summary": "For both Moscow and Beijing, the on-again, off-again nature of the war with Iran presents a geopolitical opportunity with relatively little risk.",
+      "author": "Atlantic Council Turkey Program",
+      "summary": "Turkish Aerospace Industries' CEO, Demiroğlu on the Turkish defense sector, cooperation and the future of airpower.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -194,25 +294,11 @@
       "tags": []
     },
     {
-      "title": "Politics and geopolitics of the Iran War",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war/",
+      "title": "Iran war dilemmas confront key regional players",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players/",
       "date": "2026-12-23T15:00:00+00:00",
-      "author": "Rich Outzen",
-      "summary": "Geopolitics provides a useful lens to draw conclusions about outcomes above the tactical or operational level that go beyond the claims of the respective parties.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
-      "date": "2026-12-23T15:00:00+00:00",
-      "author": "Can Kasapoğlu",
-      "summary": "The United States entered the war against Iran from a position of strength. But its technological superiority did not necessarily translate into political-military results on their own.",
+      "author": "Atlantic Council Turkey Program",
+      "summary": "Experts assess how the dilemmas facing regional countries involved and affected by the War in Iran.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -236,11 +322,11 @@
       "tags": []
     },
     {
-      "title": "Q&A with Turkish Aerospace Industries’ CEO Mehmet Demiroğlu",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/qa-with-turkish-aerospace-industries-ceo-mehmet-demiroglu/",
+      "title": "Russia, China, and the Iran War",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/",
       "date": "2026-12-23T15:00:00+00:00",
-      "author": "Atlantic Council Turkey Program",
-      "summary": "Turkish Aerospace Industries' CEO, Demiroğlu on the Turkish defense sector, cooperation and the future of airpower.",
+      "author": "Barry Pavel",
+      "summary": "For both Moscow and Beijing, the on-again, off-again nature of the war with Iran presents a geopolitical opportunity with relatively little risk.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -250,11 +336,25 @@
       "tags": []
     },
     {
-      "title": "Iran war dilemmas confront key regional players",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players/",
+      "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
       "date": "2026-12-23T15:00:00+00:00",
-      "author": "Atlantic Council Turkey Program",
-      "summary": "Experts assess how the dilemmas facing regional countries involved and affected by the War in Iran.",
+      "author": "Can Kasapoğlu",
+      "summary": "The United States entered the war against Iran from a position of strength. But its technological superiority did not necessarily translate into political-military results on their own.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Politics and geopolitics of the Iran War",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war/",
+      "date": "2026-12-23T15:00:00+00:00",
+      "author": "Rich Outzen",
+      "summary": "Geopolitics provides a useful lens to draw conclusions about outcomes above the tactical or operational level that go beyond the claims of the respective parties.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -433,6 +533,20 @@
       "tags": [
         "Latin America"
       ]
+    },
+    {
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "date": "2026-12-23T12:00:00+00:00",
+      "author": "",
+      "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "Iran: Repression intensifies a year after protest crackdown",
@@ -639,11 +753,11 @@
       "tags": []
     },
     {
-      "title": "The Myth of Chinese Tech Imperialism",
-      "url": "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism",
+      "title": "How Iran Made America Pay",
+      "url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
       "date": "2026-12-23T09:00:00+00:00",
-      "author": "John Minnich",
-      "summary": "Why a powerful China will likely share innovations.",
+      "author": "Nate Swanson",
+      "summary": "A war that ended decades of cost-free U.S. pressure.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -653,11 +767,11 @@
       "tags": []
     },
     {
-      "title": "How Iran Made America Pay",
-      "url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
+      "title": "The Myth of Chinese Tech Imperialism",
+      "url": "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism",
       "date": "2026-12-23T09:00:00+00:00",
-      "author": "Nate Swanson",
-      "summary": "A war that ended decades of cost-free U.S. pressure.",
+      "author": "John Minnich",
+      "summary": "Why a powerful China will likely share innovations.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -990,11 +1104,11 @@
       "tags": []
     },
     {
-      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
+      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
       "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
       "date": "2026-12-22T17:51:27+00:00",
       "author": "Brian Martucci",
-      "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, the report said.",
+      "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according to researchers at the Lawrence Berkeley National Laboratory.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "markets",
@@ -1023,13 +1137,11 @@
       "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
       "date": "2026-12-22T17:21:21+00:00",
       "author": "Charles Paullin",
-      "summary": "The study focused on the critical mineral supply chain and found that the U.S. will run short of copper in 2027. Steel and nickel emerge as the next-tightest constraints, it said.",
+      "summary": "Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
       "source": "Utility Dive",
       "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
+      "category": "general",
+      "topics": [],
       "tags": []
     },
     {
@@ -1235,21 +1347,6 @@
       "category": "renewables",
       "topics": [
         "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
-      "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
-      "date": "2026-12-22T14:44:01+00:00",
-      "author": "",
-      "summary": "Number could in fact be much bigger",
-      "source": "Data Center Dynamics",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear",
-        "datacenters"
       ],
       "tags": []
     },
@@ -1713,20 +1810,6 @@
       ]
     },
     {
-      "title": "Europe’s phase-out of Russian gas enters its final and toughest phase",
-      "url": "https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/",
-      "date": "2026-12-21T21:34:32+00:00",
-      "author": "Elena Benaim",
-      "summary": "Brussels has a plan to end EU gas imports from Russia in 2027. But to succeed, the bloc will need to do two things.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Ero Copper faces extended Brazil mine shutdown",
       "url": "https://www.mining.com/ero-copper-faces-extended-brazil-mine-shutdown/",
       "date": "2026-12-21T21:26:00+00:00",
@@ -1741,20 +1824,6 @@
       "tags": [
         "Latin America"
       ]
-    },
-    {
-      "title": "Ukraine Takes Down Putin’s Bridge",
-      "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
-      "date": "2026-12-21T21:23:10+00:00",
-      "author": "Sam Skove",
-      "summary": "It was the second strike on the bridge linking Crimea to Russia in a month.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
     },
     {
       "title": "COP31: ‘Indigenous Peoples Too Often Remain Confined to the Role of Observers’",
@@ -2126,20 +2195,6 @@
       "tags": []
     },
     {
-      "title": "Famine projected in three areas of South Sudan by March",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-      "date": "2026-12-21T12:00:00+00:00",
-      "author": "",
-      "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "Alzheimer’s Disease: Heavy Burdens",
       "url": "https://www.ipsnews.net/2026/12/alzheimers-disease-heavy-burdens/",
       "date": "2026-12-21T11:58:18+00:00",
@@ -2267,36 +2322,6 @@
       "tags": []
     },
     {
-      "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
-      "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
-      "date": "2026-12-19T19:35:13+00:00",
-      "author": "Sonal C. Patel",
-      "summary": "The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat and data center…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear",
-        "policy",
-        "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
-      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "date": "2026-12-19T17:43:55+00:00",
-      "author": "Darrell Proctor",
-      "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. The company also said it has signed a…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear"
-      ],
-      "tags": []
-    },
-    {
       "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
       "url": "https://www.theguardian.com/global-development/2026/dec/19/crisis-humanitarian-gender-violence-services-cuts-unfpa-girls-women",
       "date": "2026-12-19T13:00:38+00:00",
@@ -2307,22 +2332,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
-      "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
-      "date": "2026-12-18T23:57:07+00:00",
-      "author": "Izzet Bensusan",
-      "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "policy",
-      "topics": [
-        "policy",
-        "markets",
-        "transmission"
       ],
       "tags": []
     },
@@ -2455,20 +2464,6 @@
       "tags": []
     },
     {
-      "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
-      "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
-      "date": "2026-12-18T15:13:01+00:00",
-      "author": "Brian Martucci",
-      "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "fossil",
-      "topics": [
-        "fossil"
-      ],
-      "tags": []
-    },
-    {
       "title": "What Colorado’s new large load tariff means for its data center pipeline",
       "url": "https://www.latitudemedia.com/news/what-colorados-new-large-load-tariff-means-for-its-data-center-pipeline/",
       "date": "2026-12-18T14:34:04+00:00",
@@ -2554,11 +2549,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2568,11 +2563,11 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
