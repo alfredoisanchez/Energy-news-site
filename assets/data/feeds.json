@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T21:34:57+00:00",
+  "fetchedAt": "2026-12-23T23:06:42+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,48 @@
     }
   ],
   "items": [
+    {
+      "title": "Syria’s chemical weapons attacks: A breakthrough for justice in France",
+      "url": "https://www.atlanticcouncil.org/dispatches/syrias-chemical-weapons-attacks-a-breakthrough-for-justice-in-france/",
+      "date": "2026-12-23T22:12:06+00:00",
+      "author": "Jeanne Sulzer and Clémence Witt",
+      "summary": "Earlier this month, Lebanon handed former Syrian official Bassam al-Hassan over to France, where he faces charges.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Is the Juice Worth the Squeeze With Export Controls?",
+      "url": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/",
+      "date": "2026-12-23T22:04:14+00:00",
+      "author": "Kyle Chan",
+      "summary": "More aggressive measures on chips risk retaliation from Beijing and alienation from allies.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Africa’s Tumultuous Year",
+      "url": "https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/",
+      "date": "2026-12-23T21:23:02+00:00",
+      "author": "Nosmot Gbadamosi",
+      "summary": "Five top stories that shaped the region in 2026.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
     {
       "title": "Reforming the regulatory environment for small and medium enterprises",
       "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/reforming-the-regulatory-environment-for-small-and-medium-enterprises/",
@@ -410,6 +452,20 @@
       "tags": []
     },
     {
+      "title": "Russia, China, and the Iran War",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/",
+      "date": "2026-12-23T15:00:00+00:00",
+      "author": "Barry Pavel",
+      "summary": "For both Moscow and Beijing, the on-again, off-again nature of the war with Iran presents a geopolitical opportunity with relatively little risk.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Iran war dilemmas confront key regional players",
       "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players/",
       "date": "2026-12-23T15:00:00+00:00",
@@ -429,20 +485,6 @@
       "date": "2026-12-23T15:00:00+00:00",
       "author": "Can Kasapoğlu",
       "summary": "The United States entered the war against Iran from a position of strength. But its technological superiority did not necessarily translate into political-military results on their own.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Russia, China, and the Iran War",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/",
-      "date": "2026-12-23T15:00:00+00:00",
-      "author": "Barry Pavel",
-      "summary": "For both Moscow and Beijing, the on-again, off-again nature of the war with Iran presents a geopolitical opportunity with relatively little risk.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -649,6 +691,34 @@
       "tags": [
         "Latin America"
       ]
+    },
+    {
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "date": "2026-12-23T12:00:00+00:00",
+      "author": "",
+      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "date": "2026-12-23T12:00:00+00:00",
+      "author": "",
+      "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
     },
     {
       "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
@@ -1070,20 +1140,6 @@
       "date": "2026-12-22T21:50:41+00:00",
       "author": "Maksym Beznosiuk, Zahar Hryniv",
       "summary": "With Russian aerial incursions increasing along NATO’s eastern flank, European countries are once again debating whether the time has come to begin defending the skies over Ukraine, write Maksym Beznosiuk and Zahar Hryniv.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Braw in Foreign Policy on a near sabotage attempt by the Russian shadow fleet",
-      "url": "https://www.atlanticcouncil.org/commentary/braw-in-foreign-policy-on-a-near-sabotage-attempt-by-the-russian-shadow-fleet/",
-      "date": "2026-12-22T21:11:04+00:00",
-      "author": "Elisabeth Braw",
-      "summary": "On December 22, Elisabeth Braw was published in Foreign Policy discussing how Finnish authorities stopped an attempted sabotage attack by Russia’s shadow fleet in the Baltic Sea.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -1560,6 +1616,20 @@
       ]
     },
     {
+      "title": "UN80: What’s changed, what’s next and why UN reform matters",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
+      "date": "2026-12-22T12:00:00+00:00",
+      "author": "",
+      "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
       "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
       "date": "2026-12-22T12:00:00+00:00",
@@ -1578,7 +1648,7 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
       "date": "2026-12-22T12:00:00+00:00",
       "author": "",
-      "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the…",
+      "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
@@ -1642,20 +1712,6 @@
       "tags": []
     },
     {
-      "title": "5 Times Tooze in 2026",
-      "url": "https://foreignpolicy.com/2026/12/22/tooze-top-podcast-episodes-economics-iran-war-us-nvidia-2026/",
-      "date": "2026-12-22T11:00:34+00:00",
-      "author": "Dan Ephron",
-      "summary": "Notable episodes of FP’s economics podcast from the past year.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "BESS is ‘a success story being failed by GB market design’",
       "url": "https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design/",
       "date": "2026-12-22T10:48:45+00:00",
@@ -1680,20 +1736,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Trump’s Spell Is Breaking Across Europe",
-      "url": "https://foreignpolicy.com/2026/12/22/trump-europe-ukraine-russia-leverage-war-nato-lame-duck/",
-      "date": "2026-12-22T10:15:53+00:00",
-      "author": "Christian Caryl",
-      "summary": "The White House has lost much of the leverage it loves to exploit.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -2191,48 +2233,6 @@
       "author": "María de los Ángeles Orfila",
       "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s…",
       "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "date": "2026-12-21T12:00:00+00:00",
-      "author": "",
-      "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-      "date": "2026-12-21T12:00:00+00:00",
-      "author": "",
-      "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-      "date": "2026-12-21T12:00:00+00:00",
-      "author": "",
-      "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
-      "source": "UN News",
       "kind": "world",
       "category": "development",
       "topics": [

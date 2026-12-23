@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:35:16+00:00",
+  "updatedAt": "2026-12-23T23:07:03+00:00",
   "shows": [
     {
       "spotifyId": "0GT5BuD33AiPnqOzQE7YAE",
@@ -641,7 +641,7 @@
         "notes": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe Green banks are one of the cleverest tools in clean energy policy: put public money in once, lend it out, get it back, lend it again. The Inflation Reduction Act was supposed to scale them up nationwide, until the Trump administration froze the money. Dan Adler and Bennett Byerley of the US Green Bank 50 explain what these small lenders have done since, how they reach communities banks ignore, and how a future Congress could build something harder to kill. Chapters: 00:00 – Introduction 02:19 – What counts as a green bank 07:03 – Louisiana's first community solar project 10:48 – Where the GB 50 came from 12:31 – Why conventional banks say no 15:05 – The risks and costs green banks take on 18:45 – Cheap capital and a revolving track record 20:49 – Can green banks lower energy bills? 25:19 – What the frozen $20 billion would have done 31:04 – Losing the tax credits 33:48 – Finding capital without federal money 39:50 – How big does a green bank need to be? 43:46 – Bundling loans for secondary markets 47:06 – Data centers and community benefits 52:11 – The additionality question 55:45 – Durable federal and state policy",
         "image": "https://substackcdn.com/feed/podcast/193024/post/223282934/c04228a8a1404cdade038a2aa8228ee7.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fd62f7293f341be9c5ea4cfa8",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fd62f7293f341be9c5ea4cfa8",
       "episodes": [
         {
           "title": "Catching up with US green banks",
@@ -799,7 +799,7 @@
         "notes": "Instead of reflecting on the past year in the energy sector, Catalyst wraps up 2026 with a look to the future. Shayle sits down with industry expert Jesse Jenkins, co-founder and CTO of Firma Power and founder of Princeton University's ZERO Lab , to dig into the biggest trends to watch in 2027. Together, they consider the finer points of BAAJA implementation, explore whether political backlash against AI data centers is reaching a boiling point and discuss how cutting-edge technologies like high-temperature heat batteries could transform the U.S. power grid in the years to come. They also cover: - The biggest risks to grid outages, from cyber attacks to data center voltage trips to extreme weather events - How rising electricity bills and affordability concerns are forcing Democrats to rethink their energy agenda - The rising data center backlash, including potential moratoria and subsidizing residential bills - How flat data center loads, utility-scale batteries, and advanced EV charging could help optimize grid utilization and lower residential electricity rates Resources: - Catalyst : Can the fossil gas supply handle the AI boom? - Catalyst : Do data centers really increase electricity prices? - Catalyst : What comes after the data center backlash? - Open Circuit : Was the permitting bill a start of a new political era? - Open Circuit : Why everyone is talking about grid utilization Credits: Hosted by Shayle Kann. Produced and edited by Max Savage Levenson. Original music and engineering by Sean Marquand. Stephen Lacey is our executive editor. Catalyst is brought to you by EnergyHub. Peak season puts every grid to the test — and the utilities that pass are the ones that built flexible capacity before they needed it. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com . Catalyst is brought to you by GridBeyond. GridBeyond is the world’s leading technology platform for managing distributed and flexible energy resources. Learn more by visiting GridBeyond.com . Catalyst is brought to you by Antenna Group, the strategic communications and marketing partner behind the biggest names in energy, climate, and infrastructure. For three decades, Antenna has helped breakout companies amplify their stories, build reputation, differentiate from the competition, define new categories and accelerate growth. Learn more at antennagroup.com .",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/d2f3b172-3bc3-11ec-a455-6f999fef6a5d/image/fbec5c0a5554c2cf93735bd48e4c42a1.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f98a4b7551e425291e700098a",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f98a4b7551e425291e700098a",
       "episodes": [
         {
           "title": "2027 trends to watch, with Jesse Jenkins",
@@ -2476,7 +2476,7 @@
         "notes": "The inaugural Global Summit for Eye Health secured 200 commitments from governments, NGOs, and the private sector. But as the global health community moves on to the next big event, the harder question is what comes next. In this special edition of This Week in Global Development, sponsored by the OneSight EssilorLuxottica Foundation, Devex’s Kate Warren speaks with professor Kovin Naidoo, global head of advocacy and partnerships at the OneSight EssilorLuxottica Foundation, and Dr. Stuart Keel, technical officer for vision and eye care at the World Health Organization. Using eye health as a case study, they ask what it takes to turn global pledges into funded, government-owned, and sustained action. The conversation explores why integrating eye health into primary care and building the evidence base for sustainable financing matter as much as short-term catalytic funding.",
         "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/f4a88a9aa98c0f7f7e79ada84a29e1d6.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f55fd5ca96d90446dba1cf6f8",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f55fd5ca96d90446dba1cf6f8",
       "episodes": [
         {
           "title": "Special edition: Delivering lasting systems change",
@@ -2916,15 +2916,28 @@
       "description": "A daily rundown of national security and world events, modelled on the intelligence briefing prepared for the president.",
       "feed": "https://feeds.speakeasystudio.ai/feeds/IJjonugk7iAsLucB/feed.xml",
       "latest": {
-        "title": "December 23rd, 2026: Ukraine’s Ballistic Missile Breakthrough & Washington Tightens Chip Controls",
+        "title": "PDB Afternoon Bulletin | December 23rd, 2026: Trump and Eisenkot Warn Iran & Russia Escalates Its Shadow War",
         "date": "2026-12-23",
-        "minutes": 26,
+        "minutes": 18,
         "url": "",
-        "notes": "In this episode of The President’s Daily Brief: Ukraine announces the first successful combat strike using its domestically produced FP-7 ballistic missile, marking a major milestone in Kyiv’s efforts to develop an independent arsenal of advanced weaponry. Beijing threatens retaliation as Congress sends sweeping new restrictions on American semiconductor exports to President Trump’s desk, escalating the technological rivalry between Washington and China. Secretary of State Marco Rubio targets nine individuals in Latin America and the Caribbean accused of working with the Chinese Communist Party to undermine American national security interests in the Western Hemisphere. And in today’s Back of the Brief, Congress moves to ban betting on American military operations after a special operations soldier pocketed more than $400,000 wagering on the capture of Nicolás Maduro. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. YouTube: youtube.com/@presidentsdailybrief Lean: Get 20% off plus free rush shipping when you go to https://TAKELEAN.com and use code PDB Pendulum: Ditch the afternoon crashes and naturally curb your cravings with 48% off the doctor-recommended Pendulum Metabolic Daily at https://pendulumlife.com/PDB UnderDog: Download Underdog today and get in on the action. New users can score $50 in bonus entries when you play $10. Underdog. Unleash your dog. #ad Trading involves risk, including total loss on positions. Terms apply. Promotion issued by affiliate. For Fantasy contests: Must be 18+ (19+ in AL, NE; 19+ in CO for some games; 21+ in AZ and VA). Concerned with your play? Call 1-800-MY-RESET or 1-800-GAMBLER. NY: Call the 24/7 HOPEline at 1-877-8-HOPENY or Text HOPENY. For advertising inquiries, please email Advertising@redseatventures.com",
+        "notes": "In this episode of The PDB Afternoon Bulletin: President Donald Trump and Israeli Prime Minister Gadi Eisenkot issue a stark warning to Tehran over its alleged chemical weapons program. We examine the agreements emerging from their first face-to-face meeting at Mar-a-Lago and the implications for American and Israeli strategy across the Middle East. Western intelligence agencies warn that Russia is preparing to escalate its sabotage campaign across Europe in 2027, recruiting more capable operatives and pursuing increasingly sophisticated and destructive attacks against targets supporting Ukraine. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. YouTube: youtube.com/@presidentsdailybrief Lean: Get 20% off plus free rush shipping when you go to https://TAKELEAN.com and use code PDB Pendulum: Ditch the afternoon crashes and naturally curb your cravings with 48% off the doctor-recommended Pendulum Metabolic Daily at https://pendulumlife.com/PDB UnderDog: Download Underdog today and get in on the action. New users can score $50 in bonus entries when you play $10. Underdog. Unleash your dog. #ad Trading involves risk, including total loss on positions. Terms apply. Promotion issued by affiliate. For Fantasy contests: Must be 18+ (19+ in AL, NE; 19+ in CO for some games; 21+ in AZ and VA). Concerned with your play? Call 1-800-MY-RESET or 1-800-GAMBLER. NY: Call the 24/7 HOPEline at 1-877-8-HOPENY or Text HOPENY. For advertising inquiries, please email Advertising@redseatventures.com",
         "image": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01f88-f140-7740-aecd-eb99550c84f1/main.jpg?1787235464136"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1ff7858a55a8ca07f98fb48d5a",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1ff7858a55a8ca07f98fb48d5a",
       "episodes": [
+        {
+          "title": "PDB Afternoon Bulletin | December 23rd, 2026: Trump and Eisenkot Warn Iran & Russia Escalates Its Shadow War",
+          "date": "2026-12-23",
+          "minutes": 18,
+          "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/ophtGB7i6uLkVHXc.mp3?u=1798062986",
+          "blurb": "In this episode of The PDB Afternoon Bulletin: President Donald Trump and Israeli Prime Minister Gadi Eisenkot issue a stark warning to Tehran over its alleged chemical weapons program. We examine the agreements emerging from their first face-to-face meeting at Mar-a-Lago and…",
+          "category": "geopolitics",
+          "topics": [
+            "geopolitics"
+          ],
+          "tags": []
+        },
         {
           "title": "December 23rd, 2026: Ukraine’s Ballistic Missile Breakthrough & Washington Tightens Chip Controls",
           "date": "2026-12-23",
@@ -3038,19 +3051,6 @@
           "url": "",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/emTVB26debrcrKbA.mp3?u=1797539838",
           "blurb": "In this episode of The PDB Afternoon Bulletin: Iran is escalating its war on commercial shipping, expanding its campaign of attacks throughout the Persian Gulf and Gulf of Oman as Tehran attempts to disrupt global energy supplies. A Saudi-linked oil tanker has been struck and…",
-          "category": "geopolitics",
-          "topics": [
-            "geopolitics"
-          ],
-          "tags": []
-        },
-        {
-          "title": "December 17th, 2026: U.S. Plans Troop Deployment to Cuba & China’s Military AI Buildup",
-          "date": "2026-12-17",
-          "minutes": 22,
-          "url": "",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/r0laFFcNAkM7kV7O.mp3?u=1797505569",
-          "blurb": "In this episode of The President’s Daily Brief: • First up—the Pentagon is reportedly preparing to deploy additional American troops to Guantanamo Bay as the Trump administration intensifies pressure on Cuba’s communist leadership to relinquish power. • A new Wall Street Journal…",
           "category": "geopolitics",
           "topics": [
             "geopolitics"
