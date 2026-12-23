@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T02:30:14+00:00",
+  "fetchedAt": "2026-12-23T07:52:31+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,6 +151,93 @@
   ],
   "items": [
     {
+      "title": "Silfab Solar seeks buyer under creditor protection",
+      "url": "https://www.pv-magazine.com/2026/12/23/silfab-solar-seeks-buyer-under-creditor-protection/",
+      "date": "2026-12-23T07:30:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Silfab Solar and some of its US subsidiaries have entered court-supervised restructuring proceedings in Canada and the United States to find a buyer while keeping their factories running.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Mozambique Puts Coastal Communities at the Helm of Fisheries Conservation",
+      "url": "https://www.ipsnews.net/2026/12/mozambiques-community-led-fisheries-plan-balances-conservation-and-livelihoods/",
+      "date": "2026-12-23T07:27:21+00:00",
+      "author": "Wilson Odhiambo",
+      "summary": "Legal recognition, community leadership, habitat protection and livelihood support are the key ingredients in Mozambique’s first nationally approved community-led fisheries management plan outside an established marine protected area. The…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
+      "url": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
+      "date": "2026-12-23T07:00:25+00:00",
+      "author": "Julie Bourdin in the Western Cape. Photographs by Tommy Trenchard",
+      "summary": "A Guardian investigation has found dangerous chemicals in hair samples from vineyard staff and local residents The vineyard’s leaves were still wet from being sprayed with pesticides on a sweltering summer’s day in South Africa’s winelands…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "International Criminal Court in the Firing Line",
+      "url": "https://www.ipsnews.net/2026/12/international-criminal-court-in-the-firing-line/",
+      "date": "2026-12-23T06:30:36+00:00",
+      "author": "Andrew Firmin",
+      "summary": "Rodrigo Duterte, former president of the Philippines, now spends his days in a courtroom in The Hague while survivors of human rights abuses give evidence of crimes they hold him responsible for. His trial at the International Criminal…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Through Lines of an Eventful Year in Southeast Asia",
+      "url": "https://foreignpolicy.com/2026/12/23/southeast-asia-2026-year-in-review/",
+      "date": "2026-12-23T06:00:07+00:00",
+      "author": "Joseph Rachman",
+      "summary": "2026 in four big stories.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Upstream potential",
+      "url": "https://www.pv-magazine.com/2026/12/23/upstream-potential/",
+      "date": "2026-12-23T05:00:00+00:00",
+      "author": "wpengine",
+      "summary": "The right materials and their application can make or break a battery’s performance, particularly around safety standards and lifetime efficiency. Looking at data centers and their specific energy storage needs, pv magazine’s Blathnaid…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "fossil",
+      "topics": [
+        "fossil",
+        "storage",
+        "renewables",
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
       "title": "As Russia probes NATO airspace, Europe debates defending Ukraine’s skies",
       "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/",
       "date": "2026-12-22T21:50:41+00:00",
@@ -289,6 +376,20 @@
       "topics": [
         "markets",
         "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Fear and Loathing in New Bangladesh",
+      "url": "https://thediplomat.com/2026/12/fear-and-loathing-in-new-bangladesh/",
+      "date": "2026-12-22T17:33:00+00:00",
+      "author": "Tushar Shetty",
+      "summary": "Dr. Smruti S. Pattanaik and Dr. Mubashar Hasan join to discuss Bangladesh's democratic transition.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
@@ -943,22 +1044,6 @@
       "tags": []
     },
     {
-      "title": "Solar, storage could strengthen Western Balkans’ energy security amid supply pressures",
-      "url": "https://www.pv-magazine.com/2026/12/22/solar-storage-could-strengthen-western-balkans-energy-security-amid-supply-pressures/",
-      "date": "2026-12-22T09:15:00+00:00",
-      "author": "Patrick Jowett",
-      "summary": "Solar and battery storage could offer a route to greater energy security as winter electricity supply pressures across the Western Balkans expose the region's reliance on ageing coal plants and weather-dependent hydropower.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage",
-        "fossil"
-      ],
-      "tags": []
-    },
-    {
       "title": "Don’t Squander America’s Greatest Strategic Advantage",
       "url": "https://www.foreignaffairs.com/united-states/dont-squander-americas-greatest-strategic-advantage",
       "date": "2026-12-22T09:00:00+00:00",
@@ -971,22 +1056,6 @@
         "geopolitics"
       ],
       "tags": []
-    },
-    {
-      "title": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029",
-      "url": "https://www.pv-magazine.com/2026/12/22/brazil-solar-curtailment-forecast-ranges-from-14-to-29-in-2029/",
-      "date": "2026-12-22T08:30:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Aurora Energy Research forecasts solar curtailment of 14% to 29% and wind curtailment of 6% to 13% in northeastern Brazil in 2029, highlighting revenue uncertainty that could undermine renewable energy investment.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": [
-        "Latin America"
-      ]
     },
     {
       "title": "Clean power is growing fast in the US. So are local bans on development.",
@@ -1660,20 +1729,6 @@
       "tags": []
     },
     {
-      "title": "The Problem With Cameroon’s Succession Plan",
-      "url": "https://foreignpolicy.com/2026/12/21/cameroon-biya-succession-united-states-russia-security-terrorism/",
-      "date": "2026-12-21T12:00:24+00:00",
-      "author": "Taiwo Hassan",
-      "summary": "A ferocious power grab would have repercussions far beyond the country’s borders.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
       "date": "2026-12-21T12:00:00+00:00",
@@ -1947,20 +2002,6 @@
       "date": "2026-12-21T04:09:00+00:00",
       "author": "Snigdhendu Bhattacharya",
       "summary": "Abroad, India is pushing for a slow transition away from fossil fuels. At home, it is rapidly privatizing coal mining operations, deepening the vulnerabilities of workers.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Cricket: The New Theater of the India-Pakistan Proxy War",
-      "url": "https://thediplomat.com/2026/12/cricket-the-new-theater-of-the-india-pakistan-proxy-war/",
-      "date": "2026-12-21T03:59:00+00:00",
-      "author": "Asif Ullah Khan",
-      "summary": "Is the defection of foreign cricketers from the Indian Premier League to the Pakistan Super League an unprovoked Pakistani “aggression” to dent India’s supremacy in T20 cricket?",
       "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics",
@@ -2325,20 +2366,6 @@
       "tags": []
     },
     {
-      "title": "El Niño: We Have the Tools to Prevent It From Becoming a Crisis",
-      "url": "https://www.ipsnews.net/2026/12/el-nino-we-have-the-tools-to-prevent-it-from-becoming-a-crisis/",
-      "date": "2026-12-18T11:57:42+00:00",
-      "author": "Maximo Torero",
-      "summary": "Latin America and the Caribbean are facing a major climate threat. Unlike in previous crises, however, this time we have a decisive advantage: science allows us to anticipate many of the risks. Waiting until losses occur before taking…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
       "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
       "date": "2026-12-18T11:00:08+00:00",
@@ -2369,20 +2396,6 @@
       "tags": []
     },
     {
-      "title": "Spain and Europe’s Far-Right Tide",
-      "url": "https://www.ipsnews.net/2026/12/spain-and-europes-far-right-tide/",
-      "date": "2026-12-18T09:56:04+00:00",
-      "author": "Ines M Pousadela",
-      "summary": "Spain’s 29 November election has put the far right on course to enter national government for the first time since the Franco dictatorship ended in 1975. The conservative People’s Party (PP) opened talks to form a government with the…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "UK immigration used child refugees’ images without consent to test AI age verification",
       "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
       "date": "2026-12-18T09:00:02+00:00",
@@ -2397,11 +2410,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2411,11 +2424,11 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2959,20 +2972,6 @@
       "author": "Diego Menjibar",
       "summary": "Beyond symbols of hope: The first Youth Refugee Olympic Team athletes want media recognition for their sporting talent, not their trauma.",
       "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "What the floods left behind: survivors in Nepal search for hope among the ruins – in pictures",
-      "url": "https://www.theguardian.com/global-development/gallery/2026/dec/14/what-the-floods-left-behind-survivors-in-nepal-search-for-hope-among-the-ruins-in-pictures",
-      "date": "2026-12-14T10:00:29+00:00",
-      "author": "Photographs by Peter Caton",
-      "summary": "In August, a catastrophic rock and ice avalanche high in the Himalayas sent flash floods of water and mud along the Nepal-Tibet border. More than 5,000 people died, entire settlements were swept away. Four months on, people remain homeless…",
-      "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development",
       "topics": [

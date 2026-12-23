@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:30:36+00:00",
+  "updatedAt": "2026-12-23T07:52:46+00:00",
   "shows": [
     {
       "spotifyId": "0GT5BuD33AiPnqOzQE7YAE",
@@ -320,15 +320,28 @@
       "description": "Bloomberg's show on the people, technologies and money racing to cut emissions.",
       "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/a7faefb0-28ec-4b1d-85f3-af9d012ed5c9/podcast.rss",
       "latest": {
-        "title": "China’s Envision has a plan for green data centers",
-        "date": "2026-12-17",
-        "minutes": 44,
-        "url": "https://omny.fm/shows/zero/china-s-envision-has-a-plan-for-green-data-centers",
-        "notes": "You may never have heard of Envision, but the Chinese company is one of the world’s largest producers of wind turbines and builds a wide range of other electrotech. Its latest venture includes an off-grid industrial campus where data centers are powered entirely by clean energy. This week on Zero, Akshat Rathi talks to Envision Founder and CEO Zhang Lei about China’s environmental goals and why he thinks green tech companies are sitting on a mountain of gold. Listener Questions: As 2026 comes to an end, what are some of the questions on climate and energy that remain unanswered for you? It could be something as simple as “Should I get a heat pump?” Or something expansive like “How will the Iran War change the energy system?\" We're keen to hear from you. Please email your questions to zeropod@bloomberg.net . No question is too silly, no question is too small. Explore further: Envision to Complete Massive Inner Mongolia Data Center by 2028 - Bloomberg Envision Deploys First 800V System to Deliver Green Power for AI - Bloomberg Zero is a production of Bloomberg Green . This episode was produced by Oscar Boyd and Julia Press. Special thanks to Sommer Saadi and Alyssa McDonald. Thoughts or suggestions? Email us at zeropod@bloomberg.net. For more coverage of climate change and solutions, visit https://www.bloomberg.com/green . See omnystudio.com/listener for privacy information.",
+        "title": "Best of: George Saunders goes inside the mind of a climate denying oil executive",
+        "date": "2026-12-23",
+        "minutes": 43,
+        "url": "https://omny.fm/shows/zero/best-of-george-saunders-goes-inside-the-mind-of-a-climate-denier",
+        "notes": "This year on Zero, we ran a series called Imagine , delving into what some of our most creative minds can do to help us better understand the climate predicament. Today we’re replaying one of our favorite episodes from the series, Akshat's conversation with Booker Prize-winning author George Saunders, one of America's best storytellers. Explore further: In ‘Vigil,’ George Saunders Asks: Can An Oil CEO Repent? — Bloomberg The Great Derangement: Climate Change and the Unthinkable — Amitav Ghosh Other episodes in the Imagine series: Pulitzer-Winning Composer on How Music Can Inspire Climate Action - Composer Julia Wolfe Building Monuments to the End of Oil — Kuwaiti artist Monira Al Qadiri Abundance or Adequacy? Search for Better Climate Solutions — Sci-fi bestseller Kim Stanley Robinson Zero is a production of Bloomberg Green . Our producer is Oscar Boyd. Special thanks to Gautam Naik, Sommer Saadi, Mohsis Andam, Sharon Chen and Laura Millan. Thoughts or suggestions? Email us at zeropod@bloomberg.net. For more coverage of climate change and solutions, visit https://www.bloomberg.com/green . See omnystudio.com/listener for privacy information.",
         "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/a7faefb0-28ec-4b1d-85f3-af9d012ed5c9/image.jpg?t=1675362156&size=Large"
       },
       "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f6bec58495d75ca878579150d",
       "episodes": [
+        {
+          "title": "Best of: George Saunders goes inside the mind of a climate denying oil executive",
+          "date": "2026-12-23",
+          "minutes": 43,
+          "url": "https://omny.fm/shows/zero/best-of-george-saunders-goes-inside-the-mind-of-a-climate-denier",
+          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/f1377cf9-fbcc-432d-be59-b52800b6deb8/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
+          "blurb": "This year on Zero, we ran a series called Imagine , delving into what some of our most creative minds can do to help us better understand the climate predicament. Today we’re replaying one of our favorite episodes from the series, Akshat's conversation with Booker Prize-winning…",
+          "category": "fossil",
+          "topics": [
+            "fossil"
+          ],
+          "tags": []
+        },
         {
           "title": "China’s Envision has a plan for green data centers",
           "date": "2026-12-17",
@@ -452,19 +465,6 @@
           "tags": [
             "Latin America"
           ]
-        },
-        {
-          "title": "How Australia gives its citizens free electricity",
-          "date": "2026-11-05",
-          "minutes": 46,
-          "url": "https://omny.fm/shows/zero/how-australia-gives-its-citizens-free-electricity",
-          "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/2f089c60-067f-45b0-a0ab-b4f700b3c7cf/audio.mp3?utm_source=Podcast&in_playlist=a7faefb0-28ec-4b1d-85f3-af9d012ed5c9",
-          "blurb": "The COP31 climate conference begins in Turkey next week. Can countries make headway in the current geopolitical landscape? This week on Zero, Akshat Rathi is joined by Chris Bowen, Australia's minister for climate change and energy and the president of negotiations at COP31, to…",
-          "category": "policy",
-          "topics": [
-            "policy"
-          ],
-          "tags": []
         }
       ]
     },
@@ -641,7 +641,7 @@
         "notes": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe Green banks are one of the cleverest tools in clean energy policy: put public money in once, lend it out, get it back, lend it again. The Inflation Reduction Act was supposed to scale them up nationwide, until the Trump administration froze the money. Dan Adler and Bennett Byerley of the US Green Bank 50 explain what these small lenders have done since, how they reach communities banks ignore, and how a future Congress could build something harder to kill. Chapters: 00:00 – Introduction 02:19 – What counts as a green bank 07:03 – Louisiana's first community solar project 10:48 – Where the GB 50 came from 12:31 – Why conventional banks say no 15:05 – The risks and costs green banks take on 18:45 – Cheap capital and a revolving track record 20:49 – Can green banks lower energy bills? 25:19 – What the frozen $20 billion would have done 31:04 – Losing the tax credits 33:48 – Finding capital without federal money 39:50 – How big does a green bank need to be? 43:46 – Bundling loans for secondary markets 47:06 – Data centers and community benefits 52:11 – The additionality question 55:45 – Durable federal and state policy",
         "image": "https://substackcdn.com/feed/podcast/193024/post/223282934/c04228a8a1404cdade038a2aa8228ee7.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fd62f7293f341be9c5ea4cfa8",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fd62f7293f341be9c5ea4cfa8",
       "episodes": [
         {
           "title": "Catching up with US green banks",
@@ -960,7 +960,7 @@
         "notes": "In 2026, energy stopped being a sector story and became central to many of the world’s biggest events: a war with Iran that upended the global oil market; a historic U.S. election that turned on electricity prices and data centers; and an AI buildout that shook up markets, geopolitics, and the utility compact. In this year-end episode, we dive into some of the biggest storylines of 2026, from global energy investments, to the gas bonanza, to the extreme backlash to AI infrastructure. We start with a rundown of the top numbers that defined the year. Then we pick the words of the year, and trends that we would keep or kill. Finally, we’ll end with our most and least confident predictions for 2027. Open Circuit is brought to you by EnergyHub. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com . Open Circuit is brought to you by Giving Green. Giving Green researches the climate nonprofits best positioned for the next big climate win, and sends 100% of every dollar donated to the Giving Green Fund to them. Make your first gift before 2027, and it’s matched up to $500. Go to GivingGreen.earth/Circuit or select Open Circuit at checkout. Open Circuit is brought to you by Everyday Electric. Everyday Electric simplifies savings at home, helping support a more reliable, affordable grid. Operating the country’s largest residential VPP, it coordinates 6+ GW of capacity across connected products. Learn more at everydayelectric.com .",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/7ec68a0c-e24b-11ef-b277-7b3d3c3c73b9/image/796dd136afa5782eae8ad683dd946957.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f82393edffecf4fe4af073720",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f82393edffecf4fe4af073720",
       "episodes": [
         {
           "title": "The wildest year in energy",
@@ -1280,7 +1280,7 @@
         "notes": "2026 has been a year of extraordinary progress for the energy transition. In this final episode of the year, Laurent and Gerard look back at the developments reshaping the industry, from record-breaking battery deployment and gigawatt-scale renewable projects to the electrification of transport, heating and industry. The big takeaway? Clean energy is no longer an alternative to the traditional energy system. It is becoming the infrastructure on which the global economy increasingly depends. Battery storage emerged as one of the year's biggest success stories, with global installations reaching 230 GWh in the first ten months of 2026, up 42% year-on-year. Falling costs, expanding manufacturing and new chemistries are transforming batteries into essential energy infrastructure. We explore multi-day and thermal storage, growing integration with data centres and households, and emerging market dynamics as manufacturing capacity begins to outpace installations. Renewable projects are also reaching unprecedented scale, driving a parallel revolution in electricity grids. From China's mega solar parks to major developments across India, Africa and North America, clean power generation continues to expand. Yet generation is only part of the story: transmission, flexibility, storage and new technologies are becoming critical to connecting renewable resources with demand. Renewables have now overtaken coal as the world's largest source of electricity generation, marking a major milestone. Another defining story of 2026 is the convergence of artificial intelligence and energy infrastructure. AI is driving enormous investment in data centres , dedicated power generation, storage and transmission. Technology companies, infrastructure investors and utilities are increasingly joining forces, with hundreds of billions flowing into the ecosystem. We examine how this new electricity demand is reshaping investment priorities and creating opportunities across the energy value chain. Finally, we explore accelerating electrification across transport, heating and industry . Global EV sales are approaching 23 million in 2026, electric trucks are gaining market share, charging infrastructure is expanding and heat pumps are making rapid progress. From battery supply-chain investments in Europe and the US to off-grid solar reaching millions of African households, electrification is spreading across markets and sectors. These developments made 2026 a remarkable year for energy and offer important clues about what comes next. Join us on 4 January 2027 alongside Michael Barnard for our predictions for 2027.",
         "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fa1c63cafe4125f965be053136455eca.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fb0d067b94164ba6fdb871390",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fb0d067b94164ba6fdb871390",
       "episodes": [
         {
           "title": "260. What Went RIGHT in 2026",
@@ -1436,7 +1436,7 @@
         "notes": "Climate investors often fund either new technologies that may take years to reach the market or large projects such as solar and wind farms. Daniel Prawda explains a different approach: investing in smaller, already profitable businesses whose products and services help other companies save energy, use resources more efficiently, or reduce waste. Daniel, Co-Founder and Managing Partner at GEF Capital Partners, joins guest host John Mulliken to discuss how the firm helps founder-owned businesses grow. GEF invests in companies working in energy transition, energy efficiency, waste, and water. Beyond providing capital, it helps founders build management teams, improve financial reporting and operations, and expand into new markets and customers. Daniel shares examples from GEF’s investments, including GrowWell Brands, which turns organic waste into mulch and soil products; EnviroMix, whose wastewater treatment technology reduces energy use; and Blue Source, a carbon-credit developer that GEF helped grow before selling it to TPG Rise Climate. He also explains why GEF seeks businesses that are profitable when it invests, how it assesses whether founders are ready to share management responsibilities, and how it looks for companies that can succeed commercially without depending on government subsidies or favorable regulations.",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/f929b798-02aa-11ed-8cfe-cf30d33bdedf/image/Climate_Rising_podcast_artwork.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f6fbf2f7d38e7d431da685334",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f6fbf2f7d38e7d431da685334",
       "episodes": [
         {
           "title": "GEF Capital Partners: Investing in Profitable Climate Solutions",
@@ -1724,7 +1724,7 @@
         "notes": "For years, both policymakers and analysts have debated what China wants to achieve with its growing power. In a new essay in Foreign Affairs , Kevin Rudd argues that there is a new answer to that question. Xi Jinping’s global ambitions are today becoming both more expansive and more urgent in response to what Xi sees as a unique moment of opportunity since Donald Trump returned to the White House. Rudd brings exceptional credibility to this question. A longtime China hand who served as a diplomat in Beijing, Rudd went on to become Australia’s prime minister and then, until June of this year, its ambassador to Washington. He has been a close observer of China’s rise and the world’s response and has frequently been in the room with Trump, Xi, and other world leaders as they set the terms of competition. The question now, Rudd argues, is whether Beijing can succeed in its aims of “deploying that power in support of a new, more China-centric global order.” You can find sources, transcripts, and more episodes of The Foreign Affairs Interview at https://www.foreignaffairs.com/podcasts/foreign-affairs-interview .",
         "image": "https://pbcdn1.podbean.com/imglogo/image-logo/13951093/FAI_Logo_2023.jpg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f9ed6c133cba9b15fbc0e23ab",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9ed6c133cba9b15fbc0e23ab",
       "episodes": [
         {
           "title": "The World Xi Wants: A Conversation with Kevin Rudd",
@@ -1873,7 +1873,7 @@
         "notes": "This episode unpacks the inflation, debt, and artificial intelligence-driven risks that could shape the U.S. and global economies in 2027. Host: James M. Lindsay , Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy, CFR Guest: Rebecca Patterson , Senior Fellow, CFR We Discuss: Why inflation has run above the Federal Reserve’s 2 percent target for nearly seven years, and how the pandemic, war, tariffs, immigration restrictions, and an artificial intelligence (AI) investment boom have kept it there. Why diesel and jet fuel prices remain elevated even as oil shipments through the Strait of Hormuz recover. Whether the incoming Democratic-controlled Congress can pursue its affordability agenda without greatly increasing spending. Whether the repricing of AI stocks after the Nvidia scandal has let air out of a market bubble, and what a slower data-center build-out means for growth. Whether the U.S.-China trade truce, set to expire on January 10, can survive tighter chip export controls and the threat of critical-mineral retaliation. How much leverage China’s export-heavy, consumption-light economy actually gives Beijing, and whether its debt burden could spark a global crisis. Which potential shocks—from the French elections to Japan’s debt trap—might tip the balance. Mentioned on the Episode: Rebecca Patterson, The Spillover , Council on Foreign Relations “ Summary of Economic Projections, December 2026 ,” Federal Reserve For an episode transcript and show notes, visit The President’s Inbox at: https://www.cfr.org/podcasts/presidents-inbox/the-biggest-economic-risks-of-2027 Opinions expressed on The President’s Inbox are solely those of the host or guests, not of CFR, which takes no institutional positions on matters of policy.",
         "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7700361/CFR_TPI_261216_ApplePodcasts-Website_3000x3000.jpeg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1ffb2a2e907401ba52cfcae643",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1ffb2a2e907401ba52cfcae643",
       "episodes": [
         {
           "title": "The Biggest Economic Risks of 2027",
@@ -2023,7 +2023,7 @@
         "notes": "This year, we learned just how important energy is. When war with Iran all but shut the Strait of Hormuz, the whole world felt it. Even today, Brent crude is up more than 40 percent from a year ago. And countries looked for substitutes. So here’s the good news: The alternative to oil and gas already exists. And at the heart of it all is China, which is building renewables cheaply and at a staggering pace. Environmentalist Bill McKibben says solar power offers a reason to hope in an otherwise gloomy energy and climate crisis. McKibben is the author of the new book Here Comes the Sun: A Last Chance for the Climate and a Fresh Chance for Civilization . This episode is a rerun. The conversation first aired on Nov. 20, 2025. Learn more about your ad choices. Visit megaphone.fm/adchoices",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/cba4d3b8-fe16-11f1-a4d2-3b8cf44c8dc4/image/82201dc3340ebaa15f18327f09104730.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015bef13d861076b9f6de59793a60",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab000015bef13d861076b9f6de59793a60",
       "episodes": [
         {
           "title": "A Bright Spot in the Energy Market",
