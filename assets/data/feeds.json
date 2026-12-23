@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T17:27:09+00:00",
+  "fetchedAt": "2026-12-23T21:34:57+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,122 @@
     }
   ],
   "items": [
+    {
+      "title": "Reforming the regulatory environment for small and medium enterprises",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/reforming-the-regulatory-environment-for-small-and-medium-enterprises/",
+      "date": "2026-12-23T21:09:35+00:00",
+      "author": "Anastasia de Santos",
+      "summary": "Small and medium enterprises create jobs and drive prosperity, especially in developing economies. Existing research on the legal and regulatory constraints that matter for business growth suggests some reforms that could make it easier…",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Why Trump can’t count on a Venezuela model for Cuba",
+      "url": "https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba/",
+      "date": "2026-12-23T20:43:46+00:00",
+      "author": "María Fernanda Bozmoski",
+      "summary": "Military action may be within the president’s reach, but stabilizing the island could require billions of dollars and the support of a Democratic Congress.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?",
+      "url": "https://foreignpolicy.com/2026/12/23/haiti-gangs-violence-el-salvador-troops-bukele-gsf/",
+      "date": "2026-12-23T20:15:26+00:00",
+      "author": "Jess DiPierro Obert",
+      "summary": "Haitians have largely welcomed Bukele’s forces to fight gangs—but they might be making the country more dangerous.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Thoughts on the (Caretaker) Secretary-General Selection",
+      "url": "https://www.ipsnews.net/2026/12/thoughts-on-the-caretaker-secretary-general-selection/",
+      "date": "2026-12-23T19:49:28+00:00",
+      "author": "Eugene Chen",
+      "summary": "The Rorschach candidate emerges",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The next EU budget should bring gradual EU integration to the Western Balkans",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-next-eu-budget-should-bring-gradual-eu-integration-to-the-western-balkans/",
+      "date": "2026-12-23T18:39:39+00:00",
+      "author": "the Atlantic Council Europe Center",
+      "summary": "The European Commission’s proposed 2028–2034 Multiannual Financial Framework signals a shift in how Brussels intends to fund and think about enlargement.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Extreme Poverty, Far From Declining, is on the Rise",
+      "url": "https://www.ipsnews.net/2026/12/extreme-poverty-far-from-declining-is-on-the-rise/",
+      "date": "2026-12-23T18:12:30+00:00",
+      "author": "Thalif Deen",
+      "summary": "When the 193-member UN General assembly adopted its highly-ambitious development agenda back in 2015—laying out 17 Sustainable Development Goals (SDGs) on a 2030 deadline– one of its primary targets was to “eradicate extreme poverty”…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "My year-end gratitude list for California’s clean energy wins",
+      "url": "https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins",
+      "date": "2026-12-23T18:00:00+00:00",
+      "author": "Jeff St. John",
+      "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome to the last California Wire for 2026! I’m sure you’re looking forward to spending…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Seabridge regains KSM approval, faces new legal challenge",
+      "url": "https://www.mining.com/seabridge-regains-ksm-approval-faces-new-legal-challenge/",
+      "date": "2026-12-23T17:30:00+00:00",
+      "author": "Staff Writer",
+      "summary": "Seabridge Gold regained an environmental designation for its KSM gold-copper project.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
     {
       "title": "Venezuela Reform Tracker",
       "url": "https://www.atlanticcouncil.org/commentary/trackers-and-data-visualizations/venezuela-reform-tracker/",
@@ -308,11 +424,11 @@
       "tags": []
     },
     {
-      "title": "The Iran War and an emerging regional order",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order/",
+      "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
       "date": "2026-12-23T15:00:00+00:00",
-      "author": "Atlantic Council Turkey Program",
-      "summary": "The eighth issue of the Defense Journal explores the geostrategic and defense technological implications of the Iran War and its impact on countries around the region.",
+      "author": "Can Kasapoğlu",
+      "summary": "The United States entered the war against Iran from a position of strength. But its technological superiority did not necessarily translate into political-military results on their own.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -336,11 +452,11 @@
       "tags": []
     },
     {
-      "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
+      "title": "The Iran War and an emerging regional order",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order/",
       "date": "2026-12-23T15:00:00+00:00",
-      "author": "Can Kasapoğlu",
-      "summary": "The United States entered the war against Iran from a position of strength. But its technological superiority did not necessarily translate into political-military results on their own.",
+      "author": "Atlantic Council Turkey Program",
+      "summary": "The eighth issue of the Defense Journal explores the geostrategic and defense technological implications of the Iran War and its impact on countries around the region.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -1062,20 +1178,6 @@
       "tags": []
     },
     {
-      "title": "Anatomy of an asymmetric confrontation: The Alliance of Sahel States versus extremist insurgents",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/anatomy-of-an-asymmetric-confrontation-the-alliance-of-sahel-states-versus-extremist-insurgents/",
-      "date": "2026-12-22T18:36:52+00:00",
-      "author": "Sarah Daly, Abdelhak Bassou, Rida Lyammouri",
-      "summary": "Ten years of Western-backed military operations have failed to defeat ISIS and al Qaeda affiliates in the Sahel. What approach should Sahel states take now?",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "China’s Marriage Markets Are Selling a Future Young People Don’t Want",
       "url": "https://thediplomat.com/2026/12/chinas-marriage-markets-are-selling-a-future-young-people-dont-want/",
       "date": "2026-12-22T18:35:00+00:00",
@@ -1366,20 +1468,6 @@
       "tags": []
     },
     {
-      "title": "Memo to South Asia health officials: South Asia must begin with a shared dataset linking climate and maternal health to recover faster from the impacts of El Niño",
-      "url": "https://www.atlanticcouncil.org/content-series/memo-to/memo-to-south-asia-health-officials-on-the-impacts-of-el-nino/",
-      "date": "2026-12-22T14:19:32+00:00",
-      "author": "Srujan Palkar and Maira Khan",
-      "summary": "Bottom line up front: Regional governments must take a proactive, holistic approach toward the impending El Niño to curb a potential rise in maternal mortality.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states",
       "url": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
       "date": "2026-12-22T14:07:16+00:00",
@@ -1470,20 +1558,6 @@
       "tags": [
         "Latin America"
       ]
-    },
-    {
-      "title": "The dangerous distance between Anchorage and Miami for Trump’s Ukraine policy",
-      "url": "https://www.atlanticcouncil.org/content-series/inflection-points/the-dangerous-distance-between-anchorage-and-miami-for-trumps-ukraine-policy/",
-      "date": "2026-12-22T12:00:00+00:00",
-      "author": "Frederick Kempe",
-      "summary": "Two meetings four thousand miles apart underscore the need for the US to recognize Russia’s weakness and double down on support for Ukraine.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
     },
     {
       "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
@@ -1634,20 +1708,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Europe Has Plans for a Security Deal With Russia",
-      "url": "https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-peace/",
-      "date": "2026-12-22T09:51:07+00:00",
-      "author": "Anchal Vohra",
-      "summary": "But not at any cost.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1880,20 +1940,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Fix UN Pay to Reward Service, Not Lifestyle: A Blueprint for Skilled, Service-Driven Workforce",
-      "url": "https://www.ipsnews.net/2026/12/fix-un-pay-to-reward-service-not-lifestyle-a-blueprint-for-skilled-service-driven-workforce/",
-      "date": "2026-12-21T19:11:45+00:00",
-      "author": "Shihana Mohamed",
-      "summary": "For more than a century, international civil service compensation has relied on the Noblemaire Principle, which originated in the League of Nations in 1921 and was subsequently adopted by the United Nations. Today, it is implemented…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
       ],
       "tags": []
     },
@@ -2195,20 +2241,6 @@
       "tags": []
     },
     {
-      "title": "Alzheimer’s Disease: Heavy Burdens",
-      "url": "https://www.ipsnews.net/2026/12/alzheimers-disease-heavy-burdens/",
-      "date": "2026-12-21T11:58:18+00:00",
-      "author": "Joseph Chamie",
-      "summary": "Alzheimer’s disease, the most common cause of dementia worldwide, places heavy burdens on societies. Its far-reaching consequences extend beyond patients to affect families, caregivers, governments, and health care systems. The rising…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "Tom Brown’s special recipe: the porridge saving lives in Nigeria",
       "url": "https://www.theguardian.com/global-development/2026/dec/21/health-tom-brown-porridge-maiduguri-borno-nigeria-us-aid-cuts-malnutrition",
       "date": "2026-12-21T10:00:33+00:00",
@@ -2392,21 +2424,6 @@
       "tags": []
     },
     {
-      "title": "Alberta proposes two-year lithium royalty holiday",
-      "url": "https://www.mining.com/alberta-proposes-two-year-lithium-royalty-holiday/",
-      "date": "2026-12-18T17:33:14+00:00",
-      "author": "Henry Lazenby",
-      "summary": "Alberta is trying to attract capital to turn salty water beneath the Prairies into a commercial source of battery metals.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals",
-        "storage"
-      ],
-      "tags": []
-    },
-    {
       "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
       "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
       "date": "2026-12-18T17:00:00+00:00",
@@ -2549,11 +2566,11 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2563,11 +2580,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2587,21 +2604,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
-      "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
-      "date": "2026-12-18T08:30:00+00:00",
-      "author": "Julian Spector",
-      "summary": "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials. Ostensibly, these tariffs represent a trade-off…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "policy"
       ],
       "tags": []
     },
