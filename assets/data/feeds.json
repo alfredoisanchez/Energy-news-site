@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T09:22:27+00:00",
+  "fetchedAt": "2026-12-24T11:37:27+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -69,7 +69,7 @@
       "site": "https://www.datacenterdynamics.com/",
       "kind": "news",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "MINING.COM",
@@ -151,12 +151,95 @@
   ],
   "items": [
     {
+      "title": "In 2026, Israel’s Ties With the United States Peaked—and Plummeted",
+      "url": "https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/",
+      "date": "2026-12-24T11:00:09+00:00",
+      "author": "Dan Ephron",
+      "summary": "Whether a new government can restore relations with Washington remains unclear.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Megaspeed to face criminal charges in Singapore - report",
+      "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
+      "date": "2026-12-24T10:51:00+00:00",
+      "author": "",
+      "summary": "Firm has been linked to illegal supply of Nvidia GPUs to China",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
+      "title": "Avalon revives 130 MW green hydrogen project in Spain",
+      "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
+      "date": "2026-12-24T10:30:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS).",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Swatten unveils 120 kWh C&I battery storage system",
+      "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system/",
+      "date": "2026-12-24T09:30:00+00:00",
+      "author": "Lior Kahana",
+      "summary": "Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
+    {
       "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
       "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
       "date": "2026-12-24T09:00:45+00:00",
       "author": "Benjamin Jensen",
       "summary": "As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack…",
       "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Real Threat of Chinese Car Dominance",
+      "url": "https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance",
+      "date": "2026-12-24T09:00:00+00:00",
+      "author": "Chris Miller",
+      "summary": "Few Americans have noticed, but China now exports more cars than any other country by a wide margin. Over the last six years, Chinese companies have expanded their exports of electric and internal combustion vehicles more than tenfold…",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Russia’s Endless Conflict With the West",
+      "url": "https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west",
+      "date": "2026-12-24T09:00:00+00:00",
+      "author": "Tatiana Stanovaya",
+      "summary": "Confrontation will outlast Putin and the war in Ukraine.",
+      "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -508,6 +591,20 @@
       "tags": []
     },
     {
+      "title": "The Pacific Money Blog: 2026 Year in Review",
+      "url": "https://thediplomat.com/2026/12/the-pacific-money-blog-2026-year-in-review/",
+      "date": "2026-12-23T18:10:00+00:00",
+      "author": "James Guild",
+      "summary": "Tariffs, trade wars and military adventurism were big stories in the first half of the year.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "My year-end gratitude list for California’s clean energy wins",
       "url": "https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins",
       "date": "2026-12-23T18:00:00+00:00",
@@ -607,6 +704,20 @@
       "tags": []
     },
     {
+      "title": "China’s ‘Upward Balance’ Leaves Asia’s Manufacturers Footing the Bill",
+      "url": "https://thediplomat.com/2026/12/chinas-upward-balance-leaves-asias-manufacturers-footing-the-bill/",
+      "date": "2026-12-23T16:18:00+00:00",
+      "author": "Christopher Nye",
+      "summary": "Beijing pledges to buy more from the world, yet holds back on spending at home and leans against a stronger yuan. Its neighbors’ factories are left to deal with the overflow.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
       "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
       "date": "2026-12-23T16:01:45+00:00",
@@ -628,6 +739,35 @@
       "author": "Michael Kugelman",
       "summary": "The year in review, from India’s protests to Nepal’s floods.",
       "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+      "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+      "date": "2026-12-23T15:34:13+00:00",
+      "author": "Brian Martucci",
+      "summary": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear",
+        "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Hollow Landslide: Sarawak and the Election Before the Election",
+      "url": "https://thediplomat.com/2026/12/the-hollow-landslide-sarawak-and-the-election-before-the-election/",
+      "date": "2026-12-23T15:09:00+00:00",
+      "author": "Michio Ueda",
+      "summary": "GPS took 77 of 82 seats with the votes of about a quarter of the electorate. By polling day, much of the contest had already played out within the coalition.",
+      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -777,6 +917,20 @@
       "tags": []
     },
     {
+      "title": "What Japan’s Security Restructuring Means for Mongolia",
+      "url": "https://thediplomat.com/2026/12/what-japans-security-restructuring-means-for-mongolia/",
+      "date": "2026-12-23T14:15:00+00:00",
+      "author": "Sumiya Chuluunbaatar",
+      "summary": "Japan’s December 2026 revisions rewrite its defense math, while leaving Mongolia mostly between the lines.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
       "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
       "date": "2026-12-23T13:38:05+00:00",
@@ -803,6 +957,20 @@
       "category": "storage",
       "topics": [
         "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Southeast Asia’s Economic Diversification Dilemma",
+      "url": "https://thediplomat.com/2026/12/southeast-asias-economic-diversification-dilemma/",
+      "date": "2026-12-23T13:17:00+00:00",
+      "author": "Kevin Zongzhe Li and Brysen Winthrop",
+      "summary": "As ASEAN turns 60, its members need an ambitious approach to economic statecraft to preserve their autonomy amid great power competition.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
@@ -862,6 +1030,20 @@
       "tags": []
     },
     {
+      "title": "South Korea’s Foreign Policy Team Overhaul Signals a Reset With Washington",
+      "url": "https://thediplomat.com/2026/12/south-koreas-foreign-policy-team-overhaul-signals-a-reset-with-washington/",
+      "date": "2026-12-23T12:19:00+00:00",
+      "author": "Yoonki Lee",
+      "summary": "Lee’s late November foreign policy and national security reshuffle appears to signal his commitment to shoring up the ROK-U.S. alliance.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
       "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
       "date": "2026-12-23T12:14:55+00:00",
@@ -876,6 +1058,20 @@
       "tags": []
     },
     {
+      "title": "What Burkina Faso’s Chinese Missiles Say About Its Industrial Progress",
+      "url": "https://thediplomat.com/2026/12/what-burkina-fasos-chinese-missiles-say-about-its-industrial-progress/",
+      "date": "2026-12-23T12:12:00+00:00",
+      "author": "Ovigwe Eguegu",
+      "summary": "The acquisition of sophisticated air defense systems marks a milestone in Burkina Faso’s industrialization. But what does it reveal about China’s defense industrial reach?",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "The Best Conversations of the Year",
       "url": "https://foreignpolicy.com/2026/12/23/best-interviews-conversations-year-fp-live-2026/",
       "date": "2026-12-23T12:00:45+00:00",
@@ -886,20 +1082,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "SEG Solar plans automated HJT module factory in Texas",
-      "url": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas/",
-      "date": "2026-12-23T12:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "SEG Solar plans to invest $350 million in a new 700,000-square-foot module factory in Greater Houston, Texas, as it expands its US manufacturing capacity to a planned 14.6 GW.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -1046,22 +1228,6 @@
         "geopolitics"
       ],
       "tags": []
-    },
-    {
-      "title": "Hail damages up to 70% of panels at 305 MW Argentine solar park",
-      "url": "https://www.pv-magazine.com/2026/12/23/hail-damages-up-to-70-of-panels-at-305-mw-argentine-solar-park/",
-      "date": "2026-12-23T10:30:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "YPF Luz says daily generation at its 305 MW El Quemado solar park in Mendoza, Argentina, fell 72% after a Dec. 7 hailstorm, with full operating capacity expected to be restored in the first quarter of 2027.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": [
-        "Latin America"
-      ]
     },
     {
       "title": "The Next Chapter of Education in the Age of AI: Curiosity for All",
@@ -1320,20 +1486,6 @@
       "tags": []
     },
     {
-      "title": "2026 Was an Annus Horribilis. Will 2027 Turn Out Better?",
-      "url": "https://foreignpolicy.com/2026/12/22/2026-annus-horribilis-2027-lookahead/",
-      "date": "2026-12-22T20:14:36+00:00",
-      "author": "Emma Ashford",
-      "summary": "Assessing the opportunities that a new year might offer.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Australia slashes its own 2027 spodumene price forecast by almost a third on rising supply, EV doubts",
       "url": "https://www.mining.com/australia-slashes-its-own-2027-spodumene-price-forecast-by-almost-a-third-on-rising-supply-ev-doubts/",
       "date": "2026-12-22T19:34:37+00:00",
@@ -1443,37 +1595,6 @@
       "kind": "news",
       "category": "general",
       "topics": [],
-      "tags": []
-    },
-    {
-      "title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
-      "url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
-      "date": "2026-12-22T17:13:58+00:00",
-      "author": "",
-      "summary": "The power plant is expected to total 150MW at full capacity",
-      "source": "Data Center Dynamics",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "fossil"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
-      "title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
-      "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
-      "date": "2026-12-22T17:10:32+00:00",
-      "author": "",
-      "summary": "Could be announced as early as Thursday",
-      "source": "Data Center Dynamics",
-      "kind": "news",
-      "category": "datacenters",
-      "topics": [
-        "datacenters"
-      ],
       "tags": []
     },
     {
@@ -1639,20 +1760,6 @@
       "tags": []
     },
     {
-      "title": "What Japan’s Updated National Security Strategy Means for Southeast Asia",
-      "url": "https://thediplomat.com/2026/12/what-japans-updated-national-security-strategy-means-for-southeast-asia/",
-      "date": "2026-12-22T13:30:00+00:00",
-      "author": "Chaula Rininta Anindya",
-      "summary": "Japan's new strategy changes the language Tokyo uses for its partners, with the 2026 NSS explicitly referring to the \"Global South.”",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Our top five podcast episodes of 2026",
       "url": "https://www.latitudemedia.com/news/our-top-five-podcast-episodes-of-2026/",
       "date": "2026-12-22T13:00:00+00:00",
@@ -1682,20 +1789,6 @@
       "tags": [
         "Latin America"
       ]
-    },
-    {
-      "title": "Australia, Timor-Leste Set Out Plan for Deeper Relations",
-      "url": "https://thediplomat.com/2026/12/australia-timor-leste-set-out-plan-for-deeper-relations/",
-      "date": "2026-12-22T12:28:00+00:00",
-      "author": "Grant Wyeth",
-      "summary": "The agenda-setting agreement sets out practical pathways forward from the New Partnership for a New Era signed back in January.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
     },
     {
       "title": "UN80: What’s changed, what’s next and why UN reform matters",
@@ -1852,34 +1945,6 @@
       "tags": []
     },
     {
-      "title": "Is Pakistan Rethinking its Financial Dependence on China?",
-      "url": "https://thediplomat.com/2026/12/is-pakistan-rethinking-its-financial-dependence-on-china/",
-      "date": "2026-12-22T07:41:00+00:00",
-      "author": "Mariyam Suleman Anees",
-      "summary": "It recently declined a $300 million Chinese commercial loan. What does this mean for a crisis-ridden country that relies on Chinese support to stay afloat?",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Assessing US-Maldives Ties in 2026",
-      "url": "https://thediplomat.com/2026/12/assessing-us-maldives-ties-in-2026/",
-      "date": "2026-12-22T07:25:00+00:00",
-      "author": "Mimrah Abdul Ghafoor",
-      "summary": "Repeated U.S. offers of assistance in developing the port at Thilafushi reflect a concerted effort to forestall greater Chinese involvement.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "80 Years of UNICEF Progress at Risk of Reversal Amid Intensifying Climate Risks",
       "url": "https://www.ipsnews.net/2026/12/80-years-of-unicef-progress-at-risk-of-reversal-amid-intensifying-climate-risks/",
       "date": "2026-12-22T07:15:50+00:00",
@@ -2000,40 +2065,12 @@
       "tags": []
     },
     {
-      "title": "South Korea’s New Interior Minister Batters the Government’s Approval Ratings",
-      "url": "https://thediplomat.com/2026/12/south-koreas-new-interior-minister-batters-the-governments-approval-ratings/",
-      "date": "2026-12-21T19:43:00+00:00",
-      "author": "Eunwoo Lee",
-      "summary": "Han Jun-ho could make or break the Lee Jae-myung administration’s future momentum.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "At Year’s End, How Much Ukrainian Endurance Is Left?",
       "url": "https://warontherocks.com/at-years-end-how-much-ukrainian-endurance-is-left/",
       "date": "2026-12-21T19:15:18+00:00",
       "author": "Nicole Wiley",
       "summary": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media…",
       "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Separating Real Security Risks from Hype in China’s Overseas Ports",
-      "url": "https://thediplomat.com/2026/12/separating-real-security-risks-from-hype-in-chinas-overseas-ports/",
-      "date": "2026-12-21T18:35:00+00:00",
-      "author": "Jean-Marc F. Blanchard",
-      "summary": "The reasons various parties fret about Chinese port involvement are numerous and many worries are sound, but some anxieties lack a strong factual or logical basis.",
-      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -2109,20 +2146,6 @@
       "kind": "news",
       "category": "general",
       "topics": [],
-      "tags": []
-    },
-    {
-      "title": "The Anti-corruption Weapon Behind Sara Duterte’s Downfall",
-      "url": "https://thediplomat.com/2026/12/the-anti-corruption-weapon-behind-sara-dutertes-downfall/",
-      "date": "2026-12-21T17:23:00+00:00",
-      "author": "Patrick Peralta and Arjan Aguirre",
-      "summary": "At least for now, Duterte’s ouster has strengthened the president’s hand – with which he wields the cudgel of the Ombudsman.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
       "tags": []
     },
     {
@@ -2495,20 +2518,6 @@
       "tags": []
     },
     {
-      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
-      "date": "2026-12-18T16:12:41+00:00",
-      "author": "Lauren Schenkman",
-      "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "What Colorado’s new large load tariff means for its data center pipeline",
       "url": "https://www.latitudemedia.com/news/what-colorados-new-large-load-tariff-means-for-its-data-center-pipeline/",
       "date": "2026-12-18T14:34:04+00:00",
@@ -2594,11 +2603,11 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2608,11 +2617,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2915,34 +2924,6 @@
       "date": "2026-12-15T05:00:00+00:00",
       "author": "Hal Brands",
       "summary": "What will follow the American order.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "China’s New World Order",
-      "url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Kevin Rudd",
-      "summary": "Policymakers around the world have spent the past decade wondering what a future Pax Sinica might look like, should the Pax Americana that has defined the postwar world order continue to fragment. More recently, this thinking has taken on…",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The End of Lebanon",
-      "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Maha Yahya",
-      "summary": "Iran, Israel, and the assault on sovereignty.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
