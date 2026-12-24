@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T22:12:00+00:00",
+  "fetchedAt": "2026-12-24T23:31:47+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -145,8 +145,9 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 12,
+      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
     }
   ],
   "items": [
