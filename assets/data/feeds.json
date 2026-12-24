@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:51:37+00:00",
+  "fetchedAt": "2026-12-24T18:51:10+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -193,6 +193,20 @@
       "tags": []
     },
     {
+      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+      "date": "2026-12-24T14:52:44+00:00",
+      "author": "Robert Walton",
+      "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing…",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy"
+      ],
+      "tags": []
+    },
+    {
       "title": "How long could Gulf currencies withstand a prolonged economic shock?",
       "url": "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/",
       "date": "2026-12-24T14:32:10+00:00",
@@ -304,6 +318,34 @@
       "category": "minerals",
       "topics": [
         "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "date": "2026-12-24T12:00:00+00:00",
+      "author": "",
+      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "date": "2026-12-24T12:00:00+00:00",
+      "author": "",
+      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -964,6 +1006,21 @@
       "tags": []
     },
     {
+      "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+      "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+      "date": "2026-12-23T15:34:13+00:00",
+      "author": "Brian Martucci",
+      "summary": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear",
+        "policy"
+      ],
+      "tags": []
+    },
+    {
       "title": "The Hollow Landslide: Sarawak and the Election Before the Election",
       "url": "https://thediplomat.com/2026/12/the-hollow-landslide-sarawak-and-the-election-before-the-election/",
       "date": "2026-12-23T15:09:00+00:00",
@@ -1187,6 +1244,22 @@
         "datacenters"
       ],
       "tags": []
+    },
+    {
+      "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+      "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+      "date": "2026-12-23T12:50:43+00:00",
+      "author": "Robert Walton",
+      "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": [
+        "PJM"
+      ]
     },
     {
       "title": "Gunnison Copper sets 2027 Arizona development targets",
@@ -1936,34 +2009,6 @@
       "tags": []
     },
     {
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "date": "2026-12-22T12:00:00+00:00",
-      "author": "",
-      "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
-      "date": "2026-12-22T12:00:00+00:00",
-      "author": "",
-      "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "10 humanitarian crisis pieces to reflect on in 2027: Editors’ picks",
       "url": "https://www.thenewhumanitarian.org/feature/2026/12/22/10-humanitarian-crisis-pieces-reflect-2027-editors-picks",
       "date": "2026-12-22T10:27:32+00:00",
@@ -2237,21 +2282,6 @@
       "tags": []
     },
     {
-      "title": "Texas to require large loads to pay transmission costs based on 85% of peak demand",
-      "url": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
-      "date": "2026-12-21T15:42:09+00:00",
-      "author": "Diana DiGangi",
-      "summary": "The billing commences “upon energization of any of the facilities or upgrades” needed to serve the large load customer, irrespective of whether that customer “has energized, is capable of energizing, or is fully using available capacity,”…",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "datacenters",
-      "topics": [
-        "datacenters",
-        "markets"
-      ],
-      "tags": []
-    },
-    {
       "title": "In Honduras, Trump’s deportation policies leave dozens dead",
       "url": "https://www.thenewhumanitarian.org/news-feature/2026/12/21/honduras-trumps-deportation-policies-leave-dozens-dead",
       "date": "2026-12-21T15:29:42+00:00",
@@ -2266,21 +2296,6 @@
       "tags": [
         "Latin America"
       ]
-    },
-    {
-      "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
-      "url": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/",
-      "date": "2026-12-21T15:05:16+00:00",
-      "author": "Arjun Krishnaswami",
-      "summary": "The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "markets"
-      ],
-      "tags": []
     },
     {
       "title": "What Eisenkot Must Do",
@@ -2548,20 +2563,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
-      "date": "2026-12-18T16:12:41+00:00",
-      "author": "Lauren Schenkman",
-      "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
