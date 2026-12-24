@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T11:37:27+00:00",
+  "fetchedAt": "2026-12-24T16:51:37+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,205 @@
     }
   ],
   "items": [
+    {
+      "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+      "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+      "date": "2026-12-24T16:02:09+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+      "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
+      "date": "2026-12-24T15:27:59+00:00",
+      "author": "Darrell Proctor",
+      "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "nuclear",
+      "topics": [
+        "nuclear"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Atlantic Council’s greatest hits of 2026",
+      "url": "https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026/",
+      "date": "2026-12-24T14:53:27+00:00",
+      "author": "Frederick Kempe",
+      "summary": "These articles, reports, initiatives, and convenings represent the Atlantic Council at its most relevant and preeminent.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How long could Gulf currencies withstand a prolonged economic shock?",
+      "url": "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/",
+      "date": "2026-12-24T14:32:10+00:00",
+      "author": "Eric Fine",
+      "summary": "Most GCC countries peg their currencies to the dollar to provide stability, but currency pegs have broken in the past when countries lacked the resources to defend them in a crisis.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Why hail risk matters for solar projects worldwide",
+      "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide/",
+      "date": "2026-12-24T14:09:41+00:00",
+      "author": "Brian Publicover",
+      "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Books That Made FP Contributors Reflect This Year",
+      "url": "https://foreignpolicy.com/2026/12/24/international-books-2026-top-reviews/",
+      "date": "2026-12-24T13:00:08+00:00",
+      "author": "Chloe Hadavas",
+      "summary": "Our favorite reviews of 2026.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Every renewable energy law needs to be rewritten",
+      "url": "https://www.latitudemedia.com/news/every-renewable-energy-law-needs-to-be-rewritten/",
+      "date": "2026-12-24T13:00:00+00:00",
+      "author": "Nick Zenkin",
+      "summary": "U.S. clean energy laws assume flat electricity demand. Data centers are making that a dangerous assumption.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Why Anger Boiled Over in Europe This Year",
+      "url": "https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/",
+      "date": "2026-12-24T12:00:42+00:00",
+      "author": "Chloe Hadavas",
+      "summary": "Frustration over economic conditions drove unrest on the continent and beyond in 2026.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+      "url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+      "date": "2026-12-24T12:00:24+00:00",
+      "author": "Seham Tantesh in Gaza and Tess McClure",
+      "summary": "Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies survive In the white-panelled room lie seven small arcs, beeping. Each one holds a newborn, some of them tiny…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+      "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+      "date": "2026-12-24T12:00:23+00:00",
+      "author": "Benjamin Swift in Boquillas del Carmen, Mexico",
+      "summary": "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
+      "url": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/",
+      "date": "2026-12-24T12:00:00+00:00",
+      "author": "Staff Writer",
+      "summary": "Copper expansion and a potential Congo stake sale are in focus as commodity trading profit heads for a near-record year.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "date": "2026-12-24T12:00:00+00:00",
+      "author": "",
+      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "date": "2026-12-24T12:00:00+00:00",
+      "author": "",
+      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "date": "2026-12-24T12:00:00+00:00",
+      "author": "",
+      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
     {
       "title": "In 2026, Israel’s Ties With the United States Peaked—and Plummeted",
       "url": "https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/",
@@ -447,6 +646,24 @@
       "tags": []
     },
     {
+      "title": "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
+      "url": "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+      "date": "2026-12-23T23:49:11+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "PJM Interconnection secured 16.3 GW less capacity than it estimated would be necessary to reliably serve electricity demand in the 2029/2030 delivery year—more than doubling the shortfall the nation’s largest grid operator recorded in its…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets",
+        "datacenters",
+        "transmission"
+      ],
+      "tags": [
+        "PJM"
+      ]
+    },
+    {
       "title": "Trump’s Cryptic Cuba Threats",
       "url": "https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/",
       "date": "2026-12-23T22:56:08+00:00",
@@ -691,7 +908,7 @@
     {
       "title": "The 100-hour threshold",
       "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
-      "date": "2026-12-23T16:42:25+00:00",
+      "date": "2026-12-23T16:42:00+00:00",
       "author": "",
       "summary": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
       "source": "Data Center Dynamics",
@@ -747,21 +964,6 @@
       "tags": []
     },
     {
-      "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
-      "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
-      "date": "2026-12-23T15:34:13+00:00",
-      "author": "Brian Martucci",
-      "summary": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear",
-        "policy"
-      ],
-      "tags": []
-    },
-    {
       "title": "The Hollow Landslide: Sarawak and the Election Before the Election",
       "url": "https://thediplomat.com/2026/12/the-hollow-landslide-sarawak-and-the-election-before-the-election/",
       "date": "2026-12-23T15:09:00+00:00",
@@ -805,11 +1007,39 @@
       "tags": []
     },
     {
-      "title": "Q&A with Turkish Aerospace Industries’ CEO Mehmet Demiroğlu",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/qa-with-turkish-aerospace-industries-ceo-mehmet-demiroglu/",
+      "title": "The Iran War and an emerging regional order",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order/",
       "date": "2026-12-23T15:00:00+00:00",
       "author": "Atlantic Council Turkey Program",
-      "summary": "Turkish Aerospace Industries' CEO, Demiroğlu on the Turkish defense sector, cooperation and the future of airpower.",
+      "summary": "The eighth issue of the Defense Journal explores the geostrategic and defense technological implications of the Iran War and its impact on countries around the region.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
+      "date": "2026-12-23T15:00:00+00:00",
+      "author": "Can Kasapoğlu",
+      "summary": "The United States entered the war against Iran from a position of strength. But its technological superiority did not necessarily translate into political-military results on their own.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Politics and geopolitics of the Iran War",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war/",
+      "date": "2026-12-23T15:00:00+00:00",
+      "author": "Rich Outzen",
+      "summary": "Geopolitics provides a useful lens to draw conclusions about outcomes above the tactical or operational level that go beyond the claims of the respective parties.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -838,48 +1068,6 @@
       "date": "2026-12-23T15:00:00+00:00",
       "author": "Atlantic Council Turkey Program",
       "summary": "Experts assess how the dilemmas facing regional countries involved and affected by the War in Iran.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
-      "date": "2026-12-23T15:00:00+00:00",
-      "author": "Can Kasapoğlu",
-      "summary": "The United States entered the war against Iran from a position of strength. But its technological superiority did not necessarily translate into political-military results on their own.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Iran War and an emerging regional order",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order/",
-      "date": "2026-12-23T15:00:00+00:00",
-      "author": "Atlantic Council Turkey Program",
-      "summary": "The eighth issue of the Defense Journal explores the geostrategic and defense technological implications of the Iran War and its impact on countries around the region.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Politics and geopolitics of the Iran War",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war/",
-      "date": "2026-12-23T15:00:00+00:00",
-      "author": "Rich Outzen",
-      "summary": "Geopolitics provides a useful lens to draw conclusions about outcomes above the tactical or operational level that go beyond the claims of the respective parties.",
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics",
@@ -984,21 +1172,6 @@
       "kind": "news",
       "category": "general",
       "topics": [],
-      "tags": []
-    },
-    {
-      "title": "Italy awards 12 GW of battery storage in record capacity auction",
-      "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
-      "date": "2026-12-23T13:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "markets"
-      ],
       "tags": []
     },
     {
@@ -1444,48 +1617,6 @@
       "tags": []
     },
     {
-      "title": "As Russia probes NATO airspace, Europe debates defending Ukraine’s skies",
-      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/",
-      "date": "2026-12-22T21:50:41+00:00",
-      "author": "Maksym Beznosiuk, Zahar Hryniv",
-      "summary": "With Russian aerial incursions increasing along NATO’s eastern flank, European countries are once again debating whether the time has come to begin defending the skies over Ukraine, write Maksym Beznosiuk and Zahar Hryniv.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "China’s Year on Edge",
-      "url": "https://foreignpolicy.com/2026/12/22/china-year-review-2026-ccp-military-purge-huang-nvidia-ai-trump-economy/",
-      "date": "2026-12-22T21:07:16+00:00",
-      "author": "James Palmer",
-      "summary": "Facing struggles on the home front, Beijing has done well for itself on the world stage.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Eisenkot Heads to Mar-a-Lago",
-      "url": "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/",
-      "date": "2026-12-22T20:52:59+00:00",
-      "author": "Maxine Davey",
-      "summary": "The Israeli prime minister is meeting with Trump to discuss Iran, Gaza, and the future of the U.S.-Israel relationship.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Australia slashes its own 2027 spodumene price forecast by almost a third on rising supply, EV doubts",
       "url": "https://www.mining.com/australia-slashes-its-own-2027-spodumene-price-forecast-by-almost-a-third-on-rising-supply-ev-doubts/",
       "date": "2026-12-22T19:34:37+00:00",
@@ -1833,48 +1964,6 @@
       "tags": []
     },
     {
-      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-      "date": "2026-12-22T12:00:00+00:00",
-      "author": "",
-      "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "date": "2026-12-22T12:00:00+00:00",
-      "author": "",
-      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "As super El Niño peaks, impact will last through 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-      "date": "2026-12-22T12:00:00+00:00",
-      "author": "",
-      "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "10 humanitarian crisis pieces to reflect on in 2027: Editors’ picks",
       "url": "https://www.thenewhumanitarian.org/feature/2026/12/22/10-humanitarian-crisis-pieces-reflect-2027-editors-picks",
       "date": "2026-12-22T10:27:32+00:00",
@@ -2122,21 +2211,6 @@
       "tags": []
     },
     {
-      "title": "New Data Center Load Saving All Customers’ Rates? CenterPoint Energy Sees $5B Possible in South Texas",
-      "url": "https://www.powermag.com/new-data-center-load-saving-all-customers-rates-centerpoint-energy-sees-5b-possible-in-south-texas/",
-      "date": "2026-12-21T17:53:07+00:00",
-      "author": "Rod Walton",
-      "summary": "Maybe the crisis of electricity affordability and grid resiliency sparked by fears of runaway artificial intelligence and data center load growth proves itself as a financial boon for all customers. This is the sunny forecast according to…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "datacenters",
-      "topics": [
-        "datacenters",
-        "markets"
-      ],
-      "tags": []
-    },
-    {
       "title": "Washington State passes heat pump-forward commercial energy code",
       "url": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
       "date": "2026-12-21T17:23:47+00:00",
@@ -2160,18 +2234,6 @@
       "topics": [
         "datacenters"
       ],
-      "tags": []
-    },
-    {
-      "title": "Power Plant Services: Strategies for Reliability, Efficiency, and Flexibility",
-      "url": "https://www.powermag.com/power-plant-services-strategies-for-reliability-efficiency-and-flexibility/",
-      "date": "2026-12-21T16:04:08+00:00",
-      "author": "Siemens Energy",
-      "summary": "",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "general",
-      "topics": [],
       "tags": []
     },
     {
@@ -2274,20 +2336,6 @@
       "topics": [
         "markets",
         "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project",
-      "url": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
-      "date": "2026-12-21T12:37:18+00:00",
-      "author": "Sonal C. Patel",
-      "summary": "X-energy and competitive power producer Vistra have signed a joint development agreement (JDA) for a proposed 960-MW advanced nuclear facility at Vistra’s two-unit, 1,872-MW Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear"
       ],
       "tags": []
     },
@@ -2475,20 +2523,6 @@
       "tags": []
     },
     {
-      "title": "Sprott, Yellow Cake eye $10 billion uranium fund",
-      "url": "https://www.mining.com/sprott-yellow-cake-eye-10-billion-uranium-fund/",
-      "date": "2026-12-18T17:44:05+00:00",
-      "author": "Blair McBride",
-      "summary": "The deal would increase inventories held by Sprott, already the world’s largest physical uranium holder.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear"
-      ],
-      "tags": []
-    },
-    {
       "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
       "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
       "date": "2026-12-18T17:00:00+00:00",
@@ -2514,6 +2548,20 @@
       "category": "development",
       "topics": [
         "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
+      "date": "2026-12-18T16:12:41+00:00",
+      "author": "Lauren Schenkman",
+      "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
       ],
       "tags": []
     },
@@ -2803,22 +2851,6 @@
       "tags": []
     },
     {
-      "title": "A hotly contested auction caps off a messy year at PJM",
-      "url": "https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/",
-      "date": "2026-12-16T20:27:45+00:00",
-      "author": "Rebecca Egan McCarthy",
-      "summary": "The December capacity auction proceeded as normal, in a highly abnormal year for the grid operator.",
-      "source": "Latitude Media",
-      "kind": "analysis",
-      "category": "markets",
-      "topics": [
-        "markets"
-      ],
-      "tags": [
-        "PJM"
-      ]
-    },
-    {
       "title": "What we’ve been reading at The New Humanitarian in 2026, part 2",
       "url": "https://www.thenewhumanitarian.org/feature/2026/12/16/what-weve-been-reading-new-humanitarian-2026-part-2",
       "date": "2026-12-16T14:06:11+00:00",
@@ -2881,36 +2913,6 @@
       "author": "Eric Reidy",
       "summary": "A collection of our recent reporting on who gets to decide what comes next in the Gaza Strip, and what’s at stake.",
       "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The killings began in Guatemala’s rural areas. Now the whole country is paying for ignoring them",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/the-killings-began-in-guatemalas-rural-areas-now-the-whole-country-is-paying-for-ignoring-them",
-      "date": "2026-12-15T11:00:07+00:00",
-      "author": "Nelton Rivera and Richard Brown in Guatemala",
-      "summary": "Ahead of June’s polls, environmentalists and Indigenous communities say years of warnings are coming true amid assassinations, narco-violence and a broken legal system Marco Zuleta was a firefighter and forest ranger who led tree-planting…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "date": "2026-12-15T05:00:12+00:00",
-      "author": "Stefanie Glinski",
-      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside…",
-      "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development",
       "topics": [
