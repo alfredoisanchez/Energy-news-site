@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T09:33:06+00:00",
+  "fetchedAt": "2026-12-25T14:04:01+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -145,11 +145,140 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 12,
+      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
     }
   ],
   "items": [
+    {
+      "title": "Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?",
+      "url": "https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu/",
+      "date": "2026-12-25T13:04:00+00:00",
+      "author": "Radu Demianov",
+      "summary": "Although the EU is Kazakhstan’s largest buyer of CRM exports, excluding copper, EU companies are entering a market where China already has broad structural weight.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "We can be heroes: the inspiring people we met around the world in 2026",
+      "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+      "date": "2026-12-25T13:00:53+00:00",
+      "author": "Guardian reporters",
+      "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Our Best Profiles of 2026",
+      "url": "https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers/",
+      "date": "2026-12-25T13:00:03+00:00",
+      "author": "Audrey Wilson",
+      "summary": "The personalities who captivated our writers this year.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Latin America’s Turbulent 2026",
+      "url": "https://foreignpolicy.com/2026/12/25/latin-america-trump-venezuela-maduro-un-secretary-general-el-nino/",
+      "date": "2026-12-25T13:00:00+00:00",
+      "author": "Catherine Osborn",
+      "summary": "The U.S. experienced hard-power victory and soft-power defeat in the region.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "The Spillover Takeover: The Energy Outlook for 2027",
+      "url": "https://cfrontherecord.podbean.com/e/tbd-tbd/",
+      "date": "2026-12-25T13:00:00+00:00",
+      "author": "",
+      "summary": "This week, we bring you an episode from CFR’s podcast The Spillover. In it, host Rebecca Patterson speaks with Carolyn Kissane about the outlook for energy markets in 2027, and how they will be shaped by an unresolved Iran war and attacks…",
+      "source": "Council on Foreign Relations",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Political Aftermath of This Year’s Energy Shock",
+      "url": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
+      "date": "2026-12-25T12:00:04+00:00",
+      "author": "Amelia Lester",
+      "summary": "There is no going back to the way things were before the U.S.-Israeli war on Iran.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How Countries Navigated Washington’s Absence in 2026",
+      "url": "https://foreignpolicy.com/2026/12/25/us-absence-global-order-middle-powers-trump/",
+      "date": "2026-12-25T11:00:20+00:00",
+      "author": "Nick Danforth",
+      "summary": "Middle powers banded together—but they have also unintentionally driven disorder.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "What Has Trump’s Trade War Ever Done For Us?",
+      "url": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
+      "date": "2026-12-25T11:00:04+00:00",
+      "author": "Keith Johnson",
+      "summary": "Two years of ever-expanding tariffs haven't achieved the administration's goals.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How to Open the Strait of Hormuz",
+      "url": "https://www.foreignaffairs.com/iran/how-open-strait-hormuz",
+      "date": "2026-12-25T09:00:00+00:00",
+      "author": "Asli Aydintasbas",
+      "summary": "The Montreux model and the path to a deal.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
     {
       "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
       "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
@@ -888,22 +1017,6 @@
       ]
     },
     {
-      "title": "El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?",
-      "url": "https://foreignpolicy.com/2026/12/23/haiti-gangs-violence-el-salvador-troops-bukele-gsf/",
-      "date": "2026-12-23T20:15:26+00:00",
-      "author": "Jess DiPierro Obert",
-      "summary": "Haitians have largely welcomed Bukele’s forces to fight gangs—but they might be making the country more dangerous.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "Thoughts on the (Caretaker) Secretary-General Selection",
       "url": "https://www.ipsnews.net/2026/12/thoughts-on-the-caretaker-secretary-general-selection/",
       "date": "2026-12-23T19:49:28+00:00",
@@ -1084,20 +1197,6 @@
       "topics": [
         "datacenters",
         "transmission"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Stories That Stood Out in South Asia This Year",
-      "url": "https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/",
-      "date": "2026-12-23T15:45:09+00:00",
-      "author": "Michael Kugelman",
-      "summary": "The year in review, from India’s protests to Nepal’s floods.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1385,34 +1484,6 @@
       "tags": []
     },
     {
-      "title": "What Burkina Faso’s Chinese Missiles Say About Its Industrial Progress",
-      "url": "https://thediplomat.com/2026/12/what-burkina-fasos-chinese-missiles-say-about-its-industrial-progress/",
-      "date": "2026-12-23T12:12:00+00:00",
-      "author": "Ovigwe Eguegu",
-      "summary": "The acquisition of sophisticated air defense systems marks a milestone in Burkina Faso’s industrialization. But what does it reveal about China’s defense industrial reach?",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Best Conversations of the Year",
-      "url": "https://foreignpolicy.com/2026/12/23/best-interviews-conversations-year-fp-live-2026/",
-      "date": "2026-12-23T12:00:45+00:00",
-      "author": "Dana Sherne",
-      "summary": "FP Live’s guests included the U.S. ambassador to the United Nations and an expert on Elon Musk.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Climate risks could cut Chile copper projects value by 58%",
       "url": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/",
       "date": "2026-12-23T12:00:00+00:00",
@@ -1539,20 +1610,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "This Year’s U.S.-China Summitry Lacked Substance",
-      "url": "https://foreignpolicy.com/2026/12/23/china-us-trump-xi-competition-summits-ai-trade-huang/",
-      "date": "2026-12-23T11:00:13+00:00",
-      "author": "Megan DuBois",
-      "summary": "Amid a turbulent 2026, Trump and Xi met four times—with few tangible outcomes to show for it.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1753,20 +1810,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Through Lines of an Eventful Year in Southeast Asia",
-      "url": "https://foreignpolicy.com/2026/12/23/southeast-asia-2026-year-in-review/",
-      "date": "2026-12-23T06:00:07+00:00",
-      "author": "Joseph Rachman",
-      "summary": "2026 in four big stories.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -2661,11 +2704,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2675,11 +2718,11 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2875,20 +2918,6 @@
       "tags": []
     },
     {
-      "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
-      "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
-      "date": "2026-12-16T08:00:33+00:00",
-      "author": "Seán Columb, in Cairo",
-      "summary": "Fatimah first heard about the practice on her journey out of Sudan. Once in Egypt and with no other source of income to feed her children she took a chance A young woman wearing a black niqab wipes a tear from her eye. We are at her flat…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
       "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
       "date": "2026-12-15T17:10:28+00:00",
@@ -2913,20 +2942,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Age of Great-Power Dysfunction",
-      "url": "https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands",
-      "date": "2026-12-15T05:00:00+00:00",
-      "author": "Hal Brands",
-      "summary": "What will follow the American order.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -3436,20 +3451,6 @@
       "date": "2026-10-09T09:00:00+00:00",
       "author": "",
       "summary": "In this episode, President John Dramani Mahama discusses Ghana’s development priorities, the country’s role as a regional leader in West Africa, and the future of U.S.-Ghana relations. Host: Michelle Gavin , Ralph Bunche Senior Fellow for…",
-      "source": "Council on Foreign Relations",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "A Conversation With Prime Minister Jonas Gahr Støre of Norway and President Alexander Stubb of Finland",
-      "url": "https://cfrontherecord.podbean.com/e/a-conversation-with-prime-minister-jonas-gahr-st%c3%b8re-of-norway-and-president-alexander-stubb-of-finland/",
-      "date": "2026-10-06T09:00:00+00:00",
-      "author": "",
-      "summary": "In this episode, Prime Minister Jonas Gahr Støre of Norway and President Alexander Stubb of Finland discuss the current state of the war in Ukraine, Arctic and European security, shifting geopolitics, and strategic investments in foreign…",
       "source": "Council on Foreign Relations",
       "kind": "world",
       "category": "geopolitics",
