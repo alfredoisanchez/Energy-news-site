@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T06:15:51+00:00",
+  "fetchedAt": "2026-12-25T09:33:06+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,32 @@
     }
   ],
   "items": [
+    {
+      "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
+      "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
+      "date": "2026-12-25T08:30:44+00:00",
+      "author": "Joseph D. Eanett",
+      "summary": "Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” especially in historical circles, but it is a compelling tale; its best and most impactful role is on…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Agrivoltaic system increases grape production at Spanish vineyard",
+      "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
+      "date": "2026-12-25T08:30:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
     {
       "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
       "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
@@ -1115,21 +1141,6 @@
       "category": "datacenters",
       "topics": [
         "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
-      "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
-      "date": "2026-12-23T15:05:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "policy"
       ],
       "tags": []
     },
@@ -2670,20 +2681,6 @@
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
       "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "North Korea’s Emerging Drone-Enabled Way of War",
-      "url": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
-      "date": "2026-12-18T08:30:12+00:00",
-      "author": "Choong-Koo Lee",
-      "summary": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched its four special…",
-      "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
