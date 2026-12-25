@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T14:04:01+00:00",
+  "fetchedAt": "2026-12-25T16:51:22+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -145,9 +145,8 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": false,
-      "count": 12,
-      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
+      "ok": true,
+      "count": 12
     }
   ],
   "items": [
@@ -234,6 +233,20 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "date": "2026-12-25T12:00:00+00:00",
+      "author": "",
+      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -2045,20 +2058,6 @@
       "tags": [
         "Latin America"
       ]
-    },
-    {
-      "title": "UN80: What’s changed, what’s next and why UN reform matters",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-      "date": "2026-12-22T12:00:00+00:00",
-      "author": "",
-      "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
     },
     {
       "title": "10 humanitarian crisis pieces to reflect on in 2027: Editors’ picks",
