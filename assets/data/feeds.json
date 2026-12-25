@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T16:51:22+00:00",
+  "fetchedAt": "2026-12-25T19:55:06+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,6 +151,20 @@
   ],
   "items": [
     {
+      "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
+      "url": "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/",
+      "date": "2026-12-26T01:11:00+00:00",
+      "author": "Oliver Royal",
+      "summary": "Thailand’s brief 2025 war and continued occupation of Cambodian border scam compounds have failed to curtail cyberscams as the industry adapts.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?",
       "url": "https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu/",
       "date": "2026-12-25T13:04:00+00:00",
@@ -233,6 +247,20 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "date": "2026-12-25T12:00:00+00:00",
+      "author": "",
+      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -1469,20 +1497,6 @@
       "tags": []
     },
     {
-      "title": "South Korea’s Foreign Policy Team Overhaul Signals a Reset With Washington",
-      "url": "https://thediplomat.com/2026/12/south-koreas-foreign-policy-team-overhaul-signals-a-reset-with-washington/",
-      "date": "2026-12-23T12:19:00+00:00",
-      "author": "Yoonki Lee",
-      "summary": "Lee’s late November foreign policy and national security reshuffle appears to signal his commitment to shoring up the ROK-U.S. alliance.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
       "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
       "date": "2026-12-23T12:14:55+00:00",
@@ -1574,20 +1588,6 @@
       "date": "2026-12-23T12:00:00+00:00",
       "author": "",
       "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "date": "2026-12-23T12:00:00+00:00",
-      "author": "",
-      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
