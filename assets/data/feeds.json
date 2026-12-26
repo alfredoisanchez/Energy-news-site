@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T13:18:08+00:00",
+  "fetchedAt": "2026-12-26T18:55:08+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,20 @@
     }
   ],
   "items": [
+    {
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "date": "2026-12-26T12:00:00+00:00",
+      "author": "",
+      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
     {
       "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
       "url": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
@@ -1588,20 +1602,6 @@
       "date": "2026-12-23T12:00:00+00:00",
       "author": "",
       "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "date": "2026-12-23T12:00:00+00:00",
-      "author": "",
-      "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
