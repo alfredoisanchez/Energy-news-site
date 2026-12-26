@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T18:55:08+00:00",
+  "fetchedAt": "2026-12-26T20:27:42+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,20 @@
     }
   ],
   "items": [
+    {
+      "title": "AMERICAS: ‘As Long as There’s Impunity, Violence Will Go On’",
+      "url": "https://www.ipsnews.net/2026/12/americas-as-long-as-theres-impunity-violence-will-go-on/",
+      "date": "2026-12-26T19:24:08+00:00",
+      "author": "CIVICUS",
+      "summary": "CIVICUS discusses the priorities of her mandate with Viviana Giacaman Sarah, the new Special Rapporteur for Freedom of Expression of the Inter-American Commission on Human Rights, the Organization of American States body that promotes and…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
     {
       "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
@@ -2170,22 +2184,6 @@
         "development"
       ],
       "tags": []
-    },
-    {
-      "title": "Can Argentina’s Sanctions Disrupt the Muslim Brotherhood’s Operations in Sudan?",
-      "url": "https://www.ipsnews.net/2026/12/can-argentinas-sanctions-disrupt-the-muslim-brotherhoods-operations-in-sudan/",
-      "date": "2026-12-22T06:57:22+00:00",
-      "author": "Farai Shawn Matiashe",
-      "summary": "Argentina’s decision to blacklist Sudan’s Muslim Brotherhood as a terrorist organisation could complicate its financial and organisational activities, opening the door to closer scrutiny of suspicious transactions and greater cooperation…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": [
-        "Latin America"
-      ]
     },
     {
       "title": "Trump DOE reinstates $189M award for clean cement startup",
