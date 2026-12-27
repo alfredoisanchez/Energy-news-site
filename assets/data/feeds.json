@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T17:25:10+00:00",
+  "fetchedAt": "2026-12-27T19:09:39+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "date": "2026-12-27T12:00:00+00:00",
+      "author": "",
+      "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
     {
       "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
@@ -1611,20 +1625,6 @@
       "tags": []
     },
     {
-      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-      "date": "2026-12-23T12:00:00+00:00",
-      "author": "",
-      "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "Latin American mining faces an execution test in 2027",
       "url": "https://www.mining.com/latin-american-mining-faces-an-execution-test-in-2027/",
       "date": "2026-12-23T11:43:44+00:00",
@@ -1785,7 +1785,7 @@
       "tags": []
     },
     {
-      "title": "What to read, watch, and play this holiday if you’re into clean energy",
+      "title": "What to read, watch, and play this holiday season if you’re into clean energy",
       "url": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
       "date": "2026-12-23T08:30:00+00:00",
       "author": "Canary Staff",
