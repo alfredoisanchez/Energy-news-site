@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T13:58:43+00:00",
+  "fetchedAt": "2026-12-27T17:25:10+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,20 @@
     }
   ],
   "items": [
+    {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "date": "2026-12-27T12:00:00+00:00",
+      "author": "",
+      "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
     {
       "title": "AMERICAS: ‘As Long as There’s Impunity, Violence Will Go On’",
       "url": "https://www.ipsnews.net/2026/12/americas-as-long-as-theres-impunity-violence-will-go-on/",
@@ -1602,20 +1616,6 @@
       "date": "2026-12-23T12:00:00+00:00",
       "author": "",
       "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Iran: Repression intensifies a year after protest crackdown",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-      "date": "2026-12-23T12:00:00+00:00",
-      "author": "",
-      "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
