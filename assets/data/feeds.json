@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T10:25:38+00:00",
+  "fetchedAt": "2026-12-27T13:58:43+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -2715,11 +2715,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2729,11 +2729,11 @@
       "tags": []
     },
     {
-      "title": "為科技社群主義一辯",
-      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+      "title": "The Case for Technocommunitarianism",
+      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
+      "summary": "How AI can rebuild community and reimagine politics.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
