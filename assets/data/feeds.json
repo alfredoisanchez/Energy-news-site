@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T22:23:57+00:00",
+  "fetchedAt": "2026-12-27T23:15:34+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -145,12 +145,25 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": false,
-      "count": 12,
-      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
+      "ok": true,
+      "count": 12
     }
   ],
   "items": [
+    {
+      "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+      "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+      "date": "2026-12-27T22:32:08+00:00",
+      "author": "Rod Walton",
+      "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
+    },
     {
       "title": "Escalating violence forces thousands to flee in Sudan",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
@@ -2287,20 +2300,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Horses for Courses: Choosing the Right Grid-Enhancing Technology",
-      "url": "https://www.powermag.com/horses-for-courses-choosing-the-right-grid-enhancing-technology/",
-      "date": "2026-12-21T18:04:21+00:00",
-      "author": "Arshad Mansoor",
-      "summary": "Grid-enhancing technologies can unlock capacity faster, but they are not interchangeable and may be a bridge to new transmission rather than a replacement. Electricity demand is growing. Data centers, advanced manufacturing…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "datacenters",
-      "topics": [
-        "datacenters"
       ],
       "tags": []
     },
