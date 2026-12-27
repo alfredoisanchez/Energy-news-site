@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T20:27:42+00:00",
+  "fetchedAt": "2026-12-27T06:36:06+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -33,8 +33,9 @@
       "name": "EIA Today in Energy",
       "site": "https://www.eia.gov/todayinenergy/",
       "kind": "analysis",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 12,
+      "error": "https://www.eia.gov/rss/todayinenergy.xml: HTTPError 403 | https://www.eia.gov/rss/todayinenergy.xml: TimeoutError: The read operation timed out | https://www.eia.gov/todayinenergy/rss.php: HTTPError 403 | https://www.eia.gov/todayinenergy/rss.php: TimeoutError: The read operation timed out"
     },
     {
       "name": "CTVC by Sightline Climate",
@@ -145,8 +146,9 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 12,
+      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
     }
   ],
   "items": [
@@ -1729,11 +1731,11 @@
       "tags": []
     },
     {
-      "title": "The Myth of Chinese Tech Imperialism",
-      "url": "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism",
+      "title": "How Iran Made America Pay",
+      "url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
       "date": "2026-12-23T09:00:00+00:00",
-      "author": "John Minnich",
-      "summary": "Why a powerful China will likely share innovations.",
+      "author": "Nate Swanson",
+      "summary": "A war that ended decades of cost-free U.S. pressure.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -1743,11 +1745,11 @@
       "tags": []
     },
     {
-      "title": "How Iran Made America Pay",
-      "url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
+      "title": "The Myth of Chinese Tech Imperialism",
+      "url": "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism",
       "date": "2026-12-23T09:00:00+00:00",
-      "author": "Nate Swanson",
-      "summary": "A war that ended decades of cost-free U.S. pressure.",
+      "author": "John Minnich",
+      "summary": "Why a powerful China will likely share innovations.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
