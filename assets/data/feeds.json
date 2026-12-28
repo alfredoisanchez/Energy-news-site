@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T22:35:16+00:00",
+  "fetchedAt": "2026-12-28T22:59:13+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,20 @@
     }
   ],
   "items": [
+    {
+      "title": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
+      "url": "https://www.mining.com/copper-price-most-popular-stories-2026/",
+      "date": "2026-12-28T22:44:33+00:00",
+      "author": "Frik Els",
+      "summary": "Two records, a bear market, bandits in the Atacama and Bill Gates at Chuquicamata. Then came the spill above Santiago.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
     {
       "title": "Sherritt shares nearly double after US strikes Cuba",
       "url": "https://www.mining.com/sherritt-shares-nearly-double-after-us-strikes-cuba/",
@@ -514,6 +528,34 @@
       "category": "renewables",
       "topics": [
         "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "date": "2026-12-28T12:00:00+00:00",
+      "author": "",
+      "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+      "date": "2026-12-28T12:00:00+00:00",
+      "author": "",
+      "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -1259,34 +1301,6 @@
       "date": "2026-12-24T12:00:00+00:00",
       "author": "",
       "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "date": "2026-12-24T12:00:00+00:00",
-      "author": "",
-      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "date": "2026-12-24T12:00:00+00:00",
-      "author": "",
-      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
@@ -2403,22 +2417,6 @@
       "date": "2026-12-21T21:53:00+00:00",
       "author": "Blair McBride",
       "summary": "Separate judges at the Minas Gerais Court of Justice ruled on challenges to the suspension of licence assessments for the projects.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
-      "title": "Ero Copper faces extended Brazil mine shutdown",
-      "url": "https://www.mining.com/ero-copper-faces-extended-brazil-mine-shutdown/",
-      "date": "2026-12-21T21:26:00+00:00",
-      "author": "Frédéric Tomesco",
-      "summary": "The shutdown, now approaching four weeks, threatens to derail production growth at one of Ero’s key assets.",
       "source": "MINING.COM",
       "kind": "news",
       "category": "minerals",
