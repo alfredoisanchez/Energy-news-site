@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T03:18:56+00:00",
+  "fetchedAt": "2026-12-28T11:42:37+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -69,7 +69,7 @@
       "site": "https://www.datacenterdynamics.com/",
       "kind": "news",
       "ok": true,
-      "count": 5
+      "count": 7
     },
     {
       "name": "MINING.COM",
@@ -150,6 +150,321 @@
     }
   ],
   "items": [
+    {
+      "title": "12 reasons to be optimistic about global health in 2026",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "date": "2026-12-28T12:00:00+00:00",
+      "author": "",
+      "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+      "date": "2026-12-28T11:40:31+00:00",
+      "author": "",
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar curtailment in Spain jumps 130% as grid congestion shifts south",
+      "url": "https://www.pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south/",
+      "date": "2026-12-28T11:15:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Solar curtailment due to technical grid constraints reached 3.47 TWh in Spain from January to August 2026, up 130% year over year, with Badajoz remaining the main constraint hotspot and Seville emerging as the second-largest.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "5 Key Stats on Conflict in 2026",
+      "url": "https://foreignpolicy.com/2026/12/28/stats-war-conflict-myanmar-genocide-drones-weapons-spending-iran-missiles-hunger/",
+      "date": "2026-12-28T11:00:58+00:00",
+      "author": "Alexandra Sharp",
+      "summary": "Battle lines blurred, arms sales boomed, and civilians paid the price.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How the Russia-Ukraine War Has Shifted",
+      "url": "https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/",
+      "date": "2026-12-28T11:00:36+00:00",
+      "author": "Stefan Theil",
+      "summary": "From missile strikes to an escalating hybrid war, these were the year’s key developments.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Politics, prayers and pin-ups: a celebration of Nigeria’s vibrant truck art",
+      "url": "https://www.theguardian.com/global-development/2026/dec/28/vehicle-art-nigeria-streets-commuters-canvas-decoration-trucks-buses-tricycles-nigerian-life",
+      "date": "2026-12-28T10:00:17+00:00",
+      "author": "Fortune Akande",
+      "summary": "Commuter’s Canvas is a social media project documenting the decoration of lorries, buses and tricycles that has mirrored life in Nigeria through generations When Ifeoluwa Adegbie started collecting photos of painted trucks on Nigerian…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "What happens when agrivoltaics doesn’t work as planned?",
+      "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned/",
+      "date": "2026-12-28T10:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations. The project…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
+      "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities/",
+      "date": "2026-12-28T09:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "A Truth Commission for Trump’s Foreign Policy",
+      "url": "https://www.foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy",
+      "date": "2026-12-28T09:00:00+00:00",
+      "author": "Elena Crespo, Oona A. Hathaway, Ananya Agustin Malhotra",
+      "summary": "What America can learn from transitional justice efforts elsewhere.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "America’s Untapped Advantage in Africa",
+      "url": "https://www.foreignaffairs.com/china/americas-untapped-advantage-africa",
+      "date": "2026-12-28T09:00:00+00:00",
+      "author": "Landry Signé",
+      "summary": "How Washington Can Challenge China’s Mineral Dominance",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Why less Christmas snow doesn’t always mean morelight for solar panels",
+      "url": "https://www.pv-magazine.com/2026/12/28/why-less-christmas-snow-doesnt-always-mean-morelight-for-solar-panels/",
+      "date": "2026-12-28T08:53:39+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that Christmas snow cover is declining unevenly across the Northern Hemisphere, with notable reductions in parts of the US, Europe and Asia. For solar operators…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "South Korea deploys 11 MW of solar along highways",
+      "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways/",
+      "date": "2026-12-28T08:35:57+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+      "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+      "date": "2026-12-28T08:30:11+00:00",
+      "author": "Jeremy W. Cannon",
+      "summary": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine. Old-school military tactics have merged with drones and AI to increase battlefield lethality, while attacks…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "In 2026, Americans soured on data centers and their energy demands",
+      "url": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
+      "date": "2026-12-28T08:30:00+00:00",
+      "author": "Ysabelle Kempe",
+      "summary": "If 2026 was a popularity contest, data centers lost. Badly. That growing public backlash promises to influence the scale of the AI buildout — and where it gets its energy from. It’s not that data centers were well-liked to begin with . I…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Balcony solar took off in the US in 2026. What’s in store for 2027?",
+      "url": "https://www.canarymedia.com/articles/balcony-solar/balcony-plug-in-solar-panels-us-states",
+      "date": "2026-12-28T08:30:00+00:00",
+      "author": "Alison F. Takemura",
+      "summary": "2026 was a banner year for balcony solar in America. The small, portable tech is well established in Germany , but at the beginning of 2026, just one U.S. state had legalized it: the Republican stronghold of Utah. Throughout the year, more…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+      "date": "2026-12-28T08:01:07+00:00",
+      "author": "",
+      "summary": "Yet to be deployed in live grid operations",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Stacking incentives could cut industrial flywheel payback to three years",
+      "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years/",
+      "date": "2026-12-28T08:00:00+00:00",
+      "author": "Lior Kahana",
+      "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
+      "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2/",
+      "date": "2026-12-28T07:24:48+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
+      "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage/",
+      "date": "2026-12-28T07:19:55+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Inter-American Development Bank funds Honduras solar-storage program",
+      "url": "https://www.pv-magazine.com/2026/12/28/inter-american-development-bank-funds-honduras-solar-storage-program/",
+      "date": "2026-12-28T07:15:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved access for about 8,700…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "India awards 1.2 GW of assured peak renewable power at $0.07/kWh",
+      "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/",
+      "date": "2026-12-28T07:09:25+00:00",
+      "author": "Uma Gupta",
+      "summary": "The Solar Energy Corp. of India (SECI) has awarded 1.2 GW of assured peak renewable power backed by four hours of energy storage at tariffs starting from $0.07/kWh. Seven developers secured capacity under the tender, with tariffs slightly…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "policy",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "‘I miss my family’: after fleeing persecution in China, Uyghur Muslims see little hope of a return home",
+      "url": "https://www.theguardian.com/global-development/2026/dec/28/i-miss-my-family-after-fleeing-persecution-in-china-uyghur-muslims-see-little-hope-of-a-return-home",
+      "date": "2026-12-28T05:00:10+00:00",
+      "author": "Words by Léa Polverini, photography by Robin Tutenges",
+      "summary": "Beijing is spying on the ethnic minority seeking refuge in Kyrgyzstan and Kazakhstan as they nullify discussion about prison camps Kyrgyzstan, in central Asia, has long served as a place of asylum for Uyghurs who flee neighbouring China…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
     {
       "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
       "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
@@ -449,18 +764,6 @@
       "tags": []
     },
     {
-      "title": "Agrivoltaic system increases grape production at Spanish vineyard",
-      "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
-      "date": "2026-12-25T08:30:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "general",
-      "topics": [],
-      "tags": []
-    },
-    {
       "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
       "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
       "date": "2026-12-24T16:02:09+00:00",
@@ -527,20 +830,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Why hail risk matters for solar projects worldwide",
-      "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide/",
-      "date": "2026-12-24T14:09:41+00:00",
-      "author": "Brian Publicover",
-      "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -756,55 +1045,12 @@
       "tags": []
     },
     {
-      "title": "Avalon revives 130 MW green hydrogen project in Spain",
-      "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
-      "date": "2026-12-24T10:30:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS).",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Swatten unveils 120 kWh C&I battery storage system",
-      "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system/",
-      "date": "2026-12-24T09:30:00+00:00",
-      "author": "Lior Kahana",
-      "summary": "Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage"
-      ],
-      "tags": []
-    },
-    {
       "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
       "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
       "date": "2026-12-24T09:00:45+00:00",
       "author": "Benjamin Jensen",
       "summary": "As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack…",
       "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Russia’s Endless Conflict With the West",
-      "url": "https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west",
-      "date": "2026-12-24T09:00:00+00:00",
-      "author": "Tatiana Stanovaya",
-      "summary": "Confrontation will outlast Putin and the war in Ukraine.",
-      "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -827,16 +1073,16 @@
       "tags": []
     },
     {
-      "title": "‘We came up with the recipe for the perfect solar panel in Ireland’",
-      "url": "https://www.pv-magazine.com/2026/12/24/we-came-up-with-the-recipe-for-the-perfect-solar-panel-in-ireland/",
-      "date": "2026-12-24T08:34:14+00:00",
-      "author": "Blathnaid O'Dea",
-      "summary": "Irish solar installer Activ8 Solar Energies has developed its own bifacial n-type TOPCon solar panel series, with power outputs of 450 W to 470 W and efficiencies of up to 23.5%. The company has secured production slots in China for the…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
+      "title": "Russia’s Endless Conflict With the West",
+      "url": "https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west",
+      "date": "2026-12-24T09:00:00+00:00",
+      "author": "Tatiana Stanovaya",
+      "summary": "Confrontation will outlast Putin and the war in Ukraine.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
       "topics": [
-        "renewables"
+        "geopolitics"
       ],
       "tags": []
     },
@@ -855,20 +1101,6 @@
       "tags": []
     },
     {
-      "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
-      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
-      "date": "2026-12-24T08:30:00+00:00",
-      "author": "Matthew Lynas",
-      "summary": "Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "Canary Media’s most-read stories of 2026",
       "url": "https://www.canarymedia.com/articles/most-read-stories-2026",
       "date": "2026-12-24T08:30:00+00:00",
@@ -879,67 +1111,6 @@
       "category": "renewables",
       "topics": [
         "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
-      "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
-      "date": "2026-12-24T08:28:53+00:00",
-      "author": "Lior Kahana",
-      "summary": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "renewables",
-        "minerals"
-      ],
-      "tags": []
-    },
-    {
-      "title": "China retrofits coal plant with 480 MWh of molten salt storage",
-      "url": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage/",
-      "date": "2026-12-24T08:25:23+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "fossil",
-      "topics": [
-        "fossil"
-      ],
-      "tags": []
-    },
-    {
-      "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
-      "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
-      "date": "2026-12-24T08:19:12+00:00",
-      "author": "Ryan Kennedy",
-      "summary": "SunWize Power & Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business. The company plans to start a 2…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage",
-        "policy"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Livguard launches all-in-one wall-mounted energy storage system for homes",
-      "url": "https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery/",
-      "date": "2026-12-24T08:16:34+00:00",
-      "author": "Uma Gupta",
-      "summary": "Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "minerals"
       ],
       "tags": []
     },
@@ -1106,34 +1277,6 @@
       "author": "Jeanne Sulzer and Clémence Witt",
       "summary": "Earlier this month, Lebanon handed former Syrian official Bassam al-Hassan over to France, where he faces charges.",
       "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Is the Juice Worth the Squeeze With Export Controls?",
-      "url": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/",
-      "date": "2026-12-23T22:04:14+00:00",
-      "author": "Kyle Chan",
-      "summary": "More aggressive measures on chips risk retaliation from Beijing and alienation from allies.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Africa’s Tumultuous Year",
-      "url": "https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/",
-      "date": "2026-12-23T21:23:02+00:00",
-      "author": "Nosmot Gbadamosi",
-      "summary": "Five top stories that shaped the region in 2026.",
-      "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -1625,20 +1768,6 @@
       "tags": [
         "Latin America"
       ]
-    },
-    {
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-      "date": "2026-12-23T12:00:00+00:00",
-      "author": "",
-      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
     },
     {
       "title": "Latin American mining faces an execution test in 2027",
@@ -2533,20 +2662,6 @@
       "tags": []
     },
     {
-      "title": "Where does balcony solar stand in your state?",
-      "url": "https://www.canarymedia.com/articles/solar/states-passing-balcony-solar-laws",
-      "date": "2026-12-21T08:00:00+00:00",
-      "author": "Sarah Shemkus",
-      "summary": "This article was originally published on April 6, 2026, and last updated on Dec. 21, 2026. Balcony solar is one of the hottest ideas in renewable energy right now. Boosters say the systems — DIY kits that can be plugged right into a…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
       "url": "https://www.theguardian.com/global-development/2026/dec/19/crisis-humanitarian-gender-violence-services-cuts-unfpa-girls-women",
       "date": "2026-12-19T13:00:38+00:00",
@@ -2585,35 +2700,6 @@
         "policy",
         "datacenters",
         "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "2026 Closes with Summits, Ceasefires, and Risks",
-      "url": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
-      "date": "2026-12-18T20:15:51+00:00",
-      "author": "WOTR Staff",
-      "summary": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
-      "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
-      "date": "2026-12-18T17:00:00+00:00",
-      "author": "Kari Lydersen",
-      "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to President Donald Trump's desk also includes an important…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "policy"
       ],
       "tags": []
     },
@@ -2699,20 +2785,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-      "date": "2026-12-18T09:00:02+00:00",
-      "author": "Kaamil Ahmed",
-      "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
       ],
       "tags": []
     },
@@ -2823,20 +2895,6 @@
       "tags": []
     },
     {
-      "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
-      "date": "2026-12-17T12:00:38+00:00",
-      "author": "Luba Kassova",
-      "summary": "My analysis of the president’s words reveals a shocking picture of racist sexism that has set back women’s public standing President Trump loves geniuses. In recent weeks, as the Nvidia scandal exploded, Trump protectively hailed its CEO…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "Cronyism and co-option: The challenges facing Nigeria’s lithium mining industry",
       "url": "https://www.thenewhumanitarian.org/news-feature/2026/12/17/cronyism-co-option-challenge-nigeria-lithium-mining-industry",
       "date": "2026-12-17T11:18:25+00:00",
@@ -2847,20 +2905,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "An Even Bigger War in the Horn of Africa",
-      "url": "https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa",
-      "date": "2026-12-17T09:00:01+00:00",
-      "author": "Mulugeta Gebrehiwot Berhe, Alex de Waal",
-      "summary": "The conflicts in Sudan and Ethiopia are merging.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -2899,20 +2943,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Only AI Can Govern AI",
-      "url": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
-      "date": "2026-12-16T09:00:00+00:00",
-      "author": "Craig Mundie, Andrew Burt",
-      "summary": "Why existing tech regulations fall short.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
