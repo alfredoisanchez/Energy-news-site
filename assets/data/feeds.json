@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T23:15:34+00:00",
+  "fetchedAt": "2026-12-28T02:53:05+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -163,6 +163,22 @@
         "datacenters"
       ],
       "tags": []
+    },
+    {
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "date": "2026-12-27T12:00:00+00:00",
+      "author": "",
+      "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": [
+        "Latin America"
+      ]
     },
     {
       "title": "Escalating violence forces thousands to flee in Sudan",
@@ -1616,20 +1632,6 @@
       "date": "2026-12-23T12:00:00+00:00",
       "author": "",
       "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-      "date": "2026-12-23T12:00:00+00:00",
-      "author": "",
-      "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
