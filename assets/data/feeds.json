@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T04:57:26+00:00",
+  "fetchedAt": "2026-12-29T13:37:45+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -145,12 +145,408 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": false,
-      "count": 12,
-      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
+      "ok": true,
+      "count": 12
     }
   ],
   "items": [
+    {
+      "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
+      "url": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+      "date": "2026-12-29T13:00:52+00:00",
+      "author": "Kaamil Ahmed",
+      "summary": "Working on the successful genocide case against Myanmar renewed the lawyer’s belief in the power of international law. Now, he says, calls to protect the environment can no longer be ignored It was a simple “thank you” sign held up by a…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Read From This Year’s Buzziest Books",
+      "url": "https://foreignpolicy.com/2026/12/29/international-books-2026-top-excerpts/",
+      "date": "2026-12-29T13:00:06+00:00",
+      "author": "Chloe Hadavas",
+      "summary": "Our favorite excerpts of 2026.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Hitachi, Kyoto University build AI platform for lead-free perovskites",
+      "url": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
+      "date": "2026-12-29T13:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Hitachi and Kyoto University are developing an AI platform to bring lead-free perovskite solar cells and solar hydrogen photocatalysts from lab to factory more quickly.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Our top five stories of 2026",
+      "url": "https://www.latitudemedia.com/news/our-top-five-stories-of-2026/",
+      "date": "2026-12-29T13:00:00+00:00",
+      "author": "Latitude Media",
+      "summary": "From the blue wave to local data center pushback: the storylines that defined a year of even higher energy demand.",
+      "source": "Latitude Media",
+      "kind": "analysis",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Mexico Alone",
+      "url": "https://www.foreignaffairs.com/mexico/mexico-alone",
+      "date": "2026-12-29T12:15:00+00:00",
+      "author": "Shannon K. O’Neil",
+      "summary": "Sheinbaum’s foreign policy is holding the country back.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "The Year That AI Warped the Global Order",
+      "url": "https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/",
+      "date": "2026-12-29T12:00:20+00:00",
+      "author": "Amelia Lester",
+      "summary": "How the technology is affecting countries beyond the United States and China.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
+      "url": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile/",
+      "date": "2026-12-29T12:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "date": "2026-12-29T12:00:00+00:00",
+      "author": "",
+      "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
+      "url": "https://www.pv-magazine.com/2026/12/29/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes/",
+      "date": "2026-12-29T11:01:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How the Iran War Upended the World",
+      "url": "https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/",
+      "date": "2026-12-29T11:00:33+00:00",
+      "author": "Cameron Abadi",
+      "summary": "Geopolitics looks very different today than it did at the start of 2026.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "German researchers propose new designs for more sustainable, repairable solar modules",
+      "url": "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules/",
+      "date": "2026-12-29T10:15:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulation materials and junction boxes designed to allow component replacement. The…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
+      "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+      "date": "2026-12-29T10:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Irrigation pumps soak up surplus PV and cut curtailment by 90%",
+      "url": "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
+      "date": "2026-12-29T09:30:00+00:00",
+      "author": "Lior Kahana",
+      "summary": "Scientists developed a demand-side management strategy that redirects surplus PV electricity to irrigation pumps. Their simulations showed that a 100 kW agrivoltaic system could operate at full capacity during peak generation while…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Most Read Cogs of War Articles of 2026",
+      "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
+      "date": "2026-12-29T09:00:28+00:00",
+      "author": "Cogs of War Staff",
+      "summary": "2026 was billed as a proving-ground year for the defense tech industry. It was certainly a year in which underinvestment in emerging technologies and the industrial base became apparent.There were major milestones: The department finally…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
+      "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings/",
+      "date": "2026-12-29T08:45:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Flat Glass plans solar glass factory in Oman",
+      "url": "https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman/",
+      "date": "2026-12-29T08:39:40+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Chinese solar glass manufacturer Flat Glass has announced plans to build a solar glass manufacturing facility in Oman’s Duqm Special Economic Zone. The company expects construction to take approximately 24 months.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "You can’t blockade the sun",
+      "url": "https://www.canarymedia.com/articles/clean-energy/iran-war-energy-transition-solar-oil-electric-vehicles",
+      "date": "2026-12-29T08:30:00+00:00",
+      "author": "Dan McCarthy",
+      "summary": "2026 may go down as the year the world got serious about ditching fossil fuels. Not because an unprecedented El Niño is making the threat of climate change impossible to ignore. Not because the leaders at the latest COP meeting agreed to…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "fossil",
+      "topics": [
+        "fossil"
+      ],
+      "tags": []
+    },
+    {
+      "title": "10 stories Canary Media kicked ass on this year",
+      "url": "https://www.canarymedia.com/articles/clean-energy/top-10-best-stories-2026",
+      "date": "2026-12-29T08:30:00+00:00",
+      "author": "Kathryn Krawczyk",
+      "summary": "Each year, Canary Media publishes hundreds of free, never-paywalled articles on the energy transition. Though we are proud of each and every one, there are a handful we’re especially fond of. These are the pieces we invested lots of time…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
+      "title": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
+      "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/",
+      "date": "2026-12-29T08:29:35+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How plug-in solar captured the American imagination in 2026",
+      "url": "https://www.pv-magazine.com/2026/12/29/how-plug-in-solar-captured-the-american-imagination-in-2026/",
+      "date": "2026-12-29T08:20:39+00:00",
+      "author": "Ben Zientara",
+      "summary": "2026 was the year plug-in solar went mainstream in the U.S., with bills to enable the use of plug-in solar devices introduced by lawmakers in 36 states and the U.S. House of Representatives. Ten states have now enacted plug-in solar rules…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Afghan Women’s Rights Traded for Deportations",
+      "url": "https://www.ipsnews.net/2026/12/afghan-womens-rights-traded-for-deportations/",
+      "date": "2026-12-29T08:11:57+00:00",
+      "author": "Ines M Pousadela",
+      "summary": "On 24 November, France’s foreign minister condemned the Taliban’s treatment of women as gender apartheid and promised to support making it a crime under international law. But he also defended his government’s contacts with the Taliban…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "date": "2026-12-29T08:01:00+00:00",
+      "author": "",
+      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "How Japan Could Help Solve the Hong Kong Studies Predicament",
+      "url": "https://thediplomat.com/2026/12/how-japan-could-help-solve-the-hong-kong-studies-predicament/",
+      "date": "2026-12-29T06:26:00+00:00",
+      "author": "KURATA Toru",
+      "summary": "The National Security Law has made much research impossible in Hong Kong. Japan could help.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Parsing China’s Protocol",
+      "url": "https://thediplomat.com/2026/12/parsing-chinas-protocol/",
+      "date": "2026-12-29T06:18:00+00:00",
+      "author": "KAWASHIMA Shin",
+      "summary": "The principles of left and right differ at home and abroad.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "‘Shut in that dark room, I lost track of time’: the women abducted and raped in revenge against Assad’s regime",
+      "url": "https://www.theguardian.com/global-development/2026/dec/29/women-kidnapped-raped-syria-alawite-minority-assad-regime",
+      "date": "2026-12-29T05:00:40+00:00",
+      "author": "Words by Luca Steinmann, photographs by Alessandro Cimma in Latakia",
+      "summary": "A Guardian investigation reveals systematic reprisals, sexual violence and efforts to convert women from the Alawite minority since the overthrow of the Syrian president in 2024 Sitting in a hidden location, Rana* has an inscrutable…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults",
+      "url": "https://thediplomat.com/2026/12/vietnam-reaffirms-support-for-cuba-condemns-us-air-assaults/",
+      "date": "2026-12-29T04:37:00+00:00",
+      "author": "Sebastian Strangio",
+      "summary": "Several other Southeast Asian governments also condemned the attack, demanding a full respect for sovereignty and a return to peaceful dialogue.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Potential and Shortfalls of Myanmar’s Revolutionary Steering Council",
+      "url": "https://thediplomat.com/2026/12/the-potential-and-shortfalls-of-myanmars-revolutionary-steering-council/",
+      "date": "2026-12-29T00:50:00+00:00",
+      "author": "Dominic Oo",
+      "summary": "The new institution has been hailed as the resistance’s long-awaited answer to fragmentation, but its concrete achievements remain less clear.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Current Malaysian Government to Remain in Place After Monarch’s Intervention",
+      "url": "https://thediplomat.com/2026/12/current-malaysian-government-to-remain-in-place-after-monarchs-intervention/",
+      "date": "2026-12-29T00:12:00+00:00",
+      "author": "Sebastian Strangio",
+      "summary": "King Sultan Ibrahim has succeeded in stabilizing the political situation, but talk of a snap general election is likely to intensify.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
     {
       "title": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
       "url": "https://www.mining.com/copper-price-most-popular-stories-2026/",
@@ -216,6 +612,20 @@
       "author": "Jason Marczak",
       "summary": "The ultimate measure of success should be whether US policy improves the lives of the Cuban people and advances their ability to freely determine their own future.",
       "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Vietnam: 40 Years of Doi Moi",
+      "url": "https://thediplomat.com/2026/12/vietnam-40-years-of-doi-moi/",
+      "date": "2026-12-28T18:40:00+00:00",
+      "author": "Christelle Nguyen",
+      "summary": "The overhyped success of Đổi Mới was merely a matter of giving people back the economic success they had before, under the Communist Party's management.",
+      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -403,68 +813,11 @@
       "tags": []
     },
     {
-      "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
-      "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242/",
-      "date": "2026-12-28T14:00:00+00:00",
-      "author": "Lior Kahana",
-      "summary": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "ev"
-      ],
-      "tags": []
-    },
-    {
       "title": "Kim Says North Korea Has Strengthened Its Nuclear Posture",
       "url": "https://thediplomat.com/2026/12/kim-says-north-korea-has-strengthened-its-nuclear-posture/",
       "date": "2026-12-28T14:00:00+00:00",
       "author": "Mitch Shin",
       "summary": "Closing a four-day party meeting, the North Korean leader also said new military units are ready to counter the latest threats.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Onward to 2027: What’s Next in Asia Geopolitics",
-      "url": "https://thediplomat.com/2026/12/onward-to-2027-whats-next-in-asia-geopolitics/",
-      "date": "2026-12-28T13:35:00+00:00",
-      "author": "Ankit Panda and Catherine Putz",
-      "summary": "As we embark on a new year, what’s in the cards for Asia?",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways of Warfare’",
-      "url": "https://thediplomat.com/2026/12/japans-record-fy2027-defense-budget-prioritizes-new-ways-of-warfare/",
-      "date": "2026-12-28T13:34:00+00:00",
-      "author": "Takahashi Kosuke",
-      "summary": "Tokyo’s proposed 48.2 percent increase in defense spending puts four \"key capabilities\" and four \"key foundations\" at the center of a five-year military buildup.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Philippines Reiterates Its Sabah Claim",
-      "url": "https://thediplomat.com/2026/12/philippines-reiterates-its-sabah-claim/",
-      "date": "2026-12-28T13:01:00+00:00",
-      "author": "Mong Palatino",
-      "summary": "The Philippine government has reiterated its claim over some parts of Sabah, which prompted a rebuff from Malaysian authorities.",
       "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics",
@@ -484,20 +837,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES project in China",
-      "url": "https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china/",
-      "date": "2026-12-28T13:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage"
       ],
       "tags": []
     },
@@ -529,20 +868,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "US developer completes 1.3 GW Mammoth Solar complex",
-      "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex/",
-      "date": "2026-12-28T12:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -631,20 +956,6 @@
       "tags": []
     },
     {
-      "title": "Solar curtailment in Spain jumps 130% as grid congestion shifts south",
-      "url": "https://www.pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south/",
-      "date": "2026-12-28T11:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Solar curtailment due to technical grid constraints reached 3.47 TWh in Spain from January to August 2026, up 130% year over year, with Badajoz remaining the main constraint hotspot and Seville emerging as the second-largest.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "5 Key Stats on Conflict in 2026",
       "url": "https://foreignpolicy.com/2026/12/28/stats-war-conflict-myanmar-genocide-drones-weapons-spending-iran-missiles-hunger/",
       "date": "2026-12-28T11:00:58+00:00",
@@ -687,34 +998,6 @@
       "tags": []
     },
     {
-      "title": "What happens when agrivoltaics doesn’t work as planned?",
-      "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned/",
-      "date": "2026-12-28T10:00:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations. The project…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
-      "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities/",
-      "date": "2026-12-28T09:00:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "America’s Untapped Advantage in Africa",
       "url": "https://www.foreignaffairs.com/china/americas-untapped-advantage-africa",
       "date": "2026-12-28T09:00:00+00:00",
@@ -739,34 +1022,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Why less Christmas snow doesn’t always mean morelight for solar panels",
-      "url": "https://www.pv-magazine.com/2026/12/28/why-less-christmas-snow-doesnt-always-mean-morelight-for-solar-panels/",
-      "date": "2026-12-28T08:53:39+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that Christmas snow cover is declining unevenly across the Northern Hemisphere, with notable reductions in parts of the US, Europe and Asia. For solar operators…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "South Korea deploys 11 MW of solar along highways",
-      "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways/",
-      "date": "2026-12-28T08:35:57+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -827,63 +1082,6 @@
       "tags": []
     },
     {
-      "title": "Stacking incentives could cut industrial flywheel payback to three years",
-      "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years/",
-      "date": "2026-12-28T08:00:00+00:00",
-      "author": "Lior Kahana",
-      "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage"
-      ],
-      "tags": []
-    },
-    {
-      "title": "How the BJP Government Rode on the Women’s Reservation Issue to Enact a Controversial Delimitation Law",
-      "url": "https://thediplomat.com/2026/12/how-the-bjp-government-rode-on-the-womens-reservation-issue-to-enact-a-controversial-delimitation-law/",
-      "date": "2026-12-28T07:39:00+00:00",
-      "author": "Kavita Chowdhury",
-      "summary": "Women’s rights activists are demanding the de-linking of the reservation of seats in parliament for women from the long-drawn exercise of redrawing electoral boundaries.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Ousted Prime Minister Sheikh Hasina Turns Back at Border, Says Bangladesh Denied Her Entry",
-      "url": "https://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry/",
-      "date": "2026-12-28T07:33:00+00:00",
-      "author": "Saqlain Rizve",
-      "summary": "Bangladeshi officials claim that Hasina did not even attempt to enter the Bangladeshi immigration area. She has said that she would try again next month to return home.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
-      "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2/",
-      "date": "2026-12-28T07:24:48+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage"
-      ],
-      "tags": []
-    },
-    {
       "title": "‘I miss my family’: after fleeing persecution in China, Uyghur Muslims see little hope of a return home",
       "url": "https://www.theguardian.com/global-development/2026/dec/28/i-miss-my-family-after-fleeing-persecution-in-china-uyghur-muslims-see-little-hope-of-a-return-home",
       "date": "2026-12-28T05:00:10+00:00",
@@ -908,20 +1106,6 @@
       "category": "datacenters",
       "topics": [
         "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Bangladesh Wanted Hasina Back. Why Is It Now Resisting Her Return?",
-      "url": "https://thediplomat.com/2026/12/bangladesh-wanted-hasina-back-why-is-it-now-resisting-her-return/",
-      "date": "2026-12-27T15:26:00+00:00",
-      "author": "Siam Sarower Jamil",
-      "summary": "Hasina says she will return home on December 28. A heavy deployment of Bangladeshi security forces awaits her on the Bangladesh side of the border.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1070,20 +1254,6 @@
       "tags": []
     },
     {
-      "title": "The Political Aftermath of This Year’s Energy Shock",
-      "url": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
-      "date": "2026-12-25T12:00:04+00:00",
-      "author": "Amelia Lester",
-      "summary": "There is no going back to the way things were before the U.S.-Israeli war on Iran.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Christmas in Gaza: Wishes of peace and justice for all",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
       "date": "2026-12-25T12:00:00+00:00",
@@ -1108,34 +1278,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "How Countries Navigated Washington’s Absence in 2026",
-      "url": "https://foreignpolicy.com/2026/12/25/us-absence-global-order-middle-powers-trump/",
-      "date": "2026-12-25T11:00:20+00:00",
-      "author": "Nick Danforth",
-      "summary": "Middle powers banded together—but they have also unintentionally driven disorder.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "What Has Trump’s Trade War Ever Done For Us?",
-      "url": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
-      "date": "2026-12-25T11:00:04+00:00",
-      "author": "Keith Johnson",
-      "summary": "Two years of ever-expanding tariffs haven't achieved the administration's goals.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1293,20 +1435,6 @@
       "category": "minerals",
       "topics": [
         "minerals"
-      ],
-      "tags": []
-    },
-    {
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "date": "2026-12-24T12:00:00+00:00",
-      "author": "",
-      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
       ],
       "tags": []
     },
@@ -1834,20 +1962,6 @@
       "category": "minerals",
       "topics": [
         "minerals"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
-      "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
-      "date": "2026-12-23T12:14:55+00:00",
-      "author": "",
-      "summary": "Unveils new strategy to meet surging demand",
-      "source": "Data Center Dynamics",
-      "kind": "news",
-      "category": "datacenters",
-      "topics": [
-        "datacenters"
       ],
       "tags": []
     },
@@ -2385,20 +2499,6 @@
       "tags": []
     },
     {
-      "title": "Middle Class under Siege",
-      "url": "https://www.ipsnews.net/2026/12/middle-class-under-siege/",
-      "date": "2026-12-22T07:04:14+00:00",
-      "author": "Jomo Kwame Sundaram",
-      "summary": "Socio-political stability in the 20th century was long attributed to postwar middle-class growth. More recently, the spread of ethno-populism in the West is also blamed on economic liberalisation and middle-class decline. Who is middle…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "Trump DOE reinstates $189M award for clean cement startup",
       "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
       "date": "2026-12-21T23:00:00+00:00",
@@ -2643,63 +2743,6 @@
       "tags": []
     },
     {
-      "title": "An Assessment of the U.S. Army’s New Warfighting Blueprint",
-      "url": "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/",
-      "date": "2026-12-21T08:30:36+00:00",
-      "author": "Gian Gentile",
-      "summary": "When I was a boot second lieutenant in a U.S. Army tank battalion in Germany in 1987, I remember reading the Army’s warfighting manual, FM 100-5, Operations, which came to be known as AirLand Battle. Almost 40 years later, I still recall…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "It’s hard to decarbonize factories. These states have blueprints.",
-      "url": "https://www.canarymedia.com/articles/clean-energy-manufacturing/decarbonize-factories-states-blueprints",
-      "date": "2026-12-21T08:30:00+00:00",
-      "author": "Maria Gallucci",
-      "summary": "The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead anyway. About a quarter of the nation’s…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "datacenters",
-      "topics": [
-        "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Could Virginia make data centers pay for their carbon pollution?",
-      "url": "https://www.canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
-      "date": "2026-12-21T08:30:00+00:00",
-      "author": "Charles Paullin",
-      "summary": "Virginia is considering requiring data centers to pay for the carbon emitted by their diesel backup generators and on-site gas and fuel-cell units — a novel approach not yet adopted anywhere in the U.S. The idea is for the payments to be…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "datacenters",
-      "topics": [
-        "datacenters",
-        "fossil"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
-      "url": "https://www.theguardian.com/global-development/2026/dec/19/crisis-humanitarian-gender-violence-services-cuts-unfpa-girls-women",
-      "date": "2026-12-19T13:00:38+00:00",
-      "author": "Ashley Judd",
-      "summary": "The actor Ashley Judd has spent a decade as an ambassador with the UNFPA, and has seen the devastating effect of cuts to gender-based violence services in crisis zones War, displacement and natural disasters do not create misogyny. They…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
       "title": "🌎 Rage against the machines? The Bay Area robot road tour",
       "url": "https://www.ctvc.co/rage-against-the-machines-the-bay-area-robot-road-tour/",
       "date": "2026-12-18T21:55:00+00:00",
@@ -2783,42 +2826,12 @@
       "tags": []
     },
     {
-      "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
-      "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
-      "date": "2026-12-18T11:00:08+00:00",
-      "author": "",
-      "summary": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them Words and photographs by Ana María Arevalo Gosen At six in the morning, well before any child…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "A Conversation With Kalshi Cofounder and CEO Tarek Mansour",
       "url": "https://cfrontherecord.podbean.com/e/a-conversation-with-kalshi-cofounder-and-ceo-tarek-mansour/",
       "date": "2026-12-18T10:00:00+00:00",
       "author": "",
       "summary": "Title: A Conversation With Kalshi Cofounder and CEO Tarek Mansour In this episode, Kalshi cofounder and CEO Tarek Mansour discusses the rise of prediction markets, their promise as hedging and forecasting tools, and the evolving regulatory…",
       "source": "Council on Foreign Relations",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
-      "date": "2026-12-18T09:00:00+00:00",
-      "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
-      "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -2876,18 +2889,6 @@
       "topics": [
         "storage"
       ],
-      "tags": []
-    },
-    {
-      "title": "2027 trends to watch, with Jesse Jenkins",
-      "url": "https://www.latitudemedia.com/news/catalyst-2027-trends-to-watch-with-jesse-jenkins/",
-      "date": "2026-12-17T14:19:19+00:00",
-      "author": "Shayle Kann",
-      "summary": "The Princeton professor and Firma co-founder delves into his outlook for next year.",
-      "source": "Latitude Media",
-      "kind": "analysis",
-      "category": "general",
-      "topics": [],
       "tags": []
     },
     {
