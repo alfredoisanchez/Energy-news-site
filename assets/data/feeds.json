@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T22:59:13+00:00",
+  "fetchedAt": "2026-12-29T04:40:15+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -271,6 +271,20 @@
       "author": "Jennifer Kavanagh",
       "summary": "The president is looking to reprise a model of U.S. influence that has already failed on the island.",
       "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Year That Was: Assessing India’s ‘Neighborhood First’ Diplomacy in 2026",
+      "url": "https://thediplomat.com/2026/12/the-year-that-was-assessing-indias-neighborhood-first-diplomacy-in-2026/",
+      "date": "2026-12-28T15:46:00+00:00",
+      "author": "Rushali Saha",
+      "summary": "Relations with Pakistan and Bangladesh remained fraught with tension. However, ties with Sri Lanka and Nepal improved.",
+      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -993,20 +1007,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
-      "url": "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/",
-      "date": "2026-12-26T01:11:00+00:00",
-      "author": "Oliver Royal",
-      "summary": "Thailand’s brief 2025 war and continued occupation of Cambodian border scam compounds have failed to curtail cyberscams as the industry adapts.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -2812,11 +2812,11 @@
       "tags": []
     },
     {
-      "title": "The Case for Technocommunitarianism",
-      "url": "https://www.foreignaffairs.com/case-technocommunitarianism",
+      "title": "為科技社群主義一辯",
+      "url": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
       "date": "2026-12-18T09:00:00+00:00",
       "author": "Patrick Deneen, Audrey Tang, E. Glen Weyl",
-      "summary": "How AI can rebuild community and reimagine politics.",
+      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
