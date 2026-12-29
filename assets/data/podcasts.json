@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:58:20+00:00",
+  "updatedAt": "2026-12-29T21:15:55+00:00",
   "shows": [
     {
       "spotifyId": "0GT5BuD33AiPnqOzQE7YAE",
@@ -156,15 +156,30 @@
       "description": "Interviews with leaders across government, business and research on energy policy and global energy markets.",
       "feed": "https://columbiaenergyexchange.libsyn.com/rss",
       "latest": {
-        "title": "Nearly a Year After Maduro, Gustavo Baquero on Investing in Venezuelan Energy",
-        "date": "2026-12-22",
-        "minutes": 59,
-        "url": "https://columbiaenergyexchange.libsyn.com/nearly-a-year-after-maduro-gustavo-baquero-on-investing-in-venezuelan-energy",
-        "notes": "Nearly a year after US forces captured Nicolás Maduro, Venezuela's interim government wants the world to know it's open for business again. The country has the world's largest oil reserves, and production rose this year. Even so, Venezuela pumps only about a third as much oil as it did in the late 1990s. To bring in more investment, the interim government has rewritten its oil law and signed dozens of contracts with foreign companies. The Trump administration has helped broker deals and overseen oil revenues, giving Washington a direct hand in how Venezuela's oil industry reopens. But opposition leader María Corina Machado says the process has lacked transparency and that some contracts may need to be reviewed. At stake is more than oil. How Venezuela rebuilds its energy sector, and who gets to make those decisions, will help shape its economic recovery and political stability for years to come. So what would it take to attract the investment Venezuela needs to rebuild its oil industry? What has the Trump administration's approach accomplished so far, and what should a future US administration do differently, if anything? And what would an oil recovery mean for Venezuelans and for the rest of the region? Today on the show, Jason Bordoff speaks to Gustavo Baquero, Machado's senior energy advisor, about her plans to reform the country's oil and gas laws and attract foreign investment in the run-up to Venezuela's 2027 elections. They also talk about US involvement in the country's energy sector and why Machado's team wants more transparency on contracts. Prior to joining her team, Gustavo spent more than 25 years at international energy companies, including ExxonMobil, Repsol, BP, and Equinor. Most recently, he was managing director of Harbour Energy Mexico. Credits: Hosted by Jason Bordoff, Bill Loveless, and Daniel Sternoff. Produced by Mary Catherine O'Connor, Dara Diamond, and Kyu Lee. Engineering by Gregory Vilfranc.",
+        "title": "Editor's Pick: Matthew Yglesias on Abundance and the Politics of Energy",
+        "date": "2026-12-29",
+        "minutes": 66,
+        "url": "https://columbiaenergyexchange.libsyn.com/editors-pick-matthew-yglesias-on-abundance-and-the-politics-of-energy",
+        "notes": "The year 2026 has been a truly extraordinary one in energy. The war in Iran triggered the biggest energy supply shock in history. High fuel and electricity costs stoked an affordability crisis that—combined with rising anxiety over data centers and AI—drove US voters to the midterm polls. The resulting sweep by Democrats and shift in congressional power changed the political outlook for the final two years of the Trump administration. And amid all of these shifts, a big win for the abundance movement in the US. A bipartisan group of senators managed to usher in a massive, consequential, and contentious permitting reform from bill to law in 64 days. This year, talk of abundance and affordability, and the often sharply different interpretations of how to attain them, have dominated this podcast. And despite new heat records being set all year, climate and decarbonization have largely fallen out of the national policy conversation. Today on the show, we're revisiting a conversation that Jason Bordoff had back in August with Matthew Yglesias, who argues that energy policy cannot be siloed off as merely a climate issue—contending that clean energy progress is far more politically and economically durable when tied directly to economic growth, industrial capacity, and grid infrastructure rather than consumer sacrifice. Matthew writes the Slow Boring newsletter about US politics and policy. He also co-hosts The Argument, a weekly debate podcast, with Jerusalem Demsas. He is the author of One Billion Americans: The Case for Thinking Bigger and The Rent Is Too Damn High . Credits: Hosted by Jason Bordoff, Bill Loveless, and Daniel Sternoff. Produced by Mary Catherine O'Connor, Dara Diamond, and Kyu Lee. Engineering by Gregory Vilfranc.",
         "image": "https://static.libsyn.com/p/assets/3/d/d/0/3dd0245c6a06d0c0a04421dee9605cbd/Final-Columbia-Energy-Exchange-Cover-Art-01.png"
       },
       "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fd49d0f90b31a78108ce9890f",
       "episodes": [
+        {
+          "title": "Editor's Pick: Matthew Yglesias on Abundance and the Politics of Energy",
+          "date": "2026-12-29",
+          "minutes": 66,
+          "url": "https://columbiaenergyexchange.libsyn.com/editors-pick-matthew-yglesias-on-abundance-and-the-politics-of-energy",
+          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.12.29_RERUN_CEX_Matthew_Yglesias_MIX_-16LKFS.mp3?dest-id=343325",
+          "blurb": "The year 2026 has been a truly extraordinary one in energy. The war in Iran triggered the biggest energy supply shock in history. High fuel and electricity costs stoked an affordability crisis that—combined with rising anxiety over data centers and AI—drove US voters to the…",
+          "category": "markets",
+          "topics": [
+            "markets",
+            "datacenters",
+            "policy"
+          ],
+          "tags": []
+        },
         {
           "title": "Nearly a Year After Maduro, Gustavo Baquero on Investing in Venezuelan Energy",
           "date": "2026-12-22",
@@ -292,21 +307,6 @@
           "topics": [
             "policy",
             "markets"
-          ],
-          "tags": []
-        },
-        {
-          "title": "DOE's Julie Kozeracki on the Federal Role in US Nuclear Financing",
-          "date": "2026-10-20",
-          "minutes": 51,
-          "url": "https://columbiaenergyexchange.libsyn.com/does-julie-kozeracki-on-the-federal-role-in-us-nuclear-financing",
-          "audio": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.10.20_CEX_Julie_Kozeracki_MIX_-16LKFS.mp3?dest-id=343325",
-          "blurb": "The US may finally, after years of trying, be on the cusp of a nuclear renaissance. Commercial nuclear generation began in this country in 1958. Today, the US has 94 operating reactors, supplying roughly a fifth of the nation's electricity. But since 1996 only three new reactors…",
-          "category": "nuclear",
-          "topics": [
-            "nuclear",
-            "policy",
-            "datacenters"
           ],
           "tags": []
         }
@@ -960,7 +960,7 @@
         "notes": "In 2026, energy stopped being a sector story and became central to many of the world’s biggest events: a war with Iran that upended the global oil market; a historic U.S. election that turned on electricity prices and data centers; and an AI buildout that shook up markets, geopolitics, and the utility compact. In this year-end episode, we dive into some of the biggest storylines of 2026, from global energy investments, to the gas bonanza, to the extreme backlash to AI infrastructure. We start with a rundown of the top numbers that defined the year. Then we pick the words of the year, and trends that we would keep or kill. Finally, we’ll end with our most and least confident predictions for 2027. Open Circuit is brought to you by EnergyHub. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com . Open Circuit is brought to you by Giving Green. Giving Green researches the climate nonprofits best positioned for the next big climate win, and sends 100% of every dollar donated to the Giving Green Fund to them. Make your first gift before 2027, and it’s matched up to $500. Go to GivingGreen.earth/Circuit or select Open Circuit at checkout. Open Circuit is brought to you by Everyday Electric. Everyday Electric simplifies savings at home, helping support a more reliable, affordable grid. Operating the country’s largest residential VPP, it coordinates 6+ GW of capacity across connected products. Learn more at everydayelectric.com .",
         "image": "https://megaphone-images.spotifycdn.com/podcasts/7ec68a0c-e24b-11ef-b277-7b3d3c3c73b9/image/796dd136afa5782eae8ad683dd946957.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f82393edffecf4fe4af073720",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f82393edffecf4fe4af073720",
       "episodes": [
         {
           "title": "The wildest year in energy",
@@ -1726,7 +1726,7 @@
         "notes": "For years, both policymakers and analysts have debated what China wants to achieve with its growing power. In a new essay in Foreign Affairs , Kevin Rudd argues that there is a new answer to that question. Xi Jinping’s global ambitions are today becoming both more expansive and more urgent in response to what Xi sees as a unique moment of opportunity since Donald Trump returned to the White House. Rudd brings exceptional credibility to this question. A longtime China hand who served as a diplomat in Beijing, Rudd went on to become Australia’s prime minister and then, until June of this year, its ambassador to Washington. He has been a close observer of China’s rise and the world’s response and has frequently been in the room with Trump, Xi, and other world leaders as they set the terms of competition. The question now, Rudd argues, is whether Beijing can succeed in its aims of “deploying that power in support of a new, more China-centric global order.” You can find sources, transcripts, and more episodes of The Foreign Affairs Interview at https://www.foreignaffairs.com/podcasts/foreign-affairs-interview .",
         "image": "https://pbcdn1.podbean.com/imglogo/image-logo/13951093/FAI_Logo_2023.jpg"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9ed6c133cba9b15fbc0e23ab",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f9ed6c133cba9b15fbc0e23ab",
       "episodes": [
         {
           "title": "The World Xi Wants: A Conversation with Kevin Rudd",
@@ -2320,15 +2320,28 @@
       "description": "The FT's chief foreign affairs commentator talks to the people shaping world politics.",
       "feed": "https://feeds.acast.com/public/shows/7144a390-7a86-440e-9b2e-db712c18368c",
       "latest": {
-        "title": "Is the world heading for a debt crisis?",
-        "date": "2026-12-24",
-        "minutes": 24,
-        "url": "https://shows.acast.com/therachmanreview/episodes/is-the-world-heading-for-a-debt-crisis",
-        "notes": "The US has a debt problem – but it’s not alone. Many of the world’s major economies, including Japan, China and France, are struggling with huge debt piles. How much of a problem is that – and is there any way out of it? Gideon speaks to Ray Dalio, founder of Bridgewater Associates, one of the world’s largest hedge funds, about the different types of debt countries are struggling with, the mechanics of global debt and how geopolitics and bond markets interact. Clip: MSU Further reading: How Countries Go Broke — Ray Dalio on why timing is everything Subscribe to Gideon’s show on Apple , Spotify , Pocket Casts or wherever you listen. Presented by Gideon Rachman. Produced by Mischa Frankl-Duval. The executive producer was Manuela Saragosa. Mix by Breen Turner. Read a transcript of this episode on FT.com Hosted on Acast. See acast.com/privacy for more information.",
+        "title": "Why did the US really attack Cuba?",
+        "date": "2026-12-29",
+        "minutes": 26,
+        "url": "https://shows.acast.com/therachmanreview/episodes/why-did-the-us-really-attack-cuba",
+        "notes": "Following attacks on Venezuela and Iran at the start of this year, Donald Trump said in March that Cuba was next. This week, he made good on his promise. Monday’s precision strike on a naval shipyard in Havana targeted the island nation’s “offensive drone and missile programme”, which President Trump said “could directly threaten the US” – a claim several experts have disputed. Was Trump’s attack on America’s old adversary motivated by self-defence, or a desire for regime change? Was it simply a distraction tactic? Gideon speaks to Jeremy Shapiro, a US expert at the European Council on Foreign Relations, about what motivated the US strike and what might happen next. Clip: BBC Subscribe to Gideon’s show on Apple , Spotify , Pocket Casts or wherever you listen. Further reading: Cuba — and Trump’s craving to appear strong Donald Trump set for showdown with Congress over Cuba strikes Presented by Gideon Rachman. Produced by Mischa Frankl-Duval. The executive producer was Manuela Saragosa. Sound design by Breen Turner. Hosted on Acast. See acast.com/privacy for more information.",
         "image": "https://assets.pippa.io/shows/62874923a6361b2c768dddbf/1763129187815-1d9f2d07-12ed-47ce-9374-06b5266f2113.jpeg"
       },
       "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f783ff1f2abaabf8cd0269708",
       "episodes": [
+        {
+          "title": "Why did the US really attack Cuba?",
+          "date": "2026-12-29",
+          "minutes": 26,
+          "url": "https://shows.acast.com/therachmanreview/episodes/why-did-the-us-really-attack-cuba",
+          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6b33f298595653532b355db9/media.mp3",
+          "blurb": "Following attacks on Venezuela and Iran at the start of this year, Donald Trump said in March that Cuba was next. This week, he made good on his promise. Monday’s precision strike on a naval shipyard in Havana targeted the island nation’s “offensive drone and missile programme”…",
+          "category": "geopolitics",
+          "topics": [
+            "geopolitics"
+          ],
+          "tags": []
+        },
         {
           "title": "Is the world heading for a debt crisis?",
           "date": "2026-12-24",
@@ -2445,19 +2458,6 @@
             "geopolitics"
           ],
           "tags": []
-        },
-        {
-          "title": "Are we sleepwalking into a third world war?",
-          "date": "2026-10-22",
-          "minutes": 35,
-          "url": "https://shows.acast.com/therachmanreview/episodes/are-we-sleepwalking-into-a-third-world-war",
-          "audio": "https://sphinx.acast.com/p/acast/s/therachmanreview/e/6ad8eb611eb6e512e5720564/media.mp3",
-          "blurb": "A third world war may seem a distant prospect to the general public, but to world leaders, it’s very real. In recent years, In recent years, presidents Donald Trump and Xi Jinping along with Nato secretary-general Mark Rutte have all alluded to the possibility of a global…",
-          "category": "geopolitics",
-          "topics": [
-            "geopolitics"
-          ],
-          "tags": []
         }
       ]
     },
@@ -2476,7 +2476,7 @@
         "notes": "This week we discuss the trends that shaped the global development sector in 2026. From the United States’ bilateral health deals to the State Department’s support for new initiatives, such as Operation End Starvation, we look back at a pivotal year for foreign aid, which saw growing involvement from the private sector. As traditional aid budgets tighten, the development model is moving away from top-down giving toward a more reciprocal model driven by strategic partnerships. Donors and recipient governments alike are treating support as a mutual investment, pairing local priorities with shared economic, health, and geopolitical goals. At the same time, philanthropies and multilateral development banks are stepping up to help fill the gap, bringing new capital and financing tools to the table. To reflect on these shifts, and others, Devex’s Adva Saldinger, David Ainsworth, and Rumbi Chakamba sit down for the final episode of the year.",
         "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/ab9e1fa580a6cd5248733b29f0b43cac.jpg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f55fd5ca96d90446dba1cf6f8",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f55fd5ca96d90446dba1cf6f8",
       "episodes": [
         {
           "title": "The forces that shaped global development in 2026",
@@ -2625,7 +2625,7 @@
         "notes": "Back in March, I published an episode of Global Dispatches that asked a question that has taken on renewed urgency in recent days: Is Cuba next? The Trump administration's campaign of economic pressure against Cuba has now been accompanied by an increasingly credible threat of military action. Given these developments, I wanted to revisit my conversation from earlier this year with Latin America analyst James Bosworth, who explains the political dynamics in both Washington and Havana that have brought us to this point.",
         "image": "https://static.libsyn.com/p/assets/c/9/a/7/c9a7a5a9fa3f6a5227a2322813b393ee/gloaaldispath.jpg"
       },
-      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fe3d1aa0e4ba896deafbe45fe",
+      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fe3d1aa0e4ba896deafbe45fe",
       "episodes": [
         {
           "title": "Is Cuba Next? Revisiting Trump's Push for Regime Change (From March 2026)",
@@ -2774,7 +2774,7 @@
         "notes": "CGD's Mikaela Gavas speaks with JICA's Yoichi Mine and Tetsuya Harada about Japan's experience working with India on the Delhi Metro, the importance of mutual trust in an increasingly transactional world, and the role of human security at a time when development and foreign policy are becoming increasingly intertwined.",
         "image": "https://static.libsyn.com/p/assets/4/1/0/c/410c7e1c4214f32888c4a68c3ddbc4f2/CGDpodcastlogo_square.png"
       },
-      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f93825c292bf1e76b95c471fd",
+      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f93825c292bf1e76b95c471fd",
       "episodes": [
         {
           "title": "How Japan Does Development Differently with Yoichi Mine and Tetsuya Harada",
@@ -2916,15 +2916,28 @@
       "description": "A daily rundown of national security and world events, modelled on the intelligence briefing prepared for the president.",
       "feed": "https://feeds.speakeasystudio.ai/feeds/IJjonugk7iAsLucB/feed.xml",
       "latest": {
-        "title": "December 29th, 2026: Trump Calls Cuba Strikes “Phase One” & Iran’s Demands for Negotiations",
+        "title": "PDB Afternoon Bulletin | December 29th, 2026: Trump’s Reported Plan to Capture Castro & Iran’s Psychological Warfare",
         "date": "2026-12-29",
-        "minutes": 26,
+        "minutes": 15,
         "url": "",
-        "notes": "In this episode of The President’s Daily Brief: • Cuba severs diplomatic relations with Washington and orders American diplomats off the island as President Trump defends Monday’s airstrikes and describes the military operation as “phase one.” • Tehran lays out its demands for returning to the negotiating table following revelations of a secret diplomatic overture from the Trump administration aimed at preventing renewed military escalation. • Ukraine targets Russia’s missile manufacturing facilities as Ukrainian intelligence warns that Moscow is preparing another massive bombardment ahead of the New Year’s ceasefire. • In today’s Back of the Brief, Elon Musk’s SpaceX acknowledges imposing an 80-mile-per-hour speed restriction that disrupted Ukrainian military drone operations against Russia. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. HomeServe: Protect your home systems from expensive repairs with https://HomeServe.com/dailybrief and get 50% off your first year of coverage. Lean: Get 20% off plus free rush shipping when you go to https://TAKELEAN.com and use code PDB Ghostbed: Discover how GhostBed’s cooling, pressure-relieving design can help you sleep more comfortably and wake up feeling refreshed, plus get an extra 10% off their lowest prices of the season at https://GhostBed.com/PDB with code PDB. YouTube: youtube.com/@presidentsdailybrief For advertising inquiries, please email Advertising@redseatventures.com",
+        "notes": "In this episode of The PDB Afternoon Bulletin: New reporting reveals President Trump considered sending American special forces into Cuba to capture former dictator Raúl Castro before authorizing Monday’s airstrikes. We’ll examine the proposed operation, Castro’s extraordinary reported instructions to his family and the surprising gaps in American intelligence inside Cuba. American forces destroy an Iranian maritime drone suspected of attempting to lay naval mines in the Strait of Hormuz. Meanwhile, a new investigation lends considerable weight to our longstanding suspicions that Tehran is conducting a psychological warfare campaign against the international shipping industry. To listen to the show ad-free, become a premium member of The President’s Daily Brief by visiting https://PDBPremium.com . Please remember to subscribe if you enjoyed this episode of The President’s Daily Brief. YouTube: youtube.com/@presidentsdailybrief HomeServe: Protect your home systems from expensive repairs with https://HomeServe.com/dailybrief and get 50% off your first year of coverage. Lean: Get 20% off plus free rush shipping when you go to https://TAKELEAN.com and use code PDB Ghostbed: Discover how GhostBed’s cooling, pressure-relieving design can help you sleep more comfortably and wake up feeling refreshed, plus get an extra 10% off their lowest prices of the season at https://GhostBed.com/PDB with code PDB. For advertising inquiries, please email Advertising@redseatventures.com",
         "image": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01f88-f140-7740-aecd-eb99550c84f1/main.jpg?1787235464136"
       },
       "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1ff7858a55a8ca07f98fb48d5a",
       "episodes": [
+        {
+          "title": "PDB Afternoon Bulletin | December 29th, 2026: Trump’s Reported Plan to Capture Castro & Iran’s Psychological Warfare",
+          "date": "2026-12-29",
+          "minutes": 15,
+          "url": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/ag2jA141Luq4iozB.mp3?u=1798576640",
+          "blurb": "In this episode of The PDB Afternoon Bulletin: New reporting reveals President Trump considered sending American special forces into Cuba to capture former dictator Raúl Castro before authorizing Monday’s airstrikes. We’ll examine the proposed operation, Castro’s extraordinary…",
+          "category": "geopolitics",
+          "topics": [
+            "geopolitics"
+          ],
+          "tags": []
+        },
         {
           "title": "December 29th, 2026: Trump Calls Cuba Strikes “Phase One” & Iran’s Demands for Negotiations",
           "date": "2026-12-29",
@@ -3037,19 +3050,6 @@
           "url": "",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/OS207FmfYklB0r0U.mp3?u=1798024503",
           "blurb": "In this episode of The President’s Daily Brief: Ukraine announces the first successful combat strike using its domestically produced FP-7 ballistic missile, marking a major milestone in Kyiv’s efforts to develop an independent arsenal of advanced weaponry. Beijing threatens…",
-          "category": "geopolitics",
-          "topics": [
-            "geopolitics"
-          ],
-          "tags": []
-        },
-        {
-          "title": "PDB Afternoon Bulletin | December 22nd, 2026: Iran’s Alleged Chemical Weapons Chief Assassinated & Marines Head to Cuba",
-          "date": "2026-12-22",
-          "minutes": 16,
-          "url": "",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/101/clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/MG4HN/speakeasystudio.ai/m/7SIOZtXzWlj4hNpx.mp3?u=1797976315",
-          "blurb": "In this episode of The PDB Afternoon Bulletin: New reporting reveals that the Iranian scientist assassinated outside Tehran was allegedly running the regime’s chemical weapons program. Meanwhile, an American drone strike in neighboring Iraq reportedly kills three Iranian…",
           "category": "geopolitics",
           "topics": [
             "geopolitics"
