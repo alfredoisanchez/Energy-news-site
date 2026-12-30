@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T17:43:02+00:00",
+  "fetchedAt": "2026-12-30T23:42:05+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,6 +151,104 @@
   ],
   "items": [
     {
+      "title": "The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might.",
+      "url": "https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/",
+      "date": "2026-12-30T23:19:58+00:00",
+      "author": "Bob Peters",
+      "summary": "In recent weeks, the US president has softened his rhetoric toward Beijing and does not appear invested in maintaining the status quo of Taiwan’s self-rule.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Trump Collects Cuba Endorsements at Mar-a-Lago",
+      "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago/",
+      "date": "2026-12-30T22:14:02+00:00",
+      "author": "Rishi Iyengar",
+      "summary": "Latin American leaders offered rare praise for U.S. strikes on the island.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "With Its Cuba Strikes, the U.S. Is Hastening Its Own Decline",
+      "url": "https://foreignpolicy.com/2026/12/30/trump-us-cuba-strikes-rubio-american-decline/",
+      "date": "2026-12-30T22:13:05+00:00",
+      "author": "Howard W. French",
+      "summary": "The stated reasons for the campaign reveal a lot about Washington’s global standing.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The real national security threat from Cuba isn’t drones. It’s societal collapse.",
+      "url": "https://www.atlanticcouncil.org/dispatches/the-real-national-security-threat-from-cuba-isnt-drones-its-societal-collapse/",
+      "date": "2026-12-30T21:03:44+00:00",
+      "author": "Jenna Ben-Yehuda",
+      "summary": "Haiti provides a sobering reminder of what societal collapse can look like—and how difficult and costly it can be to reverse.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "What to Follow in Africa in 2027",
+      "url": "https://foreignpolicy.com/2026/12/30/africa-top-stories-2027-trump-south-africa-sudan-war-kenya-election-sahel-insecurity/",
+      "date": "2026-12-30T20:46:24+00:00",
+      "author": "Nosmot Gbadamosi",
+      "summary": "Five top stories on the continent that are sure to shape the new year.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas",
+      "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+      "date": "2026-12-30T19:01:31+00:00",
+      "author": "Rod Walton",
+      "summary": "Wholesale power generator NRG Energy will build and operate a 1.2-GW natural gas power plant mostly dedicated to directly providing electricity for an artificial intelligence and cloud data center hyperscaler in east-central Texas…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "datacenters",
+      "topics": [
+        "datacenters",
+        "fossil",
+        "markets"
+      ],
+      "tags": []
+    },
+    {
+      "title": "An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026",
+      "url": "https://www.powermag.com/extraordinary-year-in-power-2026/",
+      "date": "2026-12-30T18:28:42+00:00",
+      "author": "POWER",
+      "summary": "From the engineering intricacies of individual power plants to the transformation of the world’s electricity systems, POWER’s editors revisit some of the journalism that defined our coverage in an extraordinary year for the power industry…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
       "title": "A Letter to a Child Born in 2027",
       "url": "https://www.ipsnews.net/2026/12/a-letter-to-a-child-born-in-2027/",
       "date": "2026-12-30T17:32:03+00:00",
@@ -236,6 +334,20 @@
       "tags": []
     },
     {
+      "title": "Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027",
+      "url": "https://thediplomat.com/2026/12/uzbekistan-to-launch-agricultural-land-privatization-pilot-in-2027/",
+      "date": "2026-12-30T16:00:00+00:00",
+      "author": "Nodir Djanibekov, Zafar Kurbanov, and Thomas Herzfeld",
+      "summary": "Three possible scenarios and what’s at stake for farmers.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Anglo American commits $100 million to urgent Chile relief",
       "url": "https://www.mining.com/anglo-american-commits-100-million-to-urgent-chile-relief/",
       "date": "2026-12-30T15:40:58+00:00",
@@ -250,6 +362,34 @@
       "tags": [
         "Latin America"
       ]
+    },
+    {
+      "title": "Assessing Beijing’s ‘China First’ Strategy",
+      "url": "https://thediplomat.com/2026/12/assessing-beijings-china-first-strategy/",
+      "date": "2026-12-30T15:36:00+00:00",
+      "author": "Mercy A. Kuo",
+      "summary": "Insights from Patricia M. Kim.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Weapons of Majority Rule: Hate Speech as Governance in Southeast Asia",
+      "url": "https://thediplomat.com/2026/12/weapons-of-majority-rule-hate-speech-as-governance-in-southeast-asia/",
+      "date": "2026-12-30T15:12:00+00:00",
+      "author": "James Gomez and Asia Centre",
+      "summary": "Political, religious, and other influential actors increasingly leverage hostile narratives to define national identity along majoritarian lines.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
     },
     {
       "title": "In 2027, Power Sector’s Constraint Shifts from Demand to Delivery",
@@ -296,6 +436,20 @@
       "tags": []
     },
     {
+      "title": "Recapping India-Pakistan Bilateral Ties in 2026",
+      "url": "https://thediplomat.com/2026/12/recapping-india-pakistan-bilateral-ties-in-2026/",
+      "date": "2026-12-30T14:12:00+00:00",
+      "author": "Maryam Raashed",
+      "summary": "While certain institutional mechanisms were maintained, mutual mistrust continued to shape bilateral relations.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "AI Changing O&M for Operators of Generation Assets",
       "url": "https://www.powermag.com/ai-changing-om-for-operators-of-generation-assets/",
       "date": "2026-12-30T14:11:43+00:00",
@@ -318,6 +472,34 @@
       "category": "fossil",
       "topics": [
         "fossil"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Kazakhstan’s Ruling Party Suggests Snap Presidential Election",
+      "url": "https://thediplomat.com/2026/12/kazakhstans-ruling-party-suggests-snap-presidential-election/",
+      "date": "2026-12-30T13:54:00+00:00",
+      "author": "Catherine Putz",
+      "summary": "Nearly every presidential election in Kazakhstan since independence in 1991 has been held early, usually in the wake of constitutional referendums. That pattern is repeating.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Kim Signals Goodwill to Trump and Total Rejection of South Korea",
+      "url": "https://thediplomat.com/2026/12/kim-signals-goodwill-to-trump-and-total-rejection-of-south-korea/",
+      "date": "2026-12-30T13:50:00+00:00",
+      "author": "Mitch Shin",
+      "summary": "The North Korean leader offered Washington a narrow opening on his own terms while “unconditionally” rejecting Seoul.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
@@ -535,6 +717,20 @@
       "tags": []
     },
     {
+      "title": "India Avoids Condemning the US for Violating Cuba’s Sovereignty",
+      "url": "https://thediplomat.com/2026/12/india-avoids-condemning-the-us-for-violating-cubas-sovereignty/",
+      "date": "2026-12-30T10:04:00+00:00",
+      "author": "Sudha Ramachandran",
+      "summary": "India could find itself isolated in BRICS and among Global South countries.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Angola has renovated its neglected cinemas. So why isn’t everyone happy?",
       "url": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy",
       "date": "2026-12-30T10:00:19+00:00",
@@ -645,6 +841,34 @@
       "topics": [
         "storage",
         "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Bangladesh Kept Sheikh Hasina Out. Can It Keep Her Supporters Out of Politics?",
+      "url": "https://thediplomat.com/2026/12/bangladesh-kept-sheikh-hasina-out-can-it-keep-her-supporters-out-of-politics/",
+      "date": "2026-12-30T07:17:00+00:00",
+      "author": "Snigdhendu Bhattacharya",
+      "summary": "Hasina’s attempt at returning home may have made the Awami League’s return to legitimate political activity more difficult.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "India and the World: How India Bounced Back in 2026",
+      "url": "https://thediplomat.com/2026/12/india-and-the-world-how-india-bounced-back-in-2026/",
+      "date": "2026-12-30T07:10:00+00:00",
+      "author": "Akhilesh Pillalamarri",
+      "summary": "The economic turmoil brought on by U.S. tariffs and the Iran war was a blessing in disguise for India. It gave Modi cover to pursue free trade policies and sign trade pacts.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
@@ -821,20 +1045,6 @@
       "tags": []
     },
     {
-      "title": "Mongolia’s Relations With Russia and China",
-      "url": "https://thediplomat.com/2026/12/mongolias-relations-with-russia-and-china/",
-      "date": "2026-12-29T16:01:00+00:00",
-      "author": "Bolor Lkhaajav",
-      "summary": "In an era of geopolitical changes, how is Ulaanbaatar approaching its giant neighbors?",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Sherritt shares nearly double after US strikes Cuba",
       "url": "https://www.mining.com/sherritt-shares-nearly-double-after-us-strikes-cuba/",
       "date": "2026-12-29T15:55:42+00:00",
@@ -845,34 +1055,6 @@
       "category": "minerals",
       "topics": [
         "minerals"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Taliban’s Systematic Erasure of Afghanistan’s Minorities",
-      "url": "https://thediplomat.com/2026/12/the-talibans-systematic-erasure-of-afghanistans-minorities/",
-      "date": "2026-12-29T15:32:00+00:00",
-      "author": "Abdul Rahman Rahmani",
-      "summary": "The forced displacement of Hazaras from a West Kabul township is not a land dispute – it is ethnic cleansing. Sunni Hazaras, Uzbeks, and Turkmens are next.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "4 Predictions for China in 2027",
-      "url": "https://foreignpolicy.com/2026/12/29/china-predictions-2027-party-congress-ai-trump-taiwan-invasion/",
-      "date": "2026-12-29T15:27:39+00:00",
-      "author": "James Palmer",
-      "summary": "What we’re watching in the new year, from the party congress to the AI race.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -891,34 +1073,6 @@
       ]
     },
     {
-      "title": "Can Japan’s New Security Strategy Keep the Lights On?",
-      "url": "https://thediplomat.com/2026/12/can-japans-new-security-strategy-keep-the-lights-on/",
-      "date": "2026-12-29T15:11:00+00:00",
-      "author": "Tsuyoshi Minami",
-      "summary": "With Japan's new National Security Strategy, how has energy’s role in national security policy evolved?",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Who Should Bear the Risk of Luzon’s Freight Railway?",
-      "url": "https://thediplomat.com/2026/12/who-should-bear-the-risk-of-luzons-freight-railway/",
-      "date": "2026-12-29T14:49:00+00:00",
-      "author": "Benjamin Yang",
-      "summary": "Manila should establish how much public money the proposed railway would need if the factories its allies hope to attract arrive late or ship less by rail than expected.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "🌎 CTVC 2026 Wrapped #327",
       "url": "https://www.ctvc.co/ctvc-2026-wrapped-327/",
       "date": "2026-12-29T14:30:13+00:00",
@@ -928,34 +1082,6 @@
       "kind": "analysis",
       "category": "general",
       "topics": [],
-      "tags": []
-    },
-    {
-      "title": "What to Watch Out For in Central Asia in 2027",
-      "url": "https://thediplomat.com/2026/12/what-to-watch-out-for-in-central-asia-in-2027/",
-      "date": "2026-12-29T14:25:00+00:00",
-      "author": "Catherine Putz",
-      "summary": "An incomplete survey of predictable expectations and unpredictable currents.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Why China’s Aircraft Carrier Sailed Through the Philippines – Twice",
-      "url": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/",
-      "date": "2026-12-29T14:02:00+00:00",
-      "author": "Ying Yu Lin",
-      "summary": "The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
       "tags": []
     },
     {
@@ -975,34 +1101,6 @@
       ]
     },
     {
-      "title": "Trump’s Imperial Overstretch Could Be the Last Straw for NATO",
-      "url": "https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/",
-      "date": "2026-12-29T13:44:18+00:00",
-      "author": "Christian Caryl",
-      "summary": "The administration’s chaotic foreign policy is deepening the schism within the alliance.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "As Nepal Updated Its Flood Death Toll, Tibet’s Figures Remained Unchanged",
-      "url": "https://thediplomat.com/2026/12/as-nepal-updated-its-flood-death-toll-tibets-figures-remained-unchanged/",
-      "date": "2026-12-29T13:37:00+00:00",
-      "author": "Tenzin Dolma",
-      "summary": "Once again, the disaster laid bare the disparity in transparency and information access in Nepal versus Tibet.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
       "url": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
       "date": "2026-12-29T13:00:52+00:00",
@@ -1017,20 +1115,6 @@
       "tags": []
     },
     {
-      "title": "Read From This Year’s Buzziest Books",
-      "url": "https://foreignpolicy.com/2026/12/29/international-books-2026-top-excerpts/",
-      "date": "2026-12-29T13:00:06+00:00",
-      "author": "Chloe Hadavas",
-      "summary": "Our favorite excerpts of 2026.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Our top five stories of 2026",
       "url": "https://www.latitudemedia.com/news/our-top-five-stories-of-2026/",
       "date": "2026-12-29T13:00:00+00:00",
@@ -1041,20 +1125,6 @@
       "category": "datacenters",
       "topics": [
         "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Pakistan in 2026: Setbacks at Home, Gains Abroad",
-      "url": "https://thediplomat.com/2026/12/pakistan-in-2026-turmoil-at-home-gains-abroad/",
-      "date": "2026-12-29T12:25:00+00:00",
-      "author": "Umair Jamal",
-      "summary": "Its mediation efforts elevated its global stature. Forex reserves grew. Yet, these gains failed to have a positive impact on the lives of ordinary Pakistanis.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1199,20 +1269,6 @@
       "tags": []
     },
     {
-      "title": "How Japan Could Help Solve the Hong Kong Studies Predicament",
-      "url": "https://thediplomat.com/2026/12/how-japan-could-help-solve-the-hong-kong-studies-predicament/",
-      "date": "2026-12-29T06:26:00+00:00",
-      "author": "KURATA Toru",
-      "summary": "The National Security Law has made much research impossible in Hong Kong. Japan could help.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "‘Shut in that dark room, I lost track of time’: the women abducted and raped in revenge against Assad’s regime",
       "url": "https://www.theguardian.com/global-development/2026/dec/29/women-kidnapped-raped-syria-alawite-minority-assad-regime",
       "date": "2026-12-29T05:00:40+00:00",
@@ -1239,22 +1295,6 @@
         "minerals"
       ],
       "tags": []
-    },
-    {
-      "title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
-      "url": "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/",
-      "date": "2026-12-28T20:56:31+00:00",
-      "author": "Sonal C. Patel",
-      "summary": "AlphaGen Executive Vice President Michael Bruneau discusses the company’s plans to expand generating capacity, the implications of a return to regulated generation ownership, and how competitive electricity markets could accommodate…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "markets",
-      "topics": [
-        "markets"
-      ],
-      "tags": [
-        "PJM"
-      ]
     },
     {
       "title": "On Cuba, what is Trump’s end goal?",
@@ -1291,34 +1331,6 @@
       "author": "Atlantic Council experts",
       "summary": "Atlantic Council experts weigh in on the overnight US strike on a naval shipyard in Havana and what might follow.",
       "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
-      "url": "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/",
-      "date": "2026-12-28T17:17:57+00:00",
-      "author": "Darrell Proctor",
-      "summary": "The chief executive for Russia’s state-owned nuclear power company said the group has begun the physical startup of the first reactor of the Akkuyu power station in Türkiye. Alexei Likhachev, who leads Rosatom, at a Dec. 28 news conference…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Trump Has No Plan for Cuba",
-      "url": "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga",
-      "date": "2026-12-28T17:05:00+00:00",
-      "author": "",
-      "summary": "A conversation with Ricardo Zuniga.",
-      "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -1438,6 +1450,20 @@
       "category": "development",
       "topics": [
         "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Trump Has No Plan for Cuba",
+      "url": "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga",
+      "date": "2026-12-28T09:05:00+00:00",
+      "author": "",
+      "summary": "A conversation with Ricardo Zuniga.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
@@ -1989,22 +2015,6 @@
       "tags": []
     },
     {
-      "title": "Venezuela Reform Tracker",
-      "url": "https://www.atlanticcouncil.org/commentary/trackers-and-data-visualizations/venezuela-reform-tracker/",
-      "date": "2026-12-23T17:20:35+00:00",
-      "author": "Adrienne Arsht Latin America Center",
-      "summary": "Since Nicolás Maduro’s capture in January 2026, Venezuela has reopened its economy to foreign investment and begun negotiations over political and judicial reforms. This project tracks political and economic developments as Venezuela's…",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "The 100-hour threshold",
       "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
       "date": "2026-12-23T16:42:00+00:00",
@@ -2060,20 +2070,6 @@
       "category": "datacenters",
       "topics": [
         "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Russia, China, and the Iran War",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/",
-      "date": "2026-12-23T15:00:00+00:00",
-      "author": "Barry Pavel",
-      "summary": "For both Moscow and Beijing, the on-again, off-again nature of the war with Iran presents a geopolitical opportunity with relatively little risk.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
