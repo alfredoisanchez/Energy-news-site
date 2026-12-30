@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T21:15:36+00:00",
+  "fetchedAt": "2026-12-30T01:56:42+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,34 @@
     }
   ],
   "items": [
+    {
+      "title": "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
+      "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/",
+      "date": "2026-12-29T22:31:39+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of…",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Trump’s Cuba Strike Raises Taiwan Fears",
+      "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/",
+      "date": "2026-12-29T21:26:26+00:00",
+      "author": "Christina Lu",
+      "summary": "The attack comes at a delicate moment.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
     {
       "title": "What Trump’s Cuba Attack Means for 2027",
       "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027/",
@@ -1073,20 +1101,6 @@
       "tags": []
     },
     {
-      "title": "Trump’s Corrupt Year",
-      "url": "https://foreignpolicy.com/2026/12/28/trump-corruption-foreign-policy-qatar-saudi-arabia-nvidia/",
-      "date": "2026-12-28T12:00:24+00:00",
-      "author": "Nick Danforth",
-      "summary": "Will the new Democratic-controlled Congress prompt a reckoning?",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Afghanistan faces deepening humanitarian crisis in 2027",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
       "date": "2026-12-28T12:00:00+00:00",
@@ -1449,20 +1463,6 @@
       "category": "policy",
       "topics": [
         "policy"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
-      "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
-      "date": "2026-12-24T15:27:59+00:00",
-      "author": "Darrell Proctor",
-      "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "nuclear",
-      "topics": [
-        "nuclear"
       ],
       "tags": []
     },
