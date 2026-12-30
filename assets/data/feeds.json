@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T01:56:42+00:00",
+  "fetchedAt": "2026-12-30T09:26:40+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -69,7 +69,7 @@
       "site": "https://www.datacenterdynamics.com/",
       "kind": "news",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "MINING.COM",
@@ -150,6 +150,135 @@
     }
   ],
   "items": [
+    {
+      "title": "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
+      "url": "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/",
+      "date": "2026-12-30T09:15:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Stricter NIS2 enforcement and AI-driven intrusions put Europe's solar owners on notice for 2027, and the window to secure plants is closing.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
+      "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion/",
+      "date": "2026-12-30T08:30:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Where the US stands on clean energy, in 10 charts",
+      "url": "https://www.canarymedia.com/articles/clean-energy/10-charts-us-energy-transition",
+      "date": "2026-12-30T08:30:00+00:00",
+      "author": "Ysabelle Kempe",
+      "summary": "Here at Canary Media, we think a chart is worth a thousand words. So we decided to spare you from reading 10,000 words on America’s energy transition, and instead rounded up 10 of our best charts from this past year. Our data covers the…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "date": "2026-12-30T08:00:49+00:00",
+      "author": "",
+      "summary": "Environmental groups voice concern over turbines' portable status",
+      "source": "Data Center Dynamics",
+      "kind": "news",
+      "category": "policy",
+      "topics": [
+        "policy",
+        "fossil"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar cooking beyond daylight with batteries, thermal storage",
+      "url": "https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage/",
+      "date": "2026-12-30T08:00:00+00:00",
+      "author": "Lior Kahana",
+      "summary": "Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Fronius confirms limited ransomware attack and extortion attempt",
+      "url": "https://www.pv-magazine.com/2026/12/30/fronius-confirms-limited-ransomware-attack-and-extortion-attempt/",
+      "date": "2026-12-30T07:02:03+00:00",
+      "author": "Brian Publicover",
+      "summary": "Austrian inverter maker Fronius has confirmed a ransomware attack and an extortion attempt, saying it contained the incident quickly and that no customer data is affected.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "general",
+      "topics": [],
+      "tags": []
+    },
+    {
+      "title": "United Solar says audit traces Oman polysilicon back to quartz mines",
+      "url": "https://www.pv-magazine.com/2026/12/30/united-solar-says-audit-traces-oman-polysilicon-back-to-quartz-mines/",
+      "date": "2026-12-30T07:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic",
+      "url": "https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic/",
+      "date": "2026-12-30T06:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Demand cools in the Middle East",
+      "url": "https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east/",
+      "date": "2026-12-30T05:00:00+00:00",
+      "author": "wpengine",
+      "summary": "The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
     {
       "title": "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
       "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/",
@@ -265,6 +394,20 @@
       "tags": []
     },
     {
+      "title": "3 Central Asian Cities Hit Top 10 for Pollution Amid Winter Energy Strain",
+      "url": "https://thediplomat.com/2026/12/3-central-asian-cities-hit-top-10-for-pollution-amid-winter-energy-strain/",
+      "date": "2026-12-29T17:59:00+00:00",
+      "author": "Catherine Putz",
+      "summary": "Bishkek, Almaty, and Tashkent are the only Central Asian cities in IQAir’s curated live major city air quality list. They’re all in the top 10 today.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe",
       "url": "https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/",
       "date": "2026-12-29T17:48:00+00:00",
@@ -277,6 +420,34 @@
         "storage",
         "minerals",
         "ev"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Bangladesh Returns to the Brink",
+      "url": "https://thediplomat.com/2026/12/bangladesh-returns-to-the-brink/",
+      "date": "2026-12-29T16:40:00+00:00",
+      "author": "Brahma Chellaney",
+      "summary": "An entrenched politics of vengeance has long undermined democracy and stability in the country.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Mongolia’s Relations With Russia and China",
+      "url": "https://thediplomat.com/2026/12/mongolias-relations-with-russia-and-china/",
+      "date": "2026-12-29T16:01:00+00:00",
+      "author": "Bolor Lkhaajav",
+      "summary": "In an era of geopolitical changes, how is Ulaanbaatar approaching its giant neighbors?",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
@@ -579,23 +750,6 @@
       "tags": []
     },
     {
-      "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
-      "url": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile/",
-      "date": "2026-12-29T12:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "Sudan: WFP reaches fewer people as funding falls short",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
       "date": "2026-12-29T12:00:00+00:00",
@@ -652,48 +806,6 @@
       "tags": []
     },
     {
-      "title": "German researchers propose new designs for more sustainable, repairable solar modules",
-      "url": "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules/",
-      "date": "2026-12-29T10:15:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulation materials and junction boxes designed to allow component replacement. The…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
-      "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
-      "date": "2026-12-29T10:00:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Irrigation pumps soak up surplus PV and cut curtailment by 90%",
-      "url": "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
-      "date": "2026-12-29T09:30:00+00:00",
-      "author": "Lior Kahana",
-      "summary": "Scientists developed a demand-side management strategy that redirects surplus PV electricity to irrigation pumps. Their simulations showed that a 100 kW agrivoltaic system could operate at full capacity during peak generation while…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "Most Read Cogs of War Articles of 2026",
       "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
       "date": "2026-12-29T09:00:28+00:00",
@@ -704,34 +816,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
-      "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings/",
-      "date": "2026-12-29T08:45:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Flat Glass plans solar glass factory in Oman",
-      "url": "https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman/",
-      "date": "2026-12-29T08:39:40+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Chinese solar glass manufacturer Flat Glass has announced plans to build a solar glass manufacturing facility in Oman’s Duqm Special Economic Zone. The company expects construction to take approximately 24 months.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -759,21 +843,6 @@
       "kind": "analysis",
       "category": "general",
       "topics": [],
-      "tags": []
-    },
-    {
-      "title": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
-      "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/",
-      "date": "2026-12-29T08:29:35+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage"
-      ],
       "tags": []
     },
     {
@@ -833,34 +902,6 @@
       "tags": []
     },
     {
-      "title": "Trump Is Taking the ‘Indo’ Out of the Indo-Pacific",
-      "url": "https://thediplomat.com/2026/12/trump-is-taking-the-indo-out-of-the-indo-pacific/",
-      "date": "2026-12-29T05:52:00+00:00",
-      "author": "Derek Grossman",
-      "summary": "Washington has de-emphasized the importance of the Indian Ocean and focused its attention on defending the First Island Chain. It should think again.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "India’s Fighter Aircraft Redux",
-      "url": "https://thediplomat.com/2026/12/indias-fighter-aircraft-redux/",
-      "date": "2026-12-29T05:39:00+00:00",
-      "author": "Dinakar Peri",
-      "summary": "As deliveries, development, and acquisition of combat jets take off, India appears to be on a shopping spree. It is actually a belated catch-up.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "‘Shut in that dark room, I lost track of time’: the women abducted and raped in revenge against Assad’s regime",
       "url": "https://www.theguardian.com/global-development/2026/dec/29/women-kidnapped-raped-syria-alawite-minority-assad-regime",
       "date": "2026-12-29T05:00:40+00:00",
@@ -871,20 +912,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults",
-      "url": "https://thediplomat.com/2026/12/vietnam-reaffirms-support-for-cuba-condemns-us-air-assaults/",
-      "date": "2026-12-29T04:37:00+00:00",
-      "author": "Sebastian Strangio",
-      "summary": "Several other Southeast Asian governments also condemned the attack, demanding a full respect for sovereignty and a return to peaceful dialogue.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1199,11 +1226,11 @@
       "tags": []
     },
     {
-      "title": "A Truth Commission for Trump’s Foreign Policy",
-      "url": "https://www.foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy",
+      "title": "America’s Untapped Advantage in Africa",
+      "url": "https://www.foreignaffairs.com/china/americas-untapped-advantage-africa",
       "date": "2026-12-28T09:00:00+00:00",
-      "author": "Elena Crespo, Oona A. Hathaway, Ananya Agustin Malhotra",
-      "summary": "What America can learn from transitional justice efforts elsewhere.",
+      "author": "Landry Signé",
+      "summary": "How Washington Can Challenge China’s Mineral Dominance",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -1213,11 +1240,11 @@
       "tags": []
     },
     {
-      "title": "America’s Untapped Advantage in Africa",
-      "url": "https://www.foreignaffairs.com/china/americas-untapped-advantage-africa",
+      "title": "A Truth Commission for Trump’s Foreign Policy",
+      "url": "https://www.foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy",
       "date": "2026-12-28T09:00:00+00:00",
-      "author": "Landry Signé",
-      "summary": "How Washington Can Challenge China’s Mineral Dominance",
+      "author": "Elena Crespo, Oona A. Hathaway, Ananya Agustin Malhotra",
+      "summary": "What America can learn from transitional justice efforts elsewhere.",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
@@ -2622,21 +2649,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "New York plug-in solar bill blocked by last-minute veto",
-      "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
-      "date": "2026-12-21T18:00:00+00:00",
-      "author": "Dan McCarthy",
-      "summary": "At the end of what’s been a banner year for plug-in solar in the U.S., the emissions-free technology has hit its first serious snag. On Saturday, New York’s Democratic Gov. Kathy Hochul vetoed legislation that would have let people reduce…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "policy"
       ],
       "tags": []
     },
