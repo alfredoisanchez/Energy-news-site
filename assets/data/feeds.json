@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T09:26:40+00:00",
+  "fetchedAt": "2026-12-30T09:53:33+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -158,6 +158,20 @@
       "summary": "Stricter NIS2 enforcement and AI-driven intrusions put Europe's solar owners on notice for 2027, and the window to secure plants is closing.",
       "source": "pv magazine",
       "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "RIP: The clean energy companies that bit the dust in 2026",
+      "url": "https://www.canarymedia.com/articles/clean-energy/clean-energy-companies-bankrupt-out-of-business-2026",
+      "date": "2026-12-30T09:00:00+00:00",
+      "author": "Eric Wesoff",
+      "summary": "At the end of every year, I don my cloak, grab my scythe, and write a eulogy for the shuttered or bankrupt cleantech companies that were too early, too late, too little, or too wrong. Not all have vanished entirely. Some sold their…",
+      "source": "Canary Media",
+      "kind": "analysis",
       "category": "renewables",
       "topics": [
         "renewables"
@@ -2605,22 +2619,6 @@
       "category": "policy",
       "topics": [
         "policy"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Trump keeps Minnesota coal plant open amid its clean energy transition",
-      "url": "https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open",
-      "date": "2026-12-21T20:00:00+00:00",
-      "author": "Jeff St. John",
-      "summary": "For a decade, the utility Xcel Energy has been working on plans to shut down a Minnesota coal plant and replace it with clean energy and batteries. Now, days before that coal-fired facility was set to shutter, the Trump administration has…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "fossil",
-      "topics": [
-        "fossil",
-        "renewables",
-        "storage"
       ],
       "tags": []
     },
