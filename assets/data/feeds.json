@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T07:22:16+00:00",
+  "fetchedAt": "2026-12-31T15:22:26+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,18 +151,345 @@
   ],
   "items": [
     {
-      "title": "Lower-cost home solar and batteries could cut US bills by $6.5 billion a year",
-      "url": "https://www.pv-magazine.com/2026/12/31/lower-cost-home-solar-and-batteries-could-cut-us-bills-by-6-5-billion-a-year/",
-      "date": "2026-12-31T06:45:00+00:00",
+      "title": "Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+      "date": "2026-12-31T13:28:46+00:00",
+      "author": "Mia Vybranovska",
+      "summary": "Kremlin-linked tech poses a growing security threat that requires additional scrutiny as Russian President Vladimir Putin looks to escalate his shadow war against Ukraine’s European allies, writes Mia Vybranovska.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "What in the World?",
+      "url": "https://foreignpolicy.com/2026/12/31/news-quiz-us-venezuela-iran-ukraine-russia-elections-midterms/",
+      "date": "2026-12-31T13:00:06+00:00",
+      "author": "Drew Gorman",
+      "summary": "Test yourself on the top headlines of 2026.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Italian capacity market winners detail awards ahead of Terna report",
+      "url": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
+      "date": "2026-12-31T13:00:00+00:00",
       "author": "Brian Publicover",
-      "summary": "A study commissioned by Permit Power estimates that reducing residential solar costs to $1/W could drive 42 GW of additional rooftop solar and 21 GW of home battery installations across seven US states by 2040, lowering electricity costs…",
+      "summary": "Energy companies Zelestra, Edison, A2A and GreenGo have announced their awards in Italy’s 2028 capacity market auction, although grid operator Terna has not named any winners.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": []
+    },
+    {
+      "title": "New year’s resolutions for miners navigating geopolitical risk in 2027",
+      "url": "https://www.mining.com/new-years-resolutions-for-miners-navigating-geopolitical-risk-in-2027/",
+      "date": "2026-12-31T12:57:00+00:00",
+      "author": "Amanda Stutt",
+      "summary": "The global race to secure critical minerals has brought mining companies closer to the corridors of political power than perhaps at any other time in recent history.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Swiss energy communities could unlock 650 MW of additional solar",
+      "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar/",
+      "date": "2026-12-31T12:30:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Researchers in Switzerland have found that energy communities could significantly accelerate rooftop solar deployment, particularly in multifamily buildings. A nationwide simulation estimates that electricity sharing could support…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Biggest Challenges Trump Faces in His Third Year",
+      "url": "https://foreignpolicy.com/2026/12/31/trump-biggest-challenges-2027-ukraine-china-iran-energy-trade-congress/",
+      "date": "2026-12-31T12:00:56+00:00",
+      "author": "FP Staff",
+      "summary": "The Democratic Party’s control of Congress means more trouble for Trump.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "date": "2026-12-31T12:00:50+00:00",
+      "author": "Adam Popescu in Patagonia, Chile",
+      "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
+      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
+      "date": "2026-12-31T12:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New incentives and expanding battery storage…",
       "source": "pv magazine",
       "kind": "news",
       "category": "renewables",
       "topics": [
         "renewables",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Gaza farmers slowly return to damaged fields",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "date": "2026-12-31T12:00:00+00:00",
+      "author": "",
+      "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+      "date": "2026-12-31T12:00:00+00:00",
+      "author": "",
+      "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late nights and “gruelling…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+      "date": "2026-12-31T12:00:00+00:00",
+      "author": "",
+      "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
+      "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+      "date": "2026-12-31T11:15:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Iron-air batteries attracted commercial agreements covering tens of gigawatt-hours this year, but the multi-day technology still has little public operating data to show.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Most Notable Obituaries of 2026",
+      "url": "https://foreignpolicy.com/2026/12/31/obituary-notable-deaths-khamenei-habermas-mueller-greenspan-caine/",
+      "date": "2026-12-31T11:00:23+00:00",
+      "author": "Nick Danforth",
+      "summary": "From actors to ayatollahs, a look back on the global legacies of those who died this year.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Elections to Watch in 2027",
+      "url": "https://foreignpolicy.com/2026/12/31/top-world-elections-2027-france-argentina-nigeria-italy-el-salvador-kenya/",
+      "date": "2026-12-31T11:00:09+00:00",
+      "author": "Allison Meakem",
+      "summary": "The year’s most important votes, from Argentina to France.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Waaree expands solar glass supply with new manufacturing venture in India",
+      "url": "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india/",
+      "date": "2026-12-31T10:45:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Waaree Energies will take a 26% stake in a joint venture with Vishakha Renewables to build a 900 tpd solar glass plant, securing supply for up to 8 GW of annual module production.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "South Korea designates 14 microgrid zones, four with flow batteries",
+      "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+      "date": "2026-12-31T10:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
         "storage",
-        "markets"
+        "renewables",
+        "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+      "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
+      "date": "2026-12-31T09:45:00+00:00",
+      "author": "Lior Kahana",
+      "summary": "Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a system in Doha, the approach reduced annual…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "IPS: 2026 Year End Video",
+      "url": "https://www.ipsnews.net/2026/12/ips-2026-year-end-video/",
+      "date": "2026-12-31T09:09:44+00:00",
+      "author": "External Source",
+      "summary": "2026 was a year of conflict, climate emergencies and mounting humanitarian crises. From the continuing wars in Ukraine and Gaza to the devastating conflict in Sudan, millions faced displacement, insecurity and an uncertain future…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+      "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
+      "date": "2026-12-31T09:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage",
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Quiz: How closely did you follow clean energy news in 2026?",
+      "url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+      "date": "2026-12-31T08:30:00+00:00",
+      "author": "Kathryn Krawczyk",
+      "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much you can recall…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "‘We miss her every day’: anger grows in Cameroon over soaring femicide rates",
+      "url": "https://www.theguardian.com/global-development/2026/dec/31/cameroon-africa-femicide-domestic-violence-law-women-girls",
+      "date": "2026-12-31T08:00:44+00:00",
+      "author": "Nalova Akua in Yaoundé",
+      "summary": "Bereaved families and activists call for justice in a country typifying Africa’s dismal record of violence against women Three months after her sister was killed, Marie Beguel still finds herself reaching for her phone to call her. Again…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+      "date": "2026-12-31T08:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a priority, supported by…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "markets",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Imagining Other Russias",
+      "url": "https://www.foreignaffairs.com/russia/imagining-other-russias",
+      "date": "2026-12-31T08:00:00+00:00",
+      "author": "Greg Yudin",
+      "summary": "How to mobilize a disenchanted population.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+      "url": "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+      "date": "2026-12-31T07:30:00+00:00",
+      "author": "Vincent Shaw",
+      "summary": "China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
       ],
       "tags": []
     },
@@ -171,13 +498,69 @@
       "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
       "date": "2026-12-31T06:18:25+00:00",
       "author": "Frik Els",
-      "summary": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
+      "summary": "Freeport-McMoRan and Southern Copper surge as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
       "source": "MINING.COM",
       "kind": "news",
       "category": "minerals",
       "topics": [
         "minerals",
         "policy"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Can Indonesia Learn From Its Nickel Experience as It Enters the AI Era?",
+      "url": "https://thediplomat.com/2026/12/can-indonesia-learn-from-its-nickel-experience-as-it-enters-the-ai-era/",
+      "date": "2026-12-31T05:17:00+00:00",
+      "author": "Larry Luckey",
+      "summary": "Jakarta's policy of industrial downstreaming boosted nickel production, but has mostly failed to develop the country's technological capabilities.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Indonesian Minister Denies Allowing the Re-export of Frontier Nvidia AI Chips",
+      "url": "https://thediplomat.com/2026/12/indonesian-minister-denies-allowing-the-re-export-of-frontier-nvidia-ai-chips/",
+      "date": "2026-12-31T04:10:00+00:00",
+      "author": "Sebastian Strangio",
+      "summary": "Airlangga Hartarto has attempted to calm U.S. suspicions that the country is being used as a \"transshipment\" point for cutting-edge chips.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Myanmar Concludes Regional Peace Conferences, Major Armed Groups Stay Away",
+      "url": "https://thediplomat.com/2026/12/myanmar-concludes-regional-peace-conferences-major-armed-groups-stay-away/",
+      "date": "2026-12-31T00:04:00+00:00",
+      "author": "Sebastian Strangio",
+      "summary": "The three-day meetings, which were held in nine states and regions, were intended as preparations for a nationwide peace conference in early February.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "In Malaysia, Anwar and Zahid’s Uneasy Political Marriage Dissolves",
+      "url": "https://thediplomat.com/2026/12/in-malaysia-anwar-and-zahids-uneasy-political-marriage-dissolves/",
+      "date": "2026-12-30T23:55:00+00:00",
+      "author": "Asif Ullah Khan",
+      "summary": "Over the past two weeks, the two Malaysian politicians have gone from unlikely bedfellows to estranged partners.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
@@ -332,21 +715,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
-      "url": "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
-      "date": "2026-12-30T16:50:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Developer Zelestra will supply Swiss energy company Axpo with solar power and energy for peak demand from three hybrid projects in Spain.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "markets",
-      "topics": [
-        "markets",
-        "renewables"
       ],
       "tags": []
     },
@@ -575,25 +943,11 @@
       "tags": []
     },
     {
-      "title": "Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency",
-      "url": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/",
-      "date": "2026-12-30T13:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Cell makers pushed perovskite-silicon tandems past 35% efficiency this year, while the gap between record cells and commercial modules stayed wide.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "Five numbers that sum up energy in 2026, courtesy of Catalyst",
       "url": "https://www.latitudemedia.com/news/five-huge-numbers-for-energy-in-2026-courtesy-of-catalyst/",
       "date": "2026-12-30T13:00:00+00:00",
       "author": "Max Savage Levenson",
-      "summary": "Among all of the clean energy and clime tech data points guests brought host Shayle Kann this year, a few stood out.",
+      "summary": "Among all of the clean energy and climate tech data points guests brought host Shayle Kann this year, a few stood out.",
       "source": "Latitude Media",
       "kind": "analysis",
       "category": "renewables",
@@ -613,21 +967,6 @@
       "category": "nuclear",
       "topics": [
         "nuclear"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Solar carports could boost EV charging profitability through energy communities",
-      "url": "https://www.pv-magazine.com/2026/12/30/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/",
-      "date": "2026-12-30T12:45:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Researchers in Italy have assessed the economic and environmental performance of solar-powered electric vehicle charging hubs operating within a renewable energy community. Simulations involving 11 parking facilities in Milan suggest that…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "ev"
       ],
       "tags": []
     },
@@ -656,22 +995,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
-      "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/",
-      "date": "2026-12-30T12:00:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Sub-Saharan Africa's solar market accelerated in 2026, driven by Zambia's rapid utility-scale expansion, South Africa's private power market and growing off-grid installations across Nigeria, Angola and other emerging markets. Battery…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "markets",
-        "storage"
       ],
       "tags": []
     },
@@ -732,78 +1055,6 @@
       "tags": []
     },
     {
-      "title": "Energy Shifts 2026: Silver’s 60% slump defies solar’s copper pivot",
-      "url": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot/",
-      "date": "2026-12-30T11:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Record metal prices pushed cell makers to rewrite their metallization plans this year, and the price collapse that followed has not reversed them.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "minerals"
-      ],
-      "tags": []
-    },
-    {
-      "title": "India’s commissioned grid-scale battery storage reaches 21 GWh",
-      "url": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/",
-      "date": "2026-12-30T11:01:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "India commissioned 20.2 GWh of battery energy storage system (BESS) capacity in 2026, including 17.7 GWh from merchant-led projects, taking cumulative commissioned capacity to 21 GWh, according to the India Energy Storage Alliance (IESA).",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage"
-      ],
-      "tags": []
-    },
-    {
-      "title": "What Comes After the Blue Wave?",
-      "url": "https://foreignpolicy.com/2026/12/30/us-midterm-elections-blue-wave-what-comes-next-trump-middle-east-trade/",
-      "date": "2026-12-30T11:00:40+00:00",
-      "author": "Amelia Lester",
-      "summary": "Some ideas for what a Democratic-controlled U.S. Congress should do next.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage",
-      "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/",
-      "date": "2026-12-30T10:15:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "MENA's solar market advanced in 2026 as Saudi Arabia and the UAE expanded gigawatt-scale projects, Egypt pioneered bankable solar-plus-storage financing, and North African countries accelerated utility-scale development. Battery storage…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage"
-      ],
-      "tags": []
-    },
-    {
-      "title": "India Avoids Condemning the US for Violating Cuba’s Sovereignty",
-      "url": "https://thediplomat.com/2026/12/india-avoids-condemning-the-us-for-violating-cubas-sovereignty/",
-      "date": "2026-12-30T10:04:00+00:00",
-      "author": "Sudha Ramachandran",
-      "summary": "India could find itself isolated in BRICS and among Global South countries.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Angola has renovated its neglected cinemas. So why isn’t everyone happy?",
       "url": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy",
       "date": "2026-12-30T10:00:19+00:00",
@@ -814,20 +1065,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
-      "url": "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/",
-      "date": "2026-12-30T09:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Stricter NIS2 enforcement and AI-driven intrusions put Europe's solar owners on notice for 2027, and the window to secure plants is closing.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -856,20 +1093,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
-      "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion/",
-      "date": "2026-12-30T08:30:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -903,34 +1126,6 @@
       "tags": []
     },
     {
-      "title": "Bangladesh Kept Sheikh Hasina Out. Can It Keep Her Supporters Out of Politics?",
-      "url": "https://thediplomat.com/2026/12/bangladesh-kept-sheikh-hasina-out-can-it-keep-her-supporters-out-of-politics/",
-      "date": "2026-12-30T07:17:00+00:00",
-      "author": "Snigdhendu Bhattacharya",
-      "summary": "Hasina’s attempt at returning home may have made the Awami League’s return to legitimate political activity more difficult.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "India and the World: How India Bounced Back in 2026",
-      "url": "https://thediplomat.com/2026/12/india-and-the-world-how-india-bounced-back-in-2026/",
-      "date": "2026-12-30T07:10:00+00:00",
-      "author": "Akhilesh Pillalamarri",
-      "summary": "The economic turmoil brought on by U.S. tariffs and the Iran war was a blessing in disguise for India. It gave Modi cover to pursue free trade policies and sign trade pacts.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
       "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/",
       "date": "2026-12-29T22:31:39+00:00",
@@ -941,48 +1136,6 @@
       "category": "policy",
       "topics": [
         "policy"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Trump’s Cuba Strike Raises Taiwan Fears",
-      "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/",
-      "date": "2026-12-29T21:26:26+00:00",
-      "author": "Christina Lu",
-      "summary": "The attack comes at a delicate moment.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "What Trump’s Cuba Attack Means for 2027",
-      "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027/",
-      "date": "2026-12-29T19:45:16+00:00",
-      "author": "Catherine Osborn",
-      "summary": "Regional leaders are likely to diversify security partnerships away from the United States.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "What AI Competition? China and the US Are Running Different Races.",
-      "url": "https://thediplomat.com/2026/12/what-ai-competition-china-and-the-us-are-running-different-races/",
-      "date": "2026-12-29T19:40:00+00:00",
-      "author": "Justin Fendos",
-      "summary": "The AI companies in each country are generally focusing on developing technologies for rather different purposes.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1037,20 +1190,6 @@
       "author": "Halyna Padalko, Rob Bauer, Eleonora Russell",
       "summary": "As the fifth anniversary of Russia’s full-scale invasion of Ukraine approaches, the Kremlin's information war against Europe is escalating, write Halyna Padalko, Rob Bauer, and Eleonora Russell.",
       "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Republicans Will Pay a Price for Trump’s Legacy Obsession",
-      "url": "https://foreignpolicy.com/2026/12/29/trump-united-states-cuba-strike-drones-rubio-vance-republicans/",
-      "date": "2026-12-29T18:12:38+00:00",
-      "author": "Michael Hirsh",
-      "summary": "His strike on Cuba deals yet another blow to his political base.",
-      "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -1391,48 +1530,6 @@
       "date": "2026-12-28T12:00:00+00:00",
       "author": "",
       "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "US military attack on Cuba violates international law says UN chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-      "date": "2026-12-28T12:00:00+00:00",
-      "author": "",
-      "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
-      "date": "2026-12-28T12:00:00+00:00",
-      "author": "",
-      "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
-      "date": "2026-12-28T12:00:00+00:00",
-      "author": "",
-      "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on…",
       "source": "UN News",
       "kind": "world",
       "category": "development",
@@ -1975,20 +2072,6 @@
       "tags": []
     },
     {
-      "title": "The next EU budget should bring gradual EU integration to the Western Balkans",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-next-eu-budget-should-bring-gradual-eu-integration-to-the-western-balkans/",
-      "date": "2026-12-23T18:39:39+00:00",
-      "author": "the Atlantic Council Europe Center",
-      "summary": "The European Commission’s proposed 2028–2034 Multiannual Financial Framework signals a shift in how Brussels intends to fund and think about enlargement.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Extreme Poverty, Far From Declining, is on the Rise",
       "url": "https://www.ipsnews.net/2026/12/extreme-poverty-far-from-declining-is-on-the-rise/",
       "date": "2026-12-23T18:12:30+00:00",
@@ -2209,22 +2292,6 @@
       "date": "2026-12-23T12:00:00+00:00",
       "author": "Cecilia Jamasmie",
       "summary": "GEM’s model shows tighter emissions rules drive the biggest loss, while expanded desalination pays off in all scenarios.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
-      "title": "Latin American mining faces an execution test in 2027",
-      "url": "https://www.mining.com/latin-american-mining-faces-an-execution-test-in-2027/",
-      "date": "2026-12-23T11:43:44+00:00",
-      "author": "Cecilia Jamasmie",
-      "summary": "Copper draws the most capital as Washington and Beijing vie for supply and Argentina moves its flagship project forward.",
       "source": "MINING.COM",
       "kind": "news",
       "category": "minerals",
@@ -2607,48 +2674,6 @@
       "tags": []
     },
     {
-      "title": "Life on $3 a month: Uganda’s refugees describe daily struggle as aid runs dry",
-      "url": "https://www.theguardian.com/global-development/2026/dec/22/life-on-3-a-month-ugandas-refugees-describe-daily-struggle-as-aid-runs-dry",
-      "date": "2026-12-22T10:00:49+00:00",
-      "author": "John Musenze",
-      "summary": "The country that houses 2 million refugees can only offer dwindling amounts of assistance, leaving people with little food, soap, sugar or cooking oil When four of his family were killed during fighting in the Democratic Republic of the…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "While the World Argues, the Ocean’s Neighbours Are Getting to Work",
-      "url": "https://www.ipsnews.net/2026/12/while-the-world-argues-the-oceans-neighbours-are-getting-to-work/",
-      "date": "2026-12-22T09:31:48+00:00",
-      "author": "James Alix Michel",
-      "summary": "This has not been an easy year for anyone who cares about the planet. Climate negotiations closed with more frustration than resolve. Geopolitics has crowded out long-term thinking. And the headlines about the ocean have been grim: record…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Don’t Squander America’s Greatest Strategic Advantage",
-      "url": "https://www.foreignaffairs.com/united-states/dont-squander-americas-greatest-strategic-advantage",
-      "date": "2026-12-22T09:00:00+00:00",
-      "author": "CQ Brown, Jr., Nick Carter",
-      "summary": "The irreplaceable military value of allies and partners.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Clean power is growing fast in the US. So are local bans on development.",
       "url": "https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural",
       "date": "2026-12-22T08:30:00+00:00",
@@ -2659,20 +2684,6 @@
       "category": "renewables",
       "topics": [
         "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Trump DOE reinstates $189M award for clean cement startup",
-      "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
-      "date": "2026-12-21T23:00:00+00:00",
-      "author": "Maria Gallucci",
-      "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial decarbonization…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "policy",
-      "topics": [
-        "policy"
       ],
       "tags": []
     },
@@ -2786,20 +2797,6 @@
       "topics": [
         "markets",
         "datacenters"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Could bacteria found on a mango tree help clean up air pollution?",
-      "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
-      "date": "2026-12-21T12:00:34+00:00",
-      "author": "María de los Ángeles Orfila",
-      "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
       ],
       "tags": []
     },
