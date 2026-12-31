@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T23:42:05+00:00",
+  "fetchedAt": "2026-12-31T06:37:22+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,6 +151,21 @@
   ],
   "items": [
     {
+      "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+      "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+      "date": "2026-12-31T06:18:25+00:00",
+      "author": "Frik Els",
+      "summary": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals",
+        "policy"
+      ],
+      "tags": []
+    },
+    {
       "title": "The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might.",
       "url": "https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/",
       "date": "2026-12-30T23:19:58+00:00",
@@ -237,6 +252,20 @@
       "tags": []
     },
     {
+      "title": "Nuclear Power Alone Won’t Solve Taiwan’s Energy Security Woes",
+      "url": "https://thediplomat.com/2026/12/nuclear-power-alone-wont-solve-taiwans-energy-security-woes/",
+      "date": "2026-12-30T18:48:00+00:00",
+      "author": "Yu-Hsuan Yeh",
+      "summary": "What does yet another “yes” vote on a nuclear energy referendum really mean for Taiwan?",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026",
       "url": "https://www.powermag.com/extraordinary-year-in-power-2026/",
       "date": "2026-12-30T18:28:42+00:00",
@@ -246,6 +275,20 @@
       "kind": "news",
       "category": "general",
       "topics": [],
+      "tags": []
+    },
+    {
+      "title": "A Quiet Buddhist Ceremony Signals Restraint Before Mongolia’s Presidential Election",
+      "url": "https://thediplomat.com/2026/12/a-quiet-buddhist-ceremony-signals-restraint-before-mongolias-presidential-election/",
+      "date": "2026-12-30T18:13:00+00:00",
+      "author": "Sumiya Chuluunbaatar",
+      "summary": "The enthronement of the 10th Jebtsundamba Khutuktu and the arrival of China’s new ambassador fell on the same day. Both Ulaanbaatar and Beijing chose to keep the volume low.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
       "tags": []
     },
     {
@@ -613,6 +656,20 @@
         "renewables",
         "markets",
         "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169091",
+      "date": "2026-12-30T12:00:00+00:00",
+      "author": "",
+      "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -1001,20 +1058,6 @@
       "tags": []
     },
     {
-      "title": "3 Central Asian Cities Hit Top 10 for Pollution Amid Winter Energy Strain",
-      "url": "https://thediplomat.com/2026/12/3-central-asian-cities-hit-top-10-for-pollution-amid-winter-energy-strain/",
-      "date": "2026-12-29T17:59:00+00:00",
-      "author": "Catherine Putz",
-      "summary": "Bishkek, Almaty, and Tashkent are the only Central Asian cities in IQAir’s curated live major city air quality list. They’re all in the top 10 today.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe",
       "url": "https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/",
       "date": "2026-12-29T17:48:00+00:00",
@@ -1027,20 +1070,6 @@
         "storage",
         "minerals",
         "ev"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Bangladesh Returns to the Brink",
-      "url": "https://thediplomat.com/2026/12/bangladesh-returns-to-the-brink/",
-      "date": "2026-12-29T16:40:00+00:00",
-      "author": "Brahma Chellaney",
-      "summary": "An entrenched politics of vengeance has long undermined democracy and stability in the country.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1403,20 +1432,6 @@
       "date": "2026-12-28T12:00:00+00:00",
       "author": "",
       "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "12 reasons to be optimistic about global health in 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
-      "date": "2026-12-28T12:00:00+00:00",
-      "author": "",
-      "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World…",
       "source": "UN News",
       "kind": "world",
       "category": "development",
@@ -2430,21 +2445,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Australia slashes its own 2027 spodumene price forecast by almost a third on rising supply, EV doubts",
-      "url": "https://www.mining.com/australia-slashes-its-own-2027-spodumene-price-forecast-by-almost-a-third-on-rising-supply-ev-doubts/",
-      "date": "2026-12-22T19:34:37+00:00",
-      "author": "Frik Els",
-      "summary": "The world’s top lithium producer is expected to provide around 40% of next year’s additional supply.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "ev",
-      "topics": [
-        "ev",
-        "minerals"
       ],
       "tags": []
     },
