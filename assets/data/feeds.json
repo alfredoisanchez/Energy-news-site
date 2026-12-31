@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:37:22+00:00",
+  "fetchedAt": "2026-12-31T07:22:16+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Lower-cost home solar and batteries could cut US bills by $6.5 billion a year",
+      "url": "https://www.pv-magazine.com/2026/12/31/lower-cost-home-solar-and-batteries-could-cut-us-bills-by-6-5-billion-a-year/",
+      "date": "2026-12-31T06:45:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "A study commissioned by Permit Power estimates that reducing residential solar costs to $1/W could drive 42 GW of additional rooftop solar and 21 GW of home battery installations across seven US states by 2040, lowering electricity costs…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage",
+        "markets"
+      ],
+      "tags": []
+    },
     {
       "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
       "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
@@ -883,21 +899,6 @@
       "topics": [
         "policy",
         "fossil"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Solar cooking beyond daylight with batteries, thermal storage",
-      "url": "https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage/",
-      "date": "2026-12-30T08:00:00+00:00",
-      "author": "Lior Kahana",
-      "summary": "Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "renewables"
       ],
       "tags": []
     },
