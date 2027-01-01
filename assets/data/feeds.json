@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:08:28+00:00",
+  "fetchedAt": "2027-01-01T02:48:05+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -145,12 +145,25 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": false,
-      "count": 12,
-      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
+      "ok": true,
+      "count": 12
     }
   ],
   "items": [
+    {
+      "title": "A Page in the History Book Kazakhstan Would Have Us Forget",
+      "url": "https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/",
+      "date": "2027-01-01T18:32:00+00:00",
+      "author": "Mihra Rittmann",
+      "summary": "Five years ago more than 230 were killed amid nationwide protests. The violence of that period has never been fully addressed, and government repression continues.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
     {
       "title": "INTERACTIVE: The $2.75 trillion race for a place among the world’s top 50 mining companies",
       "url": "https://www.mining.com/interactive-the-2-75-trillion-race-for-a-place-among-the-worlds-top-50-mining-companies/",
@@ -186,6 +199,34 @@
       "author": "WOTR Staff",
       "summary": "As we bid farewell to 2026, it’s time to pause and reflect on which stories resonated most with War on the Rocks readers this year. 2026 opened with the American seizure of Nicolás Maduro in Venezuela, soon followed by war with Iran. It…",
       "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Don’t Be Fooled by Political Gridlock – Taiwanese Will Fight for Taiwan",
+      "url": "https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/",
+      "date": "2026-12-31T17:45:00+00:00",
+      "author": "Yin-Yueh Lo and Fang-Yu Chen",
+      "summary": "Resolve is strongest among Taiwanese who see their country as just that – a country.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+      "url": "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/",
+      "date": "2026-12-31T17:38:00+00:00",
+      "author": "Sudha Ramachandran",
+      "summary": "Gund Gul Sheikh village in Gurez Valley, which was hit by a moving wall of snow early this week, lies along the Line of Control between Indian- and Pakistani-administered Kashmir.",
+      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -716,48 +757,6 @@
       "category": "renewables",
       "topics": [
         "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Sheikh Hasina and the Theater of the Absurd",
-      "url": "https://thediplomat.com/2026/12/sheikh-hasina-and-the-theater-of-the-absurd/",
-      "date": "2026-12-31T06:37:00+00:00",
-      "author": "Asif Ullah Khan",
-      "summary": "None of the three main actors in the unfolding drama – Dhaka, Delhi or Hasina – have acted decisively to deliver what they promised to do.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Can Indonesia Learn From Its Nickel Experience as It Enters the AI Era?",
-      "url": "https://thediplomat.com/2026/12/can-indonesia-learn-from-its-nickel-experience-as-it-enters-the-ai-era/",
-      "date": "2026-12-31T05:17:00+00:00",
-      "author": "Larry Luckey",
-      "summary": "Jakarta's policy of industrial downstreaming boosted nickel production, but has mostly failed to develop the country's technological capabilities.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Indonesian Minister Denies Allowing the Re-export of Frontier Nvidia AI Chips",
-      "url": "https://thediplomat.com/2026/12/indonesian-minister-denies-allowing-the-re-export-of-frontier-nvidia-ai-chips/",
-      "date": "2026-12-31T04:10:00+00:00",
-      "author": "Sebastian Strangio",
-      "summary": "Airlangga Hartarto has attempted to calm U.S. suspicions that the country is being used as a \"transshipment\" point for cutting-edge chips.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
