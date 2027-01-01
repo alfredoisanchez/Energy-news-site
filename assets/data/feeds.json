@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T11:15:35+00:00",
+  "fetchedAt": "2027-01-01T18:32:04+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -157,6 +157,104 @@
       "author": "Mihra Rittmann",
       "summary": "Five years ago more than 230 were killed amid nationwide protests. The violence of that period has never been fully addressed, and government repression continues.",
       "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Deeper Roots of Trump’s Cuban Folly",
+      "url": "https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine/",
+      "date": "2027-01-01T15:24:57+00:00",
+      "author": "Stephen M. Walt",
+      "summary": "This was much more than just the flailing of a waning president.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+      "date": "2027-01-01T15:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Japan accelerated its push into perovskite solar in 2026, prioritizing next-generation photovoltaics through new subsidies, research funding and a national target of 20 GW by 2040. Panasonic, Sekisui and Ricoh advanced commercialization…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Most Anticipated Books of the Year",
+      "url": "https://foreignpolicy.com/2027/01/01/books-new-releases-2027-foreign-policy-international-relations-global-affairs-history/",
+      "date": "2027-01-01T13:00:50+00:00",
+      "author": "FP Editors",
+      "summary": "The 30 biggest releases in foreign affairs, history, and political science.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+      "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/",
+      "date": "2027-01-01T13:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "A World Spinning Out of Control",
+      "url": "https://foreignpolicy.com/2027/01/01/global-risks-crisis-polycrisis-ai-trump/",
+      "date": "2027-01-01T12:00:33+00:00",
+      "author": "Robert A. Manning and Julian Mueller-Kaler",
+      "summary": "Global risks are growing faster than any capacity to manage them.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/",
+      "date": "2027-01-01T11:45:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Will 2027 Be an AI Inflection Point?",
+      "url": "https://foreignpolicy.com/2027/01/01/ai-regulation-cyber-encryption-nsa-congress-china/",
+      "date": "2027-01-01T11:00:42+00:00",
+      "author": "Rishi Iyengar",
+      "summary": "What the artificial intelligence breakthroughs from this year mean for next year.",
+      "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -596,20 +694,6 @@
       "tags": []
     },
     {
-      "title": "Swiss energy communities could unlock 650 MW of additional solar",
-      "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar/",
-      "date": "2026-12-31T12:30:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Researchers in Switzerland have found that energy communities could significantly accelerate rooftop solar deployment, particularly in multifamily buildings. A nationwide simulation estimates that electricity sharing could support…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "The Biggest Challenges Trump Faces in His Third Year",
       "url": "https://foreignpolicy.com/2026/12/31/trump-biggest-challenges-2027-ukraine-china-iran-energy-trade-congress/",
       "date": "2026-12-31T12:00:56+00:00",
@@ -634,21 +718,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
-      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
-      "date": "2026-12-31T12:00:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New incentives and expanding battery storage…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage"
       ],
       "tags": []
     },
@@ -719,20 +788,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
-      "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
-      "date": "2026-12-31T11:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Iron-air batteries attracted commercial agreements covering tens of gigawatt-hours this year, but the multi-day technology still has little public operating data to show.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage"
       ],
       "tags": []
     },
@@ -976,34 +1031,6 @@
       "tags": []
     },
     {
-      "title": "Trump Can Still Strike a Deal With Cuba",
-      "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/",
-      "date": "2026-12-30T16:23:09+00:00",
-      "author": "William M. LeoGrande and Peter Kornbluh",
-      "summary": "But only if he’s willing to give up on toppling the government.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "5 Things to Watch in South Asia Next Year",
-      "url": "https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027/",
-      "date": "2026-12-30T16:15:26+00:00",
-      "author": "Michael Kugelman",
-      "summary": "The stories we’re following, from elections in the Indian state of Uttar Pradesh to Afghanistan-Pakistan tensions.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Anglo American commits $100 million to urgent Chile relief",
       "url": "https://www.mining.com/anglo-american-commits-100-million-to-urgent-chile-relief/",
       "date": "2026-12-30T15:40:58+00:00",
@@ -1126,34 +1153,6 @@
       "category": "nuclear",
       "topics": [
         "nuclear"
-      ],
-      "tags": []
-    },
-    {
-      "title": "The Middle Power Moment",
-      "url": "https://foreignpolicy.com/2026/12/30/middle-powers-moment-davos-carney-speech-world-order-iran-war/",
-      "date": "2026-12-30T12:00:52+00:00",
-      "author": "Audrey Wilson",
-      "summary": "In 2026, the call to shift the global order was more aspirational than practical.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Our Most Read Stories of 2026",
-      "url": "https://foreignpolicy.com/2026/12/30/us-trump-foreign-policy-iran-war-diplomacy-news-top-stories/",
-      "date": "2026-12-30T12:00:39+00:00",
-      "author": "FP Contributors",
-      "summary": "In a turbulent year, readers kept returning to analysis of the United States’ changing global role.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
