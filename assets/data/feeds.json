@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T21:33:23+00:00",
+  "fetchedAt": "2027-01-01T02:08:28+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -145,11 +145,54 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 12,
+      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
     }
   ],
   "items": [
+    {
+      "title": "INTERACTIVE: The $2.75 trillion race for a place among the world’s top 50 mining companies",
+      "url": "https://www.mining.com/interactive-the-2-75-trillion-race-for-a-place-among-the-worlds-top-50-mining-companies/",
+      "date": "2027-01-01T00:42:02+00:00",
+      "author": "Frik Els",
+      "summary": "Agnico Eagle climbs from 18th to sixth, Vale slips from third to 15th and Albemarle, 12th at the height of the lithium boom, drops out. Press play, or pick your own runners by sector, country or company.",
+      "source": "MINING.COM",
+      "kind": "news",
+      "category": "minerals",
+      "topics": [
+        "minerals"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027",
+      "url": "https://www.powermag.com/the-intensifying-pursuit-of-power-six-forces-shaping-the-electricity-era-in-2027/",
+      "date": "2026-12-31T21:00:00+00:00",
+      "author": "Sonal C. Patel",
+      "summary": "If one geopolitical event defined global energy markets in 2026, it was the disruption of energy flows through the Strait of Hormuz. Coming just four years after Russia’s full-scale invasion of Ukraine",
+      "source": "POWER Magazine",
+      "kind": "news",
+      "category": "markets",
+      "topics": [
+        "markets"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Most Read War on the Rocks Articles of 2026",
+      "url": "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/",
+      "date": "2026-12-31T20:15:38+00:00",
+      "author": "WOTR Staff",
+      "summary": "As we bid farewell to 2026, it’s time to pause and reflect on which stories resonated most with War on the Rocks readers this year. 2026 opened with the American seizure of Nicolás Maduro in Venezuela, soon followed by war with Iran. It…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
     {
       "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
       "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
@@ -1284,20 +1327,6 @@
       "tags": []
     },
     {
-      "title": "Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village",
-      "url": "https://www.powermag.com/guatemala-rural-electrification-operation-razorback/",
-      "date": "2026-12-29T15:23:22+00:00",
-      "author": "Sonal C. Patel",
-      "summary": "In a heartwarming display of Christmas cheer, an international volunteer effort comprising Arkansas electric cooperative lineworkers, a distribution transformer manufacturer, and local residents has extended electricity service to a remote…",
-      "source": "POWER Magazine",
-      "kind": "news",
-      "category": "general",
-      "topics": [],
-      "tags": [
-        "Latin America"
-      ]
-    },
-    {
       "title": "🌎 CTVC 2026 Wrapped #327",
       "url": "https://www.ctvc.co/ctvc-2026-wrapped-327/",
       "date": "2026-12-29T14:30:13+00:00",
@@ -2287,20 +2316,6 @@
       ]
     },
     {
-      "title": "Gunnison Copper sets 2027 Arizona development targets",
-      "url": "https://www.mining.com/gunnison-copper-sets-2027-arizona-development-targets/",
-      "date": "2026-12-23T12:30:47+00:00",
-      "author": "Staff Writer",
-      "summary": "Gunnison Copper will update its resource estimate and expand testing of new copper processing tech next year.",
-      "source": "MINING.COM",
-      "kind": "news",
-      "category": "minerals",
-      "topics": [
-        "minerals"
-      ],
-      "tags": []
-    },
-    {
       "title": "A Lifetime of Contribution, Forgotten in Old Age: The Loneliness, Insecurity and Neglect of Senior Citizens",
       "url": "https://www.ipsnews.net/2026/12/a-lifetime-of-contribution-forgotten-in-old-age-the-loneliness-insecurity-and-neglect-of-senior-citizens/",
       "date": "2026-12-23T11:42:13+00:00",
@@ -2691,20 +2706,6 @@
       "date": "2026-12-21T19:15:18+00:00",
       "author": "Nicole Wiley",
       "summary": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "A Conversation with Cameron Stanley on AI and the Next Generation of War",
-      "url": "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war/",
-      "date": "2026-12-21T18:23:33+00:00",
-      "author": "Cameron Stanley",
-      "summary": "As the Pentagon’s chief superintelligence officer (formerly the chief artificial intelligence and data officer), Cameron Stanley leads the Defense Department’s push to put AI tools in the hands of warfighters. He joins Ryan to explain why…",
       "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics",
