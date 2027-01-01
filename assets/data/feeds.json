@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T10:13:46+00:00",
+  "fetchedAt": "2027-01-01T11:15:35+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -165,6 +165,20 @@
       "tags": []
     },
     {
+      "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
+      "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline/",
+      "date": "2027-01-01T10:45:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Germany's final grid fee rules set a capacity charge for batteries from 2029 and a Dec. 31 investment cutoff for keeping their exemption, but dynamic fees are still to come.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage"
+      ],
+      "tags": []
+    },
+    {
       "title": "Mexico selects 11 solar projects in second renewable energy tender",
       "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender/",
       "date": "2027-01-01T10:00:00+00:00",
@@ -287,7 +301,7 @@
       "tags": []
     },
     {
-      "title": "Ten years ago a ‘grandmothers’ school’ opened in India. Its teachers hope it becomes redundant",
+      "title": "Ten years ago a ‘grandmothers school’ opened in India. Its teachers hope it becomes redundant",
       "url": "https://www.theguardian.com/global-development/2027/jan/01/india-phangane-aajibaichi-shala-grandmothers-school-women-education-literacy",
       "date": "2027-01-01T05:00:12+00:00",
       "author": "Words and photographs by Rehan Qayoom Mir in Maharashtra",
@@ -747,20 +761,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Waaree expands solar glass supply with new manufacturing venture in India",
-      "url": "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india/",
-      "date": "2026-12-31T10:45:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Waaree Energies will take a 26% stake in a joint venture with Vishakha Renewables to build a 900 tpd solar glass plant, securing supply for up to 8 GW of annual module production.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
