@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:48:05+00:00",
+  "fetchedAt": "2027-01-01T10:13:46+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -161,6 +161,142 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Mexico selects 11 solar projects in second renewable energy tender",
+      "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender/",
+      "date": "2027-01-01T10:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for Jan. 15, 2027.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/",
+      "date": "2027-01-01T09:15:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects. Major financing deals, regulatory approvals and solar-plus-storage developments…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "policy"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Old Advice on Technology for a New Year",
+      "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
+      "date": "2027-01-01T09:00:09+00:00",
+      "author": "Cogs of War Staff",
+      "summary": "Editor’s Note: Cogs of War proudly deals in the specifics of defense technology and the defense industrial base. Our authors dive into legislation, technical specifications, engineering challenges, funding lines, finance, trade…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
+      "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
+      "date": "2027-01-01T08:30:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Greece has installed more solar in 10 months than in any previous full year, while curtailment has cut income by 30% for projects on feed-in premiums.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "A New Lula?",
+      "url": "https://www.foreignaffairs.com/brazil/new-lula",
+      "date": "2027-01-01T08:00:00+00:00",
+      "author": "Brian Winter",
+      "summary": "The promise and peril of Brazil's shifting approach to America.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "South Korean investors buy into Australian solar park with 220 MWh BESS",
+      "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+      "date": "2027-01-01T07:45:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "South Korean government institution KIND and power producer KOMIPO have become co-owners of Danish developer European Energy’s 130 MW Winton North solar park and 220 MWh battery in Australia.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Chile grid restrictions could increase renewable curtailment by 20%",
+      "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20/",
+      "date": "2027-01-01T07:15:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS) operations, according to Aurora Energy…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "date": "2027-01-01T06:00:00+00:00",
+      "author": "Carbon Brief Staff",
+      "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data…",
+      "source": "Carbon Brief",
+      "kind": "analysis",
+      "category": "ev",
+      "topics": [
+        "ev",
+        "datacenters"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Ten years ago a ‘grandmothers’ school’ opened in India. Its teachers hope it becomes redundant",
+      "url": "https://www.theguardian.com/global-development/2027/jan/01/india-phangane-aajibaichi-shala-grandmothers-school-women-education-literacy",
+      "date": "2027-01-01T05:00:12+00:00",
+      "author": "Words and photographs by Rehan Qayoom Mir in Maharashtra",
+      "summary": "The school near Mumbai has been a revelation for its ageing pupils and has shone a light on India’s endemic education gap between men and women Through a gate half-obscured by overhanging trees, a rusted signboard points the way to…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -629,36 +765,6 @@
       "tags": []
     },
     {
-      "title": "South Korea designates 14 microgrid zones, four with flow batteries",
-      "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
-      "date": "2026-12-31T10:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "renewables",
-        "policy"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Qatari researchers slash solar yield prediction errors in desert climates",
-      "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
-      "date": "2026-12-31T09:45:00+00:00",
-      "author": "Lior Kahana",
-      "summary": "Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a system in Doha, the approach reduced annual…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
-      ],
-      "tags": []
-    },
-    {
       "title": "IPS: 2026 Year End Video",
       "url": "https://www.ipsnews.net/2026/12/ips-2026-year-end-video/",
       "date": "2026-12-31T09:09:44+00:00",
@@ -669,21 +775,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
-      "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
-      "date": "2026-12-31T09:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "minerals"
       ],
       "tags": []
     },
@@ -717,22 +808,6 @@
       "tags": []
     },
     {
-      "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
-      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
-      "date": "2026-12-31T08:00:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a priority, supported by…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "markets",
-        "storage"
-      ],
-      "tags": []
-    },
-    {
       "title": "Imagining Other Russias",
       "url": "https://www.foreignaffairs.com/russia/imagining-other-russias",
       "date": "2026-12-31T08:00:00+00:00",
@@ -743,20 +818,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
-      "url": "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
-      "date": "2026-12-31T07:30:00+00:00",
-      "author": "Vincent Shaw",
-      "summary": "China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables"
       ],
       "tags": []
     },
@@ -2417,20 +2478,6 @@
       "tags": []
     },
     {
-      "title": "The Myth of Chinese Tech Imperialism",
-      "url": "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism",
-      "date": "2026-12-23T09:00:00+00:00",
-      "author": "John Minnich",
-      "summary": "Why a powerful China will likely share innovations.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
       "url": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
       "date": "2026-12-23T08:30:41+00:00",
@@ -2493,20 +2540,6 @@
       "author": "Wilson Odhiambo",
       "summary": "Legal recognition, community leadership, habitat protection and livelihood support are the key ingredients in Mozambique’s first nationally approved community-led fisheries management plan outside an established marine protected area. The…",
       "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
-      "url": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
-      "date": "2026-12-23T07:00:25+00:00",
-      "author": "Julie Bourdin in the Western Cape. Photographs by Tommy Trenchard",
-      "summary": "A Guardian investigation has found dangerous chemicals in hair samples from vineyard staff and local residents The vineyard’s leaves were still wet from being sprayed with pesticides on a sweltering summer’s day in South Africa’s winelands…",
-      "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development",
       "topics": [
@@ -2696,20 +2729,6 @@
       "category": "renewables",
       "topics": [
         "renewables"
-      ],
-      "tags": []
-    },
-    {
-      "title": "At Year’s End, How Much Ukrainian Endurance Is Left?",
-      "url": "https://warontherocks.com/at-years-end-how-much-ukrainian-endurance-is-left/",
-      "date": "2026-12-21T19:15:18+00:00",
-      "author": "Nicole Wiley",
-      "summary": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -3185,18 +3204,6 @@
       "author": "CTVC",
       "summary": "Take our predictions survey",
       "source": "CTVC by Sightline Climate",
-      "kind": "analysis",
-      "category": "general",
-      "topics": [],
-      "tags": []
-    },
-    {
-      "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
-      "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
-      "date": "2026-12-07T17:30:00+00:00",
-      "author": "Carbon Brief Staff",
-      "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim…",
-      "source": "Carbon Brief",
       "kind": "analysis",
       "category": "general",
       "topics": [],
