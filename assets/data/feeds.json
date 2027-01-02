@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:11:34+00:00",
+  "fetchedAt": "2027-01-02T00:46:53+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -145,11 +145,28 @@
       "name": "Inter Press Service",
       "site": "https://www.ipsnews.net/",
       "kind": "world",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 12,
+      "error": "https://www.ipsnews.net/feed/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:10"
     }
   ],
   "items": [
+    {
+      "title": "Venezuela is freer a year after Maduro, but it isn’t free yet",
+      "url": "https://www.atlanticcouncil.org/dispatches/venezuela-is-freer-a-year-after-maduro-but-it-isnt-free-yet/",
+      "date": "2027-01-02T00:26:10+00:00",
+      "author": "James Story, Jason Marczak",
+      "summary": "While the country has made important economic and political advances in the past twelve months, momentum toward free and fair elections has been too slow.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
     {
       "title": "A Page in the History Book Kazakhstan Would Have Us Forget",
       "url": "https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/",
@@ -2156,22 +2173,6 @@
         "geopolitics"
       ],
       "tags": []
-    },
-    {
-      "title": "Why Trump can’t count on a Venezuela model for Cuba",
-      "url": "https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba/",
-      "date": "2026-12-23T20:43:46+00:00",
-      "author": "María Fernanda Bozmoski",
-      "summary": "Military action may be within the president’s reach, but stabilizing the island could require billions of dollars and the support of a Democratic Congress.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": [
-        "Latin America"
-      ]
     },
     {
       "title": "Thoughts on the (Caretaker) Secretary-General Selection",
