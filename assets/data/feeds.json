@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T14:49:07+00:00",
+  "fetchedAt": "2027-01-02T15:24:29+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -150,6 +150,21 @@
     }
   ],
   "items": [
+    {
+      "title": "Solar Yearbook 2026: Germany’s solar growth stabilizes as battery storage gains momentum",
+      "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-germanys-solar-growth-stabilizes-as-battery-storage-gains-momentum/",
+      "date": "2027-01-02T15:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Germany’s solar market continued to grow at a modest pace in 2026, with installations forecast to reach 18.5 GW and photovoltaic electricity generation exceeding 100 TWh for the first time. Utility-scale projects remained competitive and…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": []
+    },
     {
       "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
       "url": "https://news.un.org/feed/view/en/story/2027/01/1169097",
@@ -438,21 +453,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "South Korean investors buy into Australian solar park with 220 MWh BESS",
-      "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
-      "date": "2027-01-01T07:45:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "South Korean government institution KIND and power producer KOMIPO have become co-owners of Danish developer European Energy’s 130 MW Winton North solar park and 220 MWh battery in Australia.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage",
-      "topics": [
-        "storage",
-        "renewables"
       ],
       "tags": []
     },
