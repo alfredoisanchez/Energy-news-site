@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T18:32:04+00:00",
+  "fetchedAt": "2027-01-02T00:11:34+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -231,6 +231,20 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The tour guides who open the UN’s doors to the world",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+      "date": "2027-01-01T12:00:00+00:00",
+      "author": "",
+      "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -1477,20 +1491,6 @@
       "date": "2026-12-29T12:00:00+00:00",
       "author": "",
       "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Security Council LIVE: US attack on Cuba",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-      "date": "2026-12-29T12:00:00+00:00",
-      "author": "",
-      "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
