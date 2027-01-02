@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:46:53+00:00",
+  "fetchedAt": "2027-01-02T07:09:00+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -894,20 +894,6 @@
       "tags": []
     },
     {
-      "title": "Imagining Other Russias",
-      "url": "https://www.foreignaffairs.com/russia/imagining-other-russias",
-      "date": "2026-12-31T08:00:00+00:00",
-      "author": "Greg Yudin",
-      "summary": "How to mobilize a disenchanted population.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might.",
       "url": "https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/",
       "date": "2026-12-30T23:19:58+00:00",
@@ -1311,6 +1297,20 @@
       "topics": [
         "policy",
         "fossil"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Imagining Other Russias",
+      "url": "https://www.foreignaffairs.com/russia/imagining-other-russias",
+      "date": "2026-12-30T08:00:00+00:00",
+      "author": "Greg Yudin",
+      "summary": "How to mobilize a disenchanted population.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
       ],
       "tags": []
     },
