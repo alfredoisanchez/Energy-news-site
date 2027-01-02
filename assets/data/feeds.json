@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T07:48:31+00:00",
+  "fetchedAt": "2027-01-02T14:49:07+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,6 +151,52 @@
   ],
   "items": [
     {
+      "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169097",
+      "date": "2027-01-02T12:00:00+00:00",
+      "author": "",
+      "summary": "In Ghana, textiles that are not selling are being turned into acoustic panels and speakers, showing how this West African country’s mounting clothing waste can become a resource.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar Yearbook 2026: Australia’s solar investment hits record highs",
+      "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-australias-solar-investment-hits-record-highs-as-battery-storage-accelerates/",
+      "date": "2027-01-02T10:30:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Australia’s solar market gained momentum in 2026, with record utility-scale investment decisions and 3.47 GW of rooftop PV installed through November, supported by government-backed renewable energy tenders. Battery storage and hybrid…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum",
+      "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum/",
+      "date": "2027-01-02T09:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Brazil’s utility-scale solar market slowed in 2026 as widespread curtailment, grid constraints and high financing costs discouraged new investment. Meanwhile, energy storage gained momentum, with the country’s first battery auctions…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "renewables",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "tags": [
+        "Latin America"
+      ]
+    },
+    {
       "title": "Venezuela is freer a year after Maduro, but it isn’t free yet",
       "url": "https://www.atlanticcouncil.org/dispatches/venezuela-is-freer-a-year-after-maduro-but-it-isnt-free-yet/",
       "date": "2027-01-02T00:26:10+00:00",
@@ -247,6 +293,20 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "DR Congo: UN chief urges all sides to honour one-month ‘humanitarian pause’",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169099",
+      "date": "2027-01-01T12:00:00+00:00",
+      "author": "",
+      "summary": "The UN’s new Caretaker Secretary-General, Catherine Pollard, on Friday welcomed a one-month “humanitarian pause” in fighting in the Democratic Republic of the Congo (DRC), urging the warring parties and their allies to respect the truce on…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -395,23 +455,6 @@
         "renewables"
       ],
       "tags": []
-    },
-    {
-      "title": "Chile grid restrictions could increase renewable curtailment by 20%",
-      "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20/",
-      "date": "2027-01-01T07:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS) operations, according to Aurora Energy…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "renewables",
-      "topics": [
-        "renewables",
-        "storage"
-      ],
-      "tags": [
-        "Latin America"
-      ]
     },
     {
       "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
@@ -692,20 +735,6 @@
       "category": "geopolitics",
       "topics": [
         "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Italian capacity market winners detail awards ahead of Terna report",
-      "url": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
-      "date": "2026-12-31T13:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Energy companies Zelestra, Edison, A2A and GreenGo have announced their awards in Italy’s 2028 capacity market auction, although grid operator Terna has not named any winners.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "markets",
-      "topics": [
-        "markets"
       ],
       "tags": []
     },
@@ -1486,34 +1515,6 @@
       "tags": [
         "Latin America"
       ]
-    },
-    {
-      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
-      "date": "2026-12-29T12:00:00+00:00",
-      "author": "",
-      "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-      "date": "2026-12-29T12:00:00+00:00",
-      "author": "",
-      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
     },
     {
       "title": "Most Read Cogs of War Articles of 2026",
