@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T15:24:29+00:00",
+  "fetchedAt": "2027-01-02T20:16:45+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -151,6 +151,90 @@
   ],
   "items": [
     {
+      "title": "Trump’s Forever War Ploy",
+      "url": "https://foreignpolicy.com/2027/01/02/trump-iran-israel-forever-war/",
+      "date": "2027-01-02T19:47:22+00:00",
+      "author": "Ravi Agrawal",
+      "summary": "For this lame-duck president, conflict is the point.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Trump Says Iranian Supreme Leader Killed in Renewed Military Campaign",
+      "url": "https://foreignpolicy.com/2027/01/02/trump-iran-supreme-leader-mojtaba-khamenei-killed-israel-strikes-war/",
+      "date": "2027-01-02T19:07:56+00:00",
+      "author": "John Haltiwanger",
+      "summary": "U.S. vows to press war on Iran until “total victory.”",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "The strategic stakes of Trump’s escalation in Iran",
+      "url": "https://www.atlanticcouncil.org/content-series/fastthinking/the-strategic-stakes-of-trumps-escalation-in-iran/",
+      "date": "2027-01-02T17:51:14+00:00",
+      "author": "Atlantic Council",
+      "summary": "Atlantic Council experts weigh in on the latest US and Israeli strikes on Iran and their implications for the Middle East and beyond.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Trump just restarted the Iran war with major strikes. What’s next?",
+      "url": "https://www.atlanticcouncil.org/dispatches/trump-just-restarted-the-iran-war-with-major-strikes-whats-next/",
+      "date": "2027-01-02T16:37:51+00:00",
+      "author": "Atlantic Council experts",
+      "summary": "After US President Donald Trump reignited the war, our experts unpack where the conflict goes from here.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Trump Has No Convincing Theory of Victory Over Iran",
+      "url": "https://foreignpolicy.com/2027/01/02/trump-iran-united-states-israel-war-mojtaba-khamenei-nuclear/",
+      "date": "2027-01-02T15:59:49+00:00",
+      "author": "Daniel Byman",
+      "summary": "The latest U.S.-Israeli attack will achieve few real gains.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Charai for the Jerusalem Strategic Tribune: To Hell with the Iranian Regime",
+      "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-jerusalem-strategic-tribune-to-hell-with-the-iranian-regime/",
+      "date": "2027-01-02T15:37:32+00:00",
+      "author": "dmalloy",
+      "summary": "",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
       "title": "Solar Yearbook 2026: Germany’s solar growth stabilizes as battery storage gains momentum",
       "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-germanys-solar-growth-stabilizes-as-battery-storage-gains-momentum/",
       "date": "2027-01-02T15:00:00+00:00",
@@ -162,6 +246,34 @@
       "topics": [
         "renewables",
         "storage"
+      ],
+      "tags": []
+    },
+    {
+      "title": "What to Expect From the Iran War’s Next Phase",
+      "url": "https://www.foreignaffairs.com/united-states/what-expect-iran-wars-next-phase",
+      "date": "2027-01-02T15:00:00+00:00",
+      "author": "",
+      "summary": "A conversation with Nate Swanson.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics",
+      "topics": [
+        "geopolitics"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Iran: Civilians face ‘further death, destruction and suffering’ as war reignites, warns Türk",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169100",
+      "date": "2027-01-02T12:00:00+00:00",
+      "author": "",
+      "summary": "Civilians across the Middle East face more death and destruction “on a shocking scale” following renewed US and Israeli strikes on Iran and retaliatory strikes by Tehran, the UN human rights chief warned on Saturday, urging all sides to…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development",
+      "topics": [
+        "development"
       ],
       "tags": []
     },
@@ -950,40 +1062,12 @@
       "tags": []
     },
     {
-      "title": "With Its Cuba Strikes, the U.S. Is Hastening Its Own Decline",
-      "url": "https://foreignpolicy.com/2026/12/30/trump-us-cuba-strikes-rubio-american-decline/",
-      "date": "2026-12-30T22:13:05+00:00",
-      "author": "Howard W. French",
-      "summary": "The stated reasons for the campaign reveal a lot about Washington’s global standing.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "The real national security threat from Cuba isn’t drones. It’s societal collapse.",
       "url": "https://www.atlanticcouncil.org/dispatches/the-real-national-security-threat-from-cuba-isnt-drones-its-societal-collapse/",
       "date": "2026-12-30T21:03:44+00:00",
       "author": "Jenna Ben-Yehuda",
       "summary": "Haiti provides a sobering reminder of what societal collapse can look like—and how difficult and costly it can be to reverse.",
       "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "What to Follow in Africa in 2027",
-      "url": "https://foreignpolicy.com/2026/12/30/africa-top-stories-2027-trump-south-africa-sudan-war-kenya-election-sahel-insecurity/",
-      "date": "2026-12-30T20:46:24+00:00",
-      "author": "Nosmot Gbadamosi",
-      "summary": "Five top stories on the continent that are sure to shape the new year.",
-      "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
@@ -1044,20 +1128,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "New Year’s Resolutions for World Leaders in 2027",
-      "url": "https://foreignpolicy.com/2026/12/30/new-years-resolutions-2027-trump-xi-putin-jensen-huang/",
-      "date": "2026-12-30T16:52:39+00:00",
-      "author": "Stephen M. Walt",
-      "summary": "This year’s annual resolutions and a look back at last year’s.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -1235,20 +1305,6 @@
       "date": "2026-12-30T12:00:00+00:00",
       "author": "",
       "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development",
-      "topics": [
-        "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-      "date": "2026-12-30T12:00:00+00:00",
-      "author": "",
-      "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
       "source": "UN News",
       "kind": "world",
       "category": "development",
@@ -1924,20 +1980,6 @@
       "tags": []
     },
     {
-      "title": "How long could Gulf currencies withstand a prolonged economic shock?",
-      "url": "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/",
-      "date": "2026-12-24T14:32:10+00:00",
-      "author": "Eric Fine",
-      "summary": "Most GCC countries peg their currencies to the dollar to provide stability, but currency pegs have broken in the past when countries lacked the resources to defend them in a crisis.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
       "title": "Every renewable energy law needs to be rewritten",
       "url": "https://www.latitudemedia.com/news/every-renewable-energy-law-needs-to-be-rewritten/",
       "date": "2026-12-24T13:00:00+00:00",
@@ -2143,34 +2185,6 @@
       "category": "development",
       "topics": [
         "development"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Syria’s chemical weapons attacks: A breakthrough for justice in France",
-      "url": "https://www.atlanticcouncil.org/dispatches/syrias-chemical-weapons-attacks-a-breakthrough-for-justice-in-france/",
-      "date": "2026-12-23T22:12:06+00:00",
-      "author": "Jeanne Sulzer and Clémence Witt",
-      "summary": "Earlier this month, Lebanon handed former Syrian official Bassam al-Hassan over to France, where he faces charges.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "Reforming the regulatory environment for small and medium enterprises",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/reforming-the-regulatory-environment-for-small-and-medium-enterprises/",
-      "date": "2026-12-23T21:09:35+00:00",
-      "author": "Anastasia de Santos",
-      "summary": "Small and medium enterprises create jobs and drive prosperity, especially in developing economies. Existing research on the legal and regulatory constraints that matter for business growth suggests some reforms that could make it easier…",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
       ],
       "tags": []
     },
@@ -2456,20 +2470,6 @@
       "author": "James Schmitt",
       "summary": "A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were…",
       "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics",
-      "topics": [
-        "geopolitics"
-      ],
-      "tags": []
-    },
-    {
-      "title": "How Iran Made America Pay",
-      "url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
-      "date": "2026-12-23T09:00:00+00:00",
-      "author": "Nate Swanson",
-      "summary": "A war that ended decades of cost-free U.S. pressure.",
-      "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics",
       "topics": [
